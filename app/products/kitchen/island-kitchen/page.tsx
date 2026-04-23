@@ -14,7 +14,7 @@ export default function IslandKitchenPage() {
       {/* HERO SECTION */}
       <section className="relative w-full h-[60vh] min-h-[500px] flex items-end pb-16 overflow-hidden">
         <Image
-          src="/images/kitchen/island/island-hero.jpg"
+          src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?q=80&w=2070&auto=format&fit=crop"
           alt="Island Kitchen Design"
           fill
           className="object-cover"
@@ -44,7 +44,7 @@ export default function IslandKitchenPage() {
       <section className="py-12 container mx-auto px-6 md:px-12 max-w-[1440px]">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-24">
           <div className="relative aspect-[4/3] bg-gray-200 overflow-hidden">
-            <Image src="/images/kitchen/island/island-feature-1.jpg" alt="Seamless Integration" fill className="object-cover" />
+            <Image src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?q=80&w=2070&auto=format&fit=crop" alt="Seamless Integration" fill className="object-cover" />
           </div>
           <div>
             <h3 className="font-serif text-2xl text-oppolia-primary mb-4">Seamless Entertaining</h3>
@@ -62,7 +62,7 @@ export default function IslandKitchenPage() {
             </p>
           </div>
           <div className="order-1 lg:order-2 relative aspect-[4/3] bg-gray-200 overflow-hidden">
-            <Image src="/images/kitchen/island/island-feature-2.jpg" alt="Architectural Presence" fill className="object-cover" />
+            <Image src="https://images.unsplash.com/photo-1556911220-bff31c812dba?q=80&w=2068&auto=format&fit=crop" alt="Architectural Presence" fill className="object-cover" />
           </div>
         </div>
       </section>
