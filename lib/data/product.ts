@@ -18,7 +18,7 @@ export const productFamilies: ProductFamily[] = [
         title: "Kitchen",
         description: "The culinary centerpiece. Bespoke designs blending cutting-edge technology with artisanal craftsmanship.",
         href: "/products/kitchen",
-        image: "https://images.unsplash.com/photo-1556910103-1c02745a872f?q=80&w=2070&auto=format&fit=crop", // Premium Kitchen Interior
+        image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
         subcategories: [
             { title: "Modern Kitchen", href: "/products/kitchen/modern-kitchen" },
             { title: "Island Kitchen", href: "/products/kitchen/island-kitchen" },
