@@ -6,11 +6,12 @@ const nextConfig: NextConfig = {
       {
         protocol: 'https',
         hostname: 'images.unsplash.com',
+        pathname: '/**', // This tells Next.js to allow ALL images from Unsplash
       },
-      // If we use your Google user content images from the homepage later, we should whitelist that too:
       {
         protocol: 'http',
         hostname: 'googleusercontent.com',
+        pathname: '/**', // For your homepage images later
       }
     ],
   },
