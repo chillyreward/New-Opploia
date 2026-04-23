@@ -1,26 +1,28 @@
-import * as React from "react"
-import { cn } from "@/lib/utils"
+import * as React from "react";
+import { cn } from "@/lib/utils"; // Assuming your utils exports 'cn'
 
-export interface ButtonProps
-  extends React.ButtonHTMLAttributes<HTMLButtonElement> {
-  asChild?: boolean
-}
+export type ButtonProps = React.ButtonHTMLAttributes<HTMLButtonElement> & {
+  variant?: "default" | "outline" | "ghost";
+  asChild?: boolean;
+};
 
 const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
-  ({ className, asChild = false, ...props }, ref) => {
+  ({ className, variant = "default", asChild = false, ...props }, ref) => {
     return (
       <button
+        ref={ref}
         className={cn(
-          "inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50",
-          "bg-black text-white hover:bg-black/90 h-9 px-4 py-2",
+          "inline-flex items-center justify-center text-sm font-medium transition-all duration-300 ease-in-out focus:outline-none disabled:opacity-50 disabled:pointer-events-none px-6 py-3 uppercase tracking-wider",
+          variant === "default" && "bg-oppolia-primary text-oppolia-background hover:bg-oppolia-accent",
+          variant === "outline" && "border border-oppolia-primary text-oppolia-primary bg-transparent hover:bg-oppolia-primary hover:text-oppolia-background",
+          variant === "ghost" && "bg-transparent text-oppolia-primary hover:bg-black/5",
           className
         )}
-        ref={ref}
         {...props}
       />
-    )
+    );
   }
-)
-Button.displayName = "Button"
+);
+Button.displayName = "Button";
 
-export { Button }
+export { Button };
