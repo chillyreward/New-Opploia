@@ -18,7 +18,7 @@ export const productFamilies: ProductFamily[] = [
         title: "Kitchen",
         description: "The culinary centerpiece. Bespoke designs blending cutting-edge technology with artisanal craftsmanship.",
         href: "/products/kitchen",
-        image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+        image: "https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?q=80&w=2070&auto=format&fit=crop",
         subcategories: [
             { title: "Modern Kitchen", href: "/products/kitchen/modern-kitchen" },
             { title: "Island Kitchen", href: "/products/kitchen/island-kitchen" },
@@ -59,7 +59,7 @@ export const productFamilies: ProductFamily[] = [
         title: "Doors & Windows",
         description: "The architectural threshold. Precision-engineered interior and exterior transitions.",
         href: "/products/doors-and-windows",
-        image: "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=2069&auto=format&fit=crop", // Modern Interior Door
+        image: "https://images.unsplash.com/photo-1615873968403-89e068629265?q=80&w=2070&auto=format&fit=crop",
         subcategories: [
             { title: "Interior Doors", href: "/products/doors-and-windows/interior-doors" },
             { title: "WPC Doors", href: "/products/doors-and-windows/wpc-doors" },
