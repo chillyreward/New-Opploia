@@ -18,6 +18,7 @@ export const mainNavigation: NavItem[] = [
       { title: "Furniture", href: "/products/furniture" },
     ],
   },
+  { title: "Free Catalog", href: "/free-catalog" },
   {
     title: "Showcase",
     href: "/showcase",
@@ -26,6 +27,7 @@ export const mainNavigation: NavItem[] = [
       { title: "Commercial Projects", href: "/showcase/commercial-projects" },
     ],
   },
+  { title: "Dealership", href: "/dealership" },
   {
     title: "Company",
     href: "/company",
