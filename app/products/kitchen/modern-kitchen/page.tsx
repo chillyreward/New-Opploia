@@ -2,6 +2,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/Button";
+import { kitchenProducts } from "@/lib/data/kitchen";
 
 export const metadata = {
   title: "Modern Kitchens | OPPOLIA Woodworths Kenya",
@@ -9,12 +10,15 @@ export const metadata = {
 };
 
 export default function ModernKitchenPage() {
+  // Pull only the modern kitchens from the catalogue
+  const products = kitchenProducts.filter((p) => p.category === "modern");
+
   return (
     <div className="w-full bg-oppolia-background">
       {/* HERO SECTION */}
       <section className="relative w-full h-[60vh] min-h-[500px] flex items-end pb-16 overflow-hidden">
         <Image
-          src="https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?q=80&w=2070&auto=format&fit=crop"
+          src="https://i.pinimg.com/736x/e8/f3/30/e8f330a793a4642c150f51a668ab8570.jpg"
           alt="Modern Kitchen Design"
           fill
           className="object-cover"
@@ -40,21 +44,27 @@ export default function ModernKitchenPage() {
         </p>
       </section>
 
-      {/* IMAGE LED GALLERY (Asymmetric Grid) */}
+      {/* DYNAMIC PRODUCT GRID */}
       <section className="py-12 container mx-auto px-6 md:px-12 max-w-[1440px]">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
-          <div className="md:col-span-8 relative aspect-[4/3] bg-gray-200 overflow-hidden">
-            <Image src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop" alt="Modern Layout" fill className="object-cover" />
-          </div>
-          <div className="md:col-span-4 relative aspect-square md:aspect-auto bg-gray-200 overflow-hidden">
-            <Image src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=2070&auto=format&fit=crop" alt="Detail View" fill className="object-cover" />
-          </div>
-          <div className="md:col-span-5 relative aspect-square bg-gray-200 overflow-hidden">
-            <Image src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=2070&auto=format&fit=crop" alt="Material Finish" fill className="object-cover" />
-          </div>
-          <div className="md:col-span-7 relative aspect-[16/9] bg-gray-200 overflow-hidden">
-            <Image src="https://images.unsplash.com/photo-1556910103-1c02745a872f?q=80&w=2070&auto=format&fit=crop" alt="Lighting Detail" fill className="object-cover" />
-          </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-24">
+          {products.map((product) => (
+            <div key={product.id} className="group flex flex-col">
+              <div className="relative w-full aspect-[4/3] overflow-hidden mb-6 bg-gray-200">
+                <Image
+                  src={product.image}
+                  alt={product.name}
+                  fill
+                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                />
+              </div>
+              <h3 className="font-serif text-3xl text-oppolia-primary mb-3 uppercase tracking-wider">
+                {product.name}
+              </h3>
+              <p className="font-sans text-oppolia-text/70 leading-relaxed text-sm md:text-base">
+                {product.description}
+              </p>
+            </div>
+          ))}
         </div>
       </section>
 

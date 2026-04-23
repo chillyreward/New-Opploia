@@ -2,6 +2,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/Button";
+import { kitchenProducts } from "@/lib/data/kitchen";
 
 export const metadata = {
   title: "Island Kitchens | OPPOLIA Woodworths Kenya",
@@ -9,12 +10,15 @@ export const metadata = {
 };
 
 export default function IslandKitchenPage() {
+  // Pull only the island kitchens from the catalogue
+  const products = kitchenProducts.filter((p) => p.category === "island");
+
   return (
     <div className="w-full bg-oppolia-background">
       {/* HERO SECTION */}
       <section className="relative w-full h-[60vh] min-h-[500px] flex items-end pb-16 overflow-hidden">
         <Image
-          src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?q=80&w=2070&auto=format&fit=crop"
+          src="https://images.unsplash.com/photo-1610177534644-34d881503b83?q=80&w=687&auto=format&fit=crop"
           alt="Island Kitchen Design"
           fill
           className="object-cover"
@@ -40,30 +44,27 @@ export default function IslandKitchenPage() {
         </p>
       </section>
 
-      {/* FEATURE/GALLERY BLOCK (Text + Image Split) */}
+      {/* DYNAMIC PRODUCT GRID */}
       <section className="py-12 container mx-auto px-6 md:px-12 max-w-[1440px]">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-24">
-          <div className="relative aspect-[4/3] bg-gray-200 overflow-hidden">
-            <Image src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?q=80&w=2070&auto=format&fit=crop" alt="Seamless Integration" fill className="object-cover" />
-          </div>
-          <div>
-            <h3 className="font-serif text-2xl text-oppolia-primary mb-4">Seamless Entertaining</h3>
-            <p className="font-sans text-oppolia-text/70 leading-relaxed">
-              Bridge the gap between host and guest. Our island extensions can be customized with elevated dining tiers, integrated wine cooling, and hidden prep sinks, ensuring the chef remains part of the conversation.
-            </p>
-          </div>
-        </div>
-
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-          <div className="order-2 lg:order-1">
-            <h3 className="font-serif text-2xl text-oppolia-primary mb-4">Architectural Presence</h3>
-            <p className="font-sans text-oppolia-text/70 leading-relaxed">
-              Anchored like a sculpture in the center of the room. We utilize book-matched marble, brushed brass accents, and cantilevered seating spaces to turn the island into a profound architectural statement.
-            </p>
-          </div>
-          <div className="order-1 lg:order-2 relative aspect-[4/3] bg-gray-200 overflow-hidden">
-            <Image src="https://images.unsplash.com/photo-1556911220-bff31c812dba?q=80&w=2068&auto=format&fit=crop" alt="Architectural Presence" fill className="object-cover" />
-          </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-24">
+          {products.map((product) => (
+            <div key={product.id} className="group flex flex-col">
+              <div className="relative w-full aspect-[4/3] overflow-hidden mb-6 bg-gray-200">
+                <Image
+                  src={product.image}
+                  alt={product.name}
+                  fill
+                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                />
+              </div>
+              <h3 className="font-serif text-3xl text-oppolia-primary mb-3 uppercase tracking-wider">
+                {product.name}
+              </h3>
+              <p className="font-sans text-oppolia-text/70 leading-relaxed text-sm md:text-base">
+                {product.description}
+              </p>
+            </div>
+          ))}
         </div>
       </section>
 
