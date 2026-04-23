@@ -1,34 +1,25 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 
-:root {
-  --foreground-rgb: 0, 0, 0;
-  --background-start-rgb: 255, 255, 255;
-  --background-end-rgb: 255, 255, 255;
+@theme {
+  /* Brand Palette */
+  --color-oppolia-primary: #0D0D0D;
+  --color-oppolia-accent: #C8A96A;
+  --color-oppolia-background: #F8F6F1;
+  --color-oppolia-text: #111111;
+
+  /* Typography Variables (We will map these in layout.tsx next) */
+  --font-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-serif), ui-serif, Georgia, serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --foreground-rgb: 255, 255, 255;
-    --background-start-rgb: 0, 0, 0;
-    --background-end-rgb: 0, 0, 0;
-  }
-}
-
+/* Base Styles */
 body {
-  color: rgb(var(--foreground-rgb));
-  background: white;
+  background-color: var(--color-oppolia-background);
+  color: var(--color-oppolia-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-@layer base {
-  .container {
-    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
-  }
-}
-
-@layer components {
-  .section-padding {
-    @apply py-16 md:py-24;
-  }
+html {
+  scroll-behavior: smooth;
 }
