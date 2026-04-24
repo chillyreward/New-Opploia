@@ -2,7 +2,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/Button";
-import { kitchenProducts } from "@/lib/data/kitchen";
+import { kitchenProducts, type KitchenProduct } from "@/lib/data/kitchen";
 
 export const metadata = {
   title: "Island Kitchens | OPPOLIA Woodworths Kenya",
@@ -11,7 +11,7 @@ export const metadata = {
 
 export default function IslandKitchenPage() {
   // Pull only the island kitchens from the catalogue
-  const products = kitchenProducts.filter((p) => p.category === "island");
+  const products = kitchenProducts.filter((p: KitchenProduct) => p.category === "island");
 
   return (
     <div className="w-full bg-oppolia-background">
@@ -47,7 +47,7 @@ export default function IslandKitchenPage() {
       {/* DYNAMIC PRODUCT GRID */}
       <section className="py-12 container mx-auto px-6 md:px-12 max-w-[1440px]">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-24">
-          {products.map((product) => (
+          {products.map((product: KitchenProduct) => (
             <div key={product.id} className="group flex flex-col">
               <div className="relative w-full aspect-[4/3] overflow-hidden mb-6 bg-gray-200">
                 <Image
