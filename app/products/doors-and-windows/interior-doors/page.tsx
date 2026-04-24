@@ -1,12 +1,5 @@
-import { PageHero } from "@/components/layout/PageHero";
+import { redirect } from "next/navigation";
 
-export default function Page() {
-  return (
-    <div>
-      <PageHero title="Interior Doors" />
-      <div className="container section-padding">
-        <p className="text-gray-600">Content for Interior Doors is coming soon.</p>
-      </div>
-    </div>
-  );
+export default function InteriorDoorsRedirect() {
+  redirect("/products/doors-windows/interior-doors");
 }

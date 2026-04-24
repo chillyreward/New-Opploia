@@ -1,12 +1,5 @@
-import { PageHero } from "@/components/layout/PageHero";
+import { redirect } from "next/navigation";
 
-export default function Page() {
-  return (
-    <div>
-      <PageHero title="WPC Doors" />
-      <div className="container section-padding">
-        <p className="text-gray-600">Content for WPC Doors is coming soon.</p>
-      </div>
-    </div>
-  );
+export default function WPCDoorsRedirect() {
+  redirect("/products/doors-windows/wpc-doors");
 }

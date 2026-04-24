@@ -1,12 +1,5 @@
-import { PageHero } from "@/components/layout/PageHero";
+import { redirect } from "next/navigation";
 
-export default function Page() {
-  return (
-    <div>
-      <PageHero title="Hinged Door Wardrobe" />
-      <div className="container section-padding">
-        <p className="text-gray-600">Content for Hinged Door Wardrobe is coming soon.</p>
-      </div>
-    </div>
-  );
+export default function HingedDoorRedirect() {
+  redirect("/products/wardrobe/hinged-door-wardrobes");
 }

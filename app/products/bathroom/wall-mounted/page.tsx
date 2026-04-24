@@ -1,12 +1,5 @@
-import { PageHero } from "@/components/layout/PageHero";
+import { redirect } from "next/navigation";
 
-export default function Page() {
-  return (
-    <div>
-      <PageHero title="Wall Mounted Vanity" />
-      <div className="container section-padding">
-        <p className="text-gray-600">Content for Wall Mounted Vanity is coming soon.</p>
-      </div>
-    </div>
-  );
+export default function WallMountedRedirect() {
+  redirect("/products/bathroom/wall-mounted-floating-bathroom-vanities");
 }
