@@ -63,7 +63,7 @@ export const modernKitchenProducts: Product[] = [
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/puffy-series-neutral-color-closed-concept-kitchen-obk25l04/",
     "image": "https://www.oppoliahome.com/wp-content/uploads/2025/06/puffy-warm-color-closed-concept-kitchen-2.webp",
-    "slug": "puffy-series-neutral-color-closed-concept-kitchen-obk25L04",
+    "slug": "puffy-series-neutral-color-closed-concept-kitchen-obk25l04",
     "description": "A modern kitchen concept featuring puffy series neutral color closed concept kitchen, designed for a clean, functional, and premium residential interior."
   },
   {
@@ -73,7 +73,7 @@ export const modernKitchenProducts: Product[] = [
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/renaut-series-closed-concept-natural-wood-kitchen-obk25l03/",
     "image": "https://www.oppoliahome.com/wp-content/uploads/2025/06/renaut-wood-veneer-open-kitchen-1.webp",
-    "slug": "renaut-series-closed-concept-natural-wood-kitchen-obk25L03",
+    "slug": "renaut-series-closed-concept-natural-wood-kitchen-obk25l03",
     "description": "A warm modern kitchen using wood-inspired tones to create a natural, premium, and welcoming interior."
   },
   {
