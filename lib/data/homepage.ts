@@ -35,7 +35,7 @@ export const homepageData = {
       {
         title: "Wardrobe",
         description: "Intelligent storage solutions wrapped in uncompromising elegance.",
-        image: "https://www.oppoliahome.com/wp-content/uploads/2023/10/bedroom.jpg",
+        image: "https://www.oppoliahome.com/wp-content/uploads/2025/06/puffy-warm-color-bedroom-with-built-in-closet-1.webp",
         href: "/products/wardrobe",
         gridClass: "col-span-12 md:col-span-6 lg:col-span-4",
         aspectRatio: "aspect-[3/4]",
@@ -43,7 +43,7 @@ export const homepageData = {
       },
       {
         title: "Bathroom",
-        image: "https://www.oppoliahome.com/wp-content/uploads/2022/11/wall-mounted-bathroom-vanity-with-double-sink-1-410x252.jpg",
+        image: "https://www.oppoliahome.com/wp-content/uploads/2024/03/modern-elegance-bathroom-cabinet1-768x470.webp",
         href: "/products/bathroom",
         gridClass: "col-span-12 md:col-span-6 lg:col-span-5",
         aspectRatio: "aspect-square",
@@ -51,7 +51,7 @@ export const homepageData = {
       },
       {
         title: "Doors & Windows",
-        image: "https://www.oppoliahome.com/wp-content/uploads/2023/12/Interior-Doors.webp",
+        image: "https://www.oppoliahome.com/wp-content/uploads/2024/03/White-interior-door-with-red-stripes1-768x470.webp",
         href: "/products/doors-windows",
         gridClass: "col-span-12 md:col-span-6 lg:col-span-4",
         aspectRatio: "aspect-[4/5]",

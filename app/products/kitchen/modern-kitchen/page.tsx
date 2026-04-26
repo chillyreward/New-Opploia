@@ -2,7 +2,7 @@ import { modernKitchenPitches } from "@/lib/data/modern-kitchen-data";
 import { PitchSection } from "@/components/products/PitchSection";
 
 export const metadata = {
-  title: "Modern Kitchen Collections | OPPOLIA Kenya",
+  title: "Modern Kitchen Collections | Oppolia Woodworths",
   description: "Explore our curated pitches of modern kitchen designs, featuring high-gloss lacquer, minimalist wood, and high-end island solutions.",
 };
 

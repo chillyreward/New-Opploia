@@ -3,7 +3,7 @@ import { builtInWardrobeProducts } from "@/lib/data/built-in-wardrobe-data";
 import { ProductCard } from "@/components/products/ProductCard";
 
 export const metadata = {
-  title: "Built-In Wardrobe Collections | OPPOLIA Kenya",
+  title: "Built-In Wardrobe Collections | Oppolia Woodworths",
   description: "Seamlessly integrated storage solutions designed to maximize bedroom space with architectural elegance and premium finishes.",
 };
 

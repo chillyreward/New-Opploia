@@ -3,7 +3,7 @@ import { aluminumDoorWindowProducts } from "@/lib/data/aluminum-door-window-data
 import { ProductCard } from "@/components/products/ProductCard";
 
 export const metadata = {
-  title: "Aluminum Doors & Windows | OPPOLIA Kenya",
+  title: "Aluminum Doors & Windows | Oppolia Woodworths",
   description: "High-performance aluminum systems for modern architecture. Discover our range of sliding doors, casement windows, and sunrooms.",
 };
 

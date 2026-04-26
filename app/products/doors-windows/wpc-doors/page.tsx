@@ -3,7 +3,7 @@ import { wpcDoorProducts } from "@/lib/data/wpc-door-data";
 import { ProductCard } from "@/components/products/ProductCard";
 
 export const metadata = {
-  title: "WPC Door Collections | OPPOLIA Kenya",
+  title: "WPC Door Collections | Oppolia Woodworths",
   description: "Durable Wood Plastic Composite doors designed for high-performance interior separation and long-lasting elegance.",
 };
 

@@ -3,7 +3,7 @@ import { lShapeKitchenProducts } from "@/lib/data/l-shape-kitchen-data";
 import { ProductCard } from "@/components/products/ProductCard";
 
 export const metadata = {
-  title: "L-Shape Kitchen Collections | OPPOLIA Kenya",
+  title: "L-Shape Kitchen Collections | Oppolia Woodworths",
   description: "An open, adaptable layout perfect for integrating dining spaces and modern living with premium cabinetry.",
 };
 

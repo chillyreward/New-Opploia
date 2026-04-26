@@ -74,10 +74,11 @@ export function Footer() {
           <p>© {new Date().getFullYear()} Oppolia Woodworths Kenya. All rights reserved.</p>
           <div className="flex space-x-6">
             <span>📞 +254 724 523 064</span>
-                        <span>✉️ buire@opoliakenya.co.ke</span>
+            <span>✉️ bwire@oppoliakenya.co.ke</span>
           </div>
         </div>
       </div>
     </footer>
   );
 }
+

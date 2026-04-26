@@ -52,7 +52,7 @@ export default function PrivacyPolicyPage() {
           <section className="space-y-4">
             <h2 className="text-2xl font-serif text-oppolia-primary">5. Contact Us</h2>
             <p>
-              If you have any questions about this privacy policy or our privacy practices, please contact us at buire@opoliakenya.co.ke.
+              If you have any questions about this privacy policy or our privacy practices, please contact us at bwire@oppoliakenya.co.ke.
             </p>
           </section>
         </div>
@@ -60,3 +60,4 @@ export default function PrivacyPolicyPage() {
     </div>
   );
 }
+

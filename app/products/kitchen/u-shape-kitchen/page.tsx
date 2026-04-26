@@ -3,7 +3,7 @@ import { uShapeKitchenProducts } from "@/lib/data/u-shape-kitchen-data";
 import { ProductCard } from "@/components/products/ProductCard";
 
 export const metadata = {
-  title: "U-Shape Kitchen Collections | OPPOLIA Kenya",
+  title: "U-Shape Kitchen Collections | Oppolia Woodworths",
   description: "Maximum efficiency and storage with three connected walls of premium cabinetry, designed for the modern home.",
 };
 

@@ -3,7 +3,7 @@ import { walkInClosetProducts } from "@/lib/data/walk-in-closet-data";
 import { ProductCard } from "@/components/products/ProductCard";
 
 export const metadata = {
-  title: "Walk-In Closet Collections | OPPOLIA Kenya",
+  title: "Walk-In Closet Collections | Oppolia Woodworths",
   description: "Bespoke dressing rooms and expansive walk-in closet systems designed for ultimate organization and premium luxury.",
 };
 

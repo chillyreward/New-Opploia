@@ -3,7 +3,7 @@ import { hingedDoorWardrobeProducts } from "@/lib/data/hinged-door-wardrobe-data
 import { ProductCard } from "@/components/products/ProductCard";
 
 export const metadata = {
-  title: "Hinged Door Wardrobe Collections | OPPOLIA Kenya",
+  title: "Hinged Door Wardrobe Collections | Oppolia Woodworths",
   description: "Classic elegance meeting modern functionality. Explore our premium hinged-door wardrobe systems with bespoke finishes.",
 };
 

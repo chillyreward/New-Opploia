@@ -3,7 +3,7 @@ import { customWardrobeProducts } from "@/lib/data/custom-wardrobe-data";
 import { ProductCard } from "@/components/products/ProductCard";
 
 export const metadata = {
-  title: "Custom Wardrobe Collections | OPPOLIA Kenya",
+  title: "Custom Wardrobe Collections | Oppolia Woodworths",
   description: "Bespoke storage solutions tailored to your lifestyle. Discover our custom-built closets and master bedroom wardrobe systems.",
 };
 

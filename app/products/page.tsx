@@ -3,8 +3,8 @@ import Link from "next/link";
 import { RequestQuoteButton } from "@/components/ui/RequestQuoteButton";
 
 export const metadata = {
-  title: "Products | OPPOLIA Kenya",
-  description: "Explore our premium product catalog — kitchens, wardrobes, bathroom vanities, doors, whole-house solutions, and furniture.",
+  title: "Premium Custom Home Solutions & Collections | Oppolia Woodworths Kenya",
+  description: "Experience architectural excellence with Oppolia Woodworths. Explore our custom kitchens, wardrobes, bathrooms, and whole-home interiors.",
 };
 
 const mainCategories = [

@@ -2,7 +2,7 @@ import React from "react";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Bedroom & Wardrobe Collections | OPPOLIA Kenya",
+  title: "Premium Wardrobes & Custom Walk-in Closets | Oppolia Woodworths Kenya",
   description: "Bespoke wardrobe systems — custom built-ins, walk-in closets, and sliding or hinged door collections.",
 };
 

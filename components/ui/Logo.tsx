@@ -22,7 +22,7 @@ export function Logo() {
         </span>
       </div>
       <span className="text-[9px] font-sans font-semibold tracking-[0.4em] text-oppolia-accent mt-0.5 ml-1">
-        HOME
+        WOODWORTHS
       </span>
     </div>
   );

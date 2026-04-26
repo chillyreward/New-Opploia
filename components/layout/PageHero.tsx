@@ -17,7 +17,7 @@ export function PageHero({ title, description, className }: PageHeroProps) {
       <div className="container mx-auto px-4">
         <div className="max-w-3xl">
           <nav className="mb-4 text-sm text-gray-500 uppercase tracking-wider">
-            Oppolia Kenya / {title}
+            Oppolia Woodworths / {title}
           </nav>
           <h1 className="text-4xl md:text-5xl font-extrabold text-gray-900 mb-6">
             {title}

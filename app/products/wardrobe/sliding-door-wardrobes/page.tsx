@@ -3,7 +3,7 @@ import { slidingDoorWardrobeProducts } from "@/lib/data/sliding-door-wardrobe-da
 import { ProductCard } from "@/components/products/ProductCard";
 
 export const metadata = {
-  title: "Sliding Door Wardrobe Collections | OPPOLIA Kenya",
+  title: "Sliding Door Wardrobe Collections | Oppolia Woodworths",
   description: "Space-saving elegance and smooth functionality. Discover our premium sliding-door wardrobe systems for modern bedrooms.",
 };
 

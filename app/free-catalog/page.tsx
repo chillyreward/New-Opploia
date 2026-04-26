@@ -47,13 +47,13 @@ export default function FreeCataloguePage() {
       {/* HERO */}
       <section className="relative w-full h-[90vh] min-h-[640px] flex items-end overflow-hidden">
         <div className="absolute inset-0">
-          <img src="/images/catalogue/hero.png" alt="Oppolia Kenya Luxury Catalogue" className="w-full h-full object-cover object-center" />
+          <img src="/images/catalogue/hero.png" alt="Oppolia Woodworths Luxury Catalogue" className="w-full h-full object-cover object-center" />
           <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-transparent" />
         </div>
         <div className="relative z-10 w-full max-w-[1440px] mx-auto px-8 md:px-16 pb-24 pt-40">
-          <span className="block font-sans text-[10px] uppercase tracking-[0.3em] text-[#C8A96A] mb-6 font-semibold">Oppolia Kenya — Design Catalogue 2025</span>
+          <span className="block font-sans text-[10px] uppercase tracking-[0.3em] text-[#C8A96A] mb-6 font-semibold">Oppolia Woodworths — Design Catalogue 2025</span>
           <h1 className="font-serif font-light text-white text-5xl md:text-7xl leading-[1.05] tracking-[-0.02em] max-w-3xl mb-8">
-            Get the Oppolia Kenya<br />Free Catalogue
+            Get the Oppolia Woodworths<br />Free Catalogue
           </h1>
           <p className="font-sans text-white/80 text-lg leading-relaxed max-w-xl mb-12">
             Over 130 pages of premium kitchens, wardrobes, bathrooms, doors, whole-house solutions, and furniture — crafted for the discerning Kenyan homeowner.
@@ -136,12 +136,12 @@ export default function FreeCataloguePage() {
           <div className="lg:col-span-5 flex flex-col">
             <span className="block font-sans text-[10px] uppercase tracking-[0.3em] text-[#C8A96A] mb-6 font-semibold">Request Your Copy</span>
             <h2 className="font-serif font-light text-[#0D0D0D] text-4xl md:text-5xl leading-tight mb-8">Get the Catalogue Delivered to You</h2>
-            <p className="font-sans text-gray-600 text-base leading-relaxed mb-14">Fill in your details and an Oppolia Kenya specialist will send you the full digital catalogue. Printed editions are also available at our showrooms.</p>
+            <p className="font-sans text-gray-600 text-base leading-relaxed mb-14">Fill in your details and an Oppolia Woodworths specialist will send you the full digital catalogue. Printed editions are also available at our showrooms.</p>
             <div className="flex flex-col gap-9 border-t border-black/10 pt-12">
               {[
                 { icon: "location_on", label: "Showroom", text: "Mombasa Road, Nairobi, Kenya\nMon – Sat: 9:00 AM – 6:00 PM" },
                 { icon: "phone", label: "Phone", text: "+254 724 523 064" },
-                { icon: "mail", label: "Email", text: "buire@opoliakenya.co.ke" },
+                { icon: "mail", label: "Email", text: "bwire@oppoliakenya.co.ke" },
               ].map((item) => (
                 <div key={item.label} className="flex items-start gap-5">
                   <div className="w-11 h-11 border border-[#C8A96A]/30 flex items-center justify-center shrink-0">
@@ -163,7 +163,7 @@ export default function FreeCataloguePage() {
                   <span className="material-symbols-outlined text-white text-3xl">check</span>
                 </div>
                 <h3 className="font-serif font-light text-[#0D0D0D] text-3xl mb-4">Request Received</h3>
-                <p className="font-sans text-gray-600 text-base max-w-sm mx-auto">Thank you. An Oppolia Kenya specialist will send your catalogue within 24 hours.</p>
+                <p className="font-sans text-gray-600 text-base max-w-sm mx-auto">Thank you. An Oppolia Woodworths specialist will send your catalogue within 24 hours.</p>
                 <button onClick={() => { setSubmitted(false); setForm({ fullName: "", phone: "", email: "", projectType: "", message: "" }); }} className="mt-10 font-sans text-[10px] uppercase tracking-[0.2em] text-[#C8A96A] border-b border-[#C8A96A] pb-1 hover:text-[#0D0D0D] hover:border-[#0D0D0D] transition-colors duration-300 font-semibold">Submit Another Request</button>
               </div>
             ) : (
@@ -207,7 +207,7 @@ export default function FreeCataloguePage() {
         <div className="max-w-[1440px] mx-auto px-8 md:px-16 flex flex-col lg:flex-row items-center justify-between gap-16">
           <div>
             <span className="block font-sans text-[10px] uppercase tracking-[0.3em] text-[#C8A96A] mb-4 font-semibold">Begin Your Journey</span>
-            <h2 className="font-serif font-light text-white text-3xl md:text-5xl max-w-2xl leading-tight">Transform Your Space With Oppolia Kenya</h2>
+            <h2 className="font-serif font-light text-white text-3xl md:text-5xl max-w-2xl leading-tight">Transform Your Space With Oppolia Woodworths</h2>
           </div>
           <div className="flex flex-col sm:flex-row gap-5 shrink-0">
             <Link href="/products" className="inline-flex items-center justify-center px-12 py-5 bg-white text-black font-sans text-[11px] uppercase tracking-[0.25em] font-bold hover:bg-[#C8A96A] transition-colors duration-300">Explore Products</Link>
@@ -219,3 +219,4 @@ export default function FreeCataloguePage() {
     </div>
   );
 }
+

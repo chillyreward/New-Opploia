@@ -3,7 +3,7 @@ import { wholeHouseSolutionProducts } from "@/lib/data/whole-house-solution-data
 import { ProductCard } from "@/components/products/ProductCard";
 
 export const metadata = {
-  title: "Whole House Solutions | OPPOLIA Kenya",
+  title: "Whole House Solutions | Oppolia Woodworths",
   description: "Bespoke whole-house interior design and furniture customization. Coordinated luxury for your entire home, from living rooms to bedrooms.",
 };
 

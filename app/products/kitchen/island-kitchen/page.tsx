@@ -3,7 +3,7 @@ import { islandKitchenProducts } from "@/lib/data/island-kitchen-data";
 import { ProductCard } from "@/components/products/ProductCard";
 
 export const metadata = {
-  title: "Island Kitchen Collections | OPPOLIA Kenya",
+  title: "Island Kitchen Collections | Oppolia Woodworths",
   description: "The ultimate culinary centerpiece featuring a standalone central island for prep and gathering.",
 };
 

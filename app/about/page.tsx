@@ -30,7 +30,7 @@ export default function AboutPage() {
       <section className="relative h-[70vh] min-h-[600px] w-full flex items-center justify-center overflow-hidden">
         <Image
           src={images.hero}
-          alt="About Oppolia Kenya"
+          alt="About Oppolia Woodworths"
           fill
           className="object-cover object-center"
           priority
@@ -39,7 +39,7 @@ export default function AboutPage() {
         <div className="relative z-10 text-center text-white px-4 max-w-4xl mx-auto">
           <span className="text-sm tracking-[0.3em] uppercase mb-4 block">About Us</span>
           <h1 className="text-5xl md:text-7xl font-serif font-light mb-6">
-            Oppolia Kenya
+            Oppolia Woodworths
           </h1>
           <div className="w-24 h-[1px] bg-oppolia-accent mx-auto mb-8" />
           <p className="text-xl font-light opacity-90 leading-relaxed">
@@ -56,7 +56,7 @@ export default function AboutPage() {
             <h2 className="text-3xl md:text-5xl font-serif text-neutral-900 mb-6 leading-tight">Bringing Premium Customization to Kenya</h2>
             <div className="w-16 h-[1px] bg-neutral-200 mb-8" />
             <p className="text-neutral-600 font-light leading-relaxed mb-6 text-lg">
-              Oppolia Kenya is dedicated to providing Kenyan homeowners, developers, and designers with access to world-class fitted interiors.
+              Oppolia Woodworths is dedicated to providing Kenyan homeowners, developers, and designers with access to world-class fitted interiors.
             </p>
             <p className="text-neutral-600 font-light leading-relaxed text-lg">
               We specialize in premium whole-house customization, offering high-end cabinetry, luxurious wardrobes, vanities, interior doors, and bespoke furniture solutions designed to transform any space into a masterpiece of modern living.
@@ -155,7 +155,7 @@ export default function AboutPage() {
             <div className="hidden md:block w-1 h-1 bg-neutral-300 rounded-full" />
             <div className="flex items-center">
               <span className="uppercase tracking-wider">Email:</span>
-              <span className="ml-2 text-neutral-900">buire@opoliakenya.co.ke</span>
+              <span className="ml-2 text-neutral-900">bwire@oppoliakenya.co.ke</span>
             </div>
             <div className="hidden md:block w-1 h-1 bg-neutral-300 rounded-full" />
             <div className="flex items-center">
@@ -168,3 +168,4 @@ export default function AboutPage() {
     </div>
   );
 }
+

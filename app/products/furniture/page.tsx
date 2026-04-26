@@ -3,7 +3,7 @@ import { furnitureProducts } from "@/lib/data/furniture-data";
 import { ProductCard } from "@/components/products/ProductCard";
 
 export const metadata = {
-  title: "Premium Furniture Collection | OPPOLIA Kenya",
+  title: "Premium Furniture Collection | Oppolia Woodworths",
   description: "Bespoke sofas, dining tables, and cabinetry. Discover our curated collection of premium home furniture designed for modern luxury living.",
 };
 

@@ -21,19 +21,19 @@ export const mainNavigation: NavItem[] = [
       { 
         title: "Doors & Windows", 
         href: "/products/doors-windows",
-        image: "https://www.oppoliahome.com/wp-content/uploads/2023/12/Interior-Doors.webp",
+        image: "https://www.oppoliahome.com/wp-content/uploads/2024/03/White-interior-door-with-red-stripes1-768x470.webp",
         description: "Precision-engineered interior and exterior transitions."
       },
       { 
         title: "Wardrobe", 
         href: "/products/wardrobe",
-        image: "https://www.oppoliahome.com/wp-content/uploads/2023/10/bedroom.jpg", // Kept generic oppolia one if exists, else fallback
+        image: "https://www.oppoliahome.com/wp-content/uploads/2025/06/puffy-warm-color-bedroom-with-built-in-closet-1.webp", // Kept generic oppolia one if exists, else fallback
         description: "Intelligent storage solutions wrapped in uncompromising elegance."
       },
       { 
         title: "Bathroom", 
         href: "/products/bathroom",
-        image: "https://www.oppoliahome.com/wp-content/uploads/2022/11/wall-mounted-bathroom-vanity-with-double-sink-1-410x252.jpg",
+        image: "https://www.oppoliahome.com/wp-content/uploads/2024/03/modern-elegance-bathroom-cabinet1-768x470.webp",
         description: "Floating and freestanding vanities for the modern spa."
       },
       { 
@@ -72,8 +72,8 @@ export const mainNavigation: NavItem[] = [
     title: "Company",
     href: "/company",
     children: [
-      { title: "About Oppolia", href: "/about" },
-      { title: "Oppolia Factory", href: "/factory-tour" },
+      { title: "About Oppolia Woodworths", href: "/about" },
+      { title: "Oppolia Woodworths Factory", href: "/factory-tour" },
       { title: "Quality and After-Sales", href: "/quality-after-sales" },
       { title: "Our Team", href: "/team" },
     ],

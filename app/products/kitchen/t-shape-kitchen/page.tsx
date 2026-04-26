@@ -3,7 +3,7 @@ import { tShapeKitchenProducts } from "@/lib/data/t-shape-kitchen-data";
 import { ProductCard } from "@/components/products/ProductCard";
 
 export const metadata = {
-  title: "T-Shape Kitchen Collections | OPPOLIA Kenya",
+  title: "T-Shape Kitchen Collections | Oppolia Woodworths",
   description: "A bold architectural statement combining a main wall with a striking perpendicular peninsula for a dynamic kitchen experience.",
 };
 

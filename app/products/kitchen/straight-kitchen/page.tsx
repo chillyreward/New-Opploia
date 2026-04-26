@@ -3,7 +3,7 @@ import { straightKitchenProducts } from "@/lib/data/straight-kitchen-data";
 import { ProductCard } from "@/components/products/ProductCard";
 
 export const metadata = {
-  title: "Straight Kitchen Collections | OPPOLIA Kenya",
+  title: "Straight Kitchen Collections | Oppolia Woodworths",
   description: "A single, continuous wall of elegant cabinetry ideal for minimalist or compact spaces with premium finishes.",
 };
 

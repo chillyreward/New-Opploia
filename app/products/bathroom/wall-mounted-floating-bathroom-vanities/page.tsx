@@ -3,7 +3,7 @@ import { bathroomFloatingVanityProducts } from "@/lib/data/bathroom-floating-van
 import { ProductCard } from "@/components/products/ProductCard";
 
 export const metadata = {
-  title: "Wall Mounted & Floating Bathroom Vanities | OPPOLIA Kenya",
+  title: "Wall Mounted & Floating Bathroom Vanities | Oppolia Woodworths",
   description: "Modern architectural vanities that maximize space and style. Discover our premium wall-mounted bathroom storage solutions.",
 };
 

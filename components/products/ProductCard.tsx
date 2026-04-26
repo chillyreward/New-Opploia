@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Product } from "@/lib/data/modern-kitchen-data";
 import { cn } from "@/lib/utils";
 
@@ -14,10 +15,12 @@ export function ProductCard({ product, basePath }: ProductCardProps) {
       className="group flex flex-col bg-white overflow-hidden transition-all duration-500"
     >
       <div className="relative aspect-[4/3] overflow-hidden bg-gray-100">
-        <img
+        <Image
           src={product.image}
           alt={product.name}
-          className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
+          fill
+          className="object-cover transition-transform duration-700 ease-out group-hover:scale-110"
+          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
         />
         <div className="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors duration-500" />
       </div>

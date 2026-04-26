@@ -2,7 +2,7 @@ import React from "react";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Bathroom Collections | OPPOLIA Kenya",
+  title: "Modern Bathroom Vanities & Spa Solutions | Oppolia Woodworths Kenya",
   description: "Premium bathroom vanity collections — wall-mounted floating units and elegant freestanding floor designs.",
 };
 

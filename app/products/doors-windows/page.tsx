@@ -2,7 +2,7 @@ import React from "react";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Doors & Windows | OPPOLIA Kenya",
+  title: "Architectural Doors & Windows | Oppolia Woodworths Kenya",
   description: "Interior doors, WPC systems, and aluminium doors and windows designed for architectural precision and durability.",
 };
 

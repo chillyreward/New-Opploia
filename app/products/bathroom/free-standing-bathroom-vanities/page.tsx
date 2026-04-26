@@ -3,7 +3,7 @@ import { bathroomFreestandingVanityProducts } from "@/lib/data/bathroom-freestan
 import { ProductCard } from "@/components/products/ProductCard";
 
 export const metadata = {
-  title: "Free Standing Bathroom Vanities | OPPOLIA Kenya",
+  title: "Free Standing Bathroom Vanities | Oppolia Woodworths",
   description: "Bespoke floor-standing vanities combining classic stability with modern architectural design. Explore our premium bathroom storage.",
 };
 

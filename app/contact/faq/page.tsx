@@ -9,7 +9,7 @@ const faqData = [
     category: "Products & Customization",
     questions: [
       {
-        q: "What products does Oppolia Kenya offer?",
+        q: "What products does Oppolia Woodworths offer?",
         a: "We offer premium whole-house customization including modern kitchen cabinets, custom wardrobes, bathroom vanities, interior and exterior doors, windows, and curated freestanding furniture."
       },
       {
@@ -44,7 +44,7 @@ const faqData = [
       },
       {
         q: "Do you provide installation services in Kenya?",
-        a: "Yes. Our local Oppolia Kenya installation team consists of trained professionals who ensure your cabinetry and fixtures are installed flawlessly according to factory specifications."
+        a: "Yes. Our local Oppolia Woodworths installation team consists of trained professionals who ensure your cabinetry and fixtures are installed flawlessly according to factory specifications."
       }
     ]
   }

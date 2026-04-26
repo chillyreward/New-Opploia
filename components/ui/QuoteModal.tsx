@@ -81,7 +81,7 @@ export function QuoteModal({ isOpen, onClose, productName }: QuoteModalProps) {
             </div>
             <h3 className="font-serif text-3xl text-oppolia-primary mb-4">Request Received</h3>
             <p className="text-neutral-500 font-light max-w-sm mx-auto">
-              Thank you for your interest. A design consultant from Oppolia Kenya will contact you shortly to discuss your project.
+              Thank you for your interest. A design consultant from Oppolia Woodworths will contact you shortly to discuss your project.
             </p>
           </div>
         ) : (

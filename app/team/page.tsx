@@ -18,7 +18,7 @@ const teamMembers = [
   },
   {
     name: "Bwire",
-    role: "Ambassador, Oppolia Kenya",
+    role: "Ambassador, Oppolia Woodworths",
     image: images[0],
     description: "Leading our multiple sales teams serving retail, commercial, and franchise clients across East Africa."
   },
@@ -37,7 +37,7 @@ export default function TeamPage() {
       <section className="py-24 bg-neutral-50 border-b border-neutral-100">
         <div className="container mx-auto px-6 text-center max-w-4xl">
           <h1 className="text-4xl md:text-6xl font-serif font-light mb-6 tracking-wide text-neutral-900">
-            Meet the Oppolia Kenya Team
+            Meet the Oppolia Woodworths Team
           </h1>
           <div className="w-24 h-[1px] bg-oppolia-accent mx-auto mb-6" />
           <p className="text-lg text-neutral-600 font-light leading-relaxed">

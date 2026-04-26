@@ -3,7 +3,7 @@ import { interiorDoorProducts } from "@/lib/data/interior-door-data";
 import { ProductCard } from "@/components/products/ProductCard";
 
 export const metadata = {
-  title: "Interior Door Collections | OPPOLIA Kenya",
+  title: "Interior Door Collections | Oppolia Woodworths",
   description: "Bespoke interior doors combining architectural presence with premium finishes. Explore our collection of wooden, glass, and WPC doors.",
 };
 

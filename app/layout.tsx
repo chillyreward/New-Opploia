@@ -18,8 +18,8 @@ const notoSerif = Noto_Serif({
 });
 
 export const metadata: Metadata = {
-  title: "OPPOLIA Woodworths Kenya | High-End Custom Home Solutions",
-  description: "Experience luxury living with OPPOLIA Kenya. We offer premium kitchen cabinets, wardrobes, bathroom vanities, and whole-home custom solutions.",
+  title: "Oppolia Woodworths Kenya | Luxury Custom Home Solutions",
+  description: "Experience luxury living with Oppolia Woodworths. We offer premium kitchen cabinets, wardrobes, bathroom vanities, and whole-home custom solutions.",
 };
 
 export default function RootLayout({
