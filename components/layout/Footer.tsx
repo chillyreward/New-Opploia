@@ -49,8 +49,8 @@ export function Footer() {
           <div>
             <h4 className="text-sm font-semibold tracking-widest uppercase mb-6 text-white">Company</h4>
             <ul className="space-y-4">
-              <li><Link href="/about" className="text-white/60 hover:text-oppolia-accent transition-colors text-sm font-light">About Oppolia</Link></li>
-              <li><Link href="/factory-tour" className="text-white/60 hover:text-oppolia-accent transition-colors text-sm font-light">Factory Tour</Link></li>
+              <li><Link href="/about" className="text-white/60 hover:text-oppolia-accent transition-colors text-sm font-light">About Oppolia Woodworths</Link></li>
+              <li><Link href="/factory-tour" className="text-white/60 hover:text-oppolia-accent transition-colors text-sm font-light">Oppolia Woodworths Factory</Link></li>
               <li><Link href="/quality-after-sales" className="text-white/60 hover:text-oppolia-accent transition-colors text-sm font-light">Quality & After Sales</Link></li>
               <li><Link href="/team" className="text-white/60 hover:text-oppolia-accent transition-colors text-sm font-light">Our Team</Link></li>
             </ul>

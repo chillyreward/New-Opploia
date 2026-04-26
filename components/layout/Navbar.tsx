@@ -272,7 +272,7 @@ export function Navbar() {
               }}
               className="w-full bg-oppolia-accent text-white h-14 uppercase tracking-widest text-[11px] font-semibold rounded-none border-none"
             >
-              Book Consultation
+              Get Free Quote
             </Button>
           </div>
         </div>

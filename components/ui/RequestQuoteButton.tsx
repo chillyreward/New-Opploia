@@ -17,7 +17,7 @@ export function RequestQuoteButton({ productName, className, ...props }: Request
       className={className}
       {...props}
     >
-      {props.children || "Request Quote"}
+      {props.children || "Get Free Quote"}
     </Button>
   );
 }

@@ -27,7 +27,7 @@ export default function RequestConsultationPage() {
           <div className="flex flex-col h-full">
             <span className="text-xs tracking-widest uppercase text-oppolia-accent font-medium mb-4 block">Design Service</span>
             <h1 className="text-4xl md:text-5xl font-serif text-oppolia-primary mb-6 leading-tight">
-              Request a Consultation
+              Talk to a Designer
             </h1>
             <div className="w-16 h-[1px] bg-oppolia-accent mb-8" />
             <p className="text-oppolia-text/70 font-light leading-relaxed mb-10 text-lg max-w-md">

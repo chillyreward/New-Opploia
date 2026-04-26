@@ -18,7 +18,7 @@ export const productFamilies: ProductFamily[] = [
         title: "Kitchen",
         description: "The culinary centerpiece. Bespoke designs blending cutting-edge technology with artisanal craftsmanship.",
         href: "/products/kitchen",
-        image: "https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?q=80&w=2070&auto=format&fit=crop",
+        image: "https://www.oppoliahome.com/wp-content/uploads/2024/03/Two-Tone-Luxury-Style-Kitchen-Cabinets1-768x470.webp",
         subcategories: [
             { title: "Modern Kitchen", href: "/products/kitchen/modern-kitchen" },
             { title: "Island Kitchen", href: "/products/kitchen/island-kitchen" },
@@ -30,10 +30,10 @@ export const productFamilies: ProductFamily[] = [
     },
     {
         id: "bedroom",
-        title: "Bedroom",
+        title: "Wardrobe",
         description: "Your personal sanctuary. Intelligent storage solutions wrapped in uncompromising elegance.",
         href: "/products/wardrobe",
-        image: "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?q=80&w=2080&auto=format&fit=crop", // Luxury Wardrobe/Bedroom
+        image: "https://www.oppoliahome.com/wp-content/uploads/2023/06/dark-grey-custom-built-in-closet-with-island-obw23-m04-768x470.webp",
         subcategories: [
             { title: "Custom Wardrobes", href: "/products/wardrobe/custom-wardrobes" },
             { title: "Built-In Wardrobes", href: "/products/wardrobe/built-in-wardrobes" },
@@ -47,7 +47,7 @@ export const productFamilies: ProductFamily[] = [
         title: "Bathroom",
         description: "Refined tranquility. Floating and freestanding vanities crafted for the modern spa experience.",
         href: "/products/bathroom",
-        image: "https://images.unsplash.com/photo-1620626011761-996317b8d101?q=80&w=2069&auto=format&fit=crop", // Minimalist Bathroom
+        image: "https://www.oppoliahome.com/wp-content/uploads/2024/03/modern-elegance-bathroom-cabinet1-768x470.webp",
         subcategories: [
             { title: "Wall-Mounted", href: "/products/bathroom/wall-mounted" },
             { title: "Floating", href: "/products/bathroom/floating" },
@@ -59,7 +59,7 @@ export const productFamilies: ProductFamily[] = [
         title: "Doors & Windows",
         description: "The architectural threshold. Precision-engineered interior and exterior transitions.",
         href: "/products/doors-windows",
-        image: "https://images.unsplash.com/photo-1615873968403-89e068629265?q=80&w=2070&auto=format&fit=crop",
+        image: "https://www.oppoliahome.com/wp-content/uploads/2024/03/White-interior-door-with-red-stripes1-768x470.webp",
         subcategories: [
             { title: "Interior Doors", href: "/products/doors-windows/interior-doors" },
             { title: "WPC Doors", href: "/products/doors-windows/wpc-doors" },
@@ -71,7 +71,7 @@ export const productFamilies: ProductFamily[] = [
         title: "Whole Home Solutions",
         description: "Cohesive, integrated design language applied seamlessly across every room of your residence.",
         href: "/products/whole-house-solution",
-        image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=2067&auto=format&fit=crop", // Open plan living
+        image: "https://www.oppoliahome.com/wp-content/uploads/2024/05/alice-whole-house-design.webp",
         subcategories: [],
     },
     {
@@ -79,7 +79,7 @@ export const productFamilies: ProductFamily[] = [
         title: "Furniture",
         description: "Curated freestanding pieces to complement our bespoke architectural joinery.",
         href: "/products/furniture",
-        image: "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?q=80&w=2068&auto=format&fit=crop", // Premium furniture piece
+        image: "https://www.oppoliahome.com/wp-content/uploads/2026/04/Modern-living-room-with-wooden-fluted-wall-panels-Congo-project-2.webp",
         subcategories: [],
     },
 ];

@@ -99,6 +99,16 @@ export function LeadForm({ productName, source, className }: LeadFormProps) {
         </select>
       </div>
 
+      <div className="space-y-1.5">
+        <label htmlFor="message" className="text-[10px] uppercase tracking-widest text-neutral-400 font-semibold">Message</label>
+        <textarea
+          id="message"
+          rows={4}
+          placeholder="Tell us about your requirements..."
+          className="w-full bg-neutral-50 border border-neutral-100 px-4 py-3 focus:outline-none focus:border-oppolia-accent transition-colors text-sm font-light resize-none"
+        ></textarea>
+      </div>
+
       <Button 
         type="submit"
         disabled={isSubmitting}

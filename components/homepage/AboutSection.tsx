@@ -1,5 +1,6 @@
 import { homepageData } from "@/lib/data/homepage";
 import Link from "next/link";
+import { Logo } from "@/components/ui/Logo";
 
 export function AboutSection() {
   const { about } = homepageData;
@@ -9,6 +10,9 @@ export function AboutSection() {
       <div className="max-w-container-max mx-auto px-8 md:px-16 grid grid-cols-12 gap-8 lg:gap-24 items-center">
         {/* Text Content */}
         <div className="col-span-12 lg:col-span-5 order-2 lg:order-1 flex flex-col">
+          <div className="mb-12">
+            <Logo variant="brand" className="scale-75 origin-left" />
+          </div>
           <div className="w-16 h-px bg-oppolia-accent mb-8"></div> {/* Gold divider */}
           <h2 className="font-headline-lg text-headline-lg text-oppolia-primary mb-stack-lg">
             {about.heading}

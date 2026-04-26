@@ -27,7 +27,7 @@ export const mainNavigation: NavItem[] = [
       { 
         title: "Wardrobe", 
         href: "/products/wardrobe",
-        image: "https://www.oppoliahome.com/wp-content/uploads/2025/06/puffy-warm-color-bedroom-with-built-in-closet-1.webp", // Kept generic oppolia one if exists, else fallback
+        image: "https://www.oppoliahome.com/wp-content/uploads/2023/06/dark-grey-custom-built-in-closet-with-island-obw23-m04-768x470.webp",
         description: "Intelligent storage solutions wrapped in uncompromising elegance."
       },
       { 
@@ -82,7 +82,6 @@ export const mainNavigation: NavItem[] = [
     title: "Contact",
     href: "/contact",
     children: [
-      { title: "Request a Consultation", href: "/contact/request-consultation" },
       { title: "FAQ", href: "/contact/faq" },
     ],
   },

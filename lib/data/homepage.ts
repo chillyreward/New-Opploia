@@ -35,7 +35,7 @@ export const homepageData = {
       {
         title: "Wardrobe",
         description: "Intelligent storage solutions wrapped in uncompromising elegance.",
-        image: "https://www.oppoliahome.com/wp-content/uploads/2025/06/puffy-warm-color-bedroom-with-built-in-closet-1.webp",
+        image: "https://www.oppoliahome.com/wp-content/uploads/2023/06/dark-grey-custom-built-in-closet-with-island-obw23-m04-768x470.webp",
         href: "/products/wardrobe",
         gridClass: "col-span-12 md:col-span-6 lg:col-span-4",
         aspectRatio: "aspect-[3/4]",

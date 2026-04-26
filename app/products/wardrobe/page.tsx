@@ -19,7 +19,7 @@ const wardrobeSubcategories = [
     title: "Built-In Wardrobes",
     description: "Seamlessly integrated wardrobe systems that maximize storage and create a clean, architectural bedroom aesthetic.",
     href: "/products/wardrobe/built-in-wardrobes",
-    image: "https://www.oppoliahome.com/wp-content/uploads/2025/06/puffy-warm-color-bedroom-with-built-in-closet-1.webp",
+    image: "https://www.oppoliahome.com/wp-content/uploads/2023/06/dark-grey-custom-built-in-closet-with-island-obw23-m04-768x470.webp",
   },
   {
     id: "walk-in-closet",

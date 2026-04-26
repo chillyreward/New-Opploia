@@ -113,7 +113,7 @@ export default function ProductsPage() {
           <RequestQuoteButton
             className="inline-flex items-center justify-center px-12 py-5 border border-white text-white font-label-caps tracking-[0.2em] hover:bg-white hover:text-oppolia-primary transition-all duration-300 uppercase text-xs bg-transparent"
           >
-            Book a Consultation
+            Get Free Quote
           </RequestQuoteButton>
         </div>
       </section>

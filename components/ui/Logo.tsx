@@ -1,29 +1,33 @@
-export function Logo() {
+import { cn } from "@/lib/utils";
+
+interface LogoProps {
+  variant?: "navbar" | "brand";
+  className?: string;
+}
+
+export function Logo({ variant = "navbar", className }: LogoProps) {
+  const isBrand = variant === "brand";
+  
   return (
-    <div className="flex flex-col items-center justify-center select-none cursor-pointer">
-      <div className="relative inline-flex items-center">
-        {/* Roof accent over the first 'O' */}
-        <svg
-          className="absolute -top-3 left-[0.2rem] w-6 h-3 text-oppolia-accent"
-          viewBox="0 0 24 12"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <path
-            d="M12 1L1 10M12 1L23 10"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          />
-        </svg>
-        <span className="font-serif text-3xl font-light tracking-[0.2em] text-white">
-          OPOLIA
+    <div className={cn(
+      "flex flex-col items-center justify-center select-none",
+      isBrand ? "bg-[#1A2340] px-12 py-8 min-w-[320px] aspect-[2/1]" : "bg-transparent",
+      className
+    )}>
+      <div className="flex flex-col items-center justify-center">
+        <span className={cn(
+          "font-serif text-4xl md:text-5xl font-bold tracking-[0.1em] leading-none mb-2",
+          "text-white"
+        )}>
+          OPPÔLIA
+        </span>
+        <span className={cn(
+          "font-serif text-[10px] md:text-[12px] font-medium tracking-[0.6em] leading-none",
+          isBrand ? "text-[#BFA046]" : "text-white"
+        )}>
+          WOODWORTHS
         </span>
       </div>
-      <span className="text-[9px] font-sans font-semibold tracking-[0.4em] text-oppolia-accent mt-0.5 ml-1">
-        WOODWORTHS
-      </span>
     </div>
   );
 }
