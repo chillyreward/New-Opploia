@@ -5,7 +5,8 @@ import React from "react";
 export function WhatsAppFloat() {
   return (
     <a
-      href="https://wa.me/254700000000" // Placeholder number
+      href="https://wa.me/254724523064?text=Hello%2C%20this%20is%20Oppolia%20Kenya.%20I'm%20interested%20in%20your%20products%20and%20would%20like%20to%20request%20more%20information." 
+
       target="_blank"
       rel="noopener noreferrer"
       className="fixed bottom-6 right-6 z-[150] w-14 h-14 bg-[#25D366] rounded-full shadow-2xl flex items-center justify-center hover:scale-110 transition-transform duration-300 group"

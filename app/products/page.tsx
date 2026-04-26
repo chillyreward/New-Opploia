@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import { RequestQuoteButton } from "@/components/ui/RequestQuoteButton";
 
 export const metadata = {
   title: "Products | OPPOLIA Kenya",
@@ -109,12 +110,11 @@ export default function ProductsPage() {
             Our design consultants will guide you through the entire collection to find solutions 
             that perfectly match your vision, space, and lifestyle.
           </p>
-          <a
-            href="/contact/business-meeting-reservations"
-            className="inline-flex items-center justify-center px-12 py-5 border border-white text-white font-label-caps tracking-[0.2em] hover:bg-white hover:text-oppolia-primary transition-all duration-300 uppercase text-xs"
+          <RequestQuoteButton
+            className="inline-flex items-center justify-center px-12 py-5 border border-white text-white font-label-caps tracking-[0.2em] hover:bg-white hover:text-oppolia-primary transition-all duration-300 uppercase text-xs bg-transparent"
           >
             Book a Consultation
-          </a>
+          </RequestQuoteButton>
         </div>
       </section>
     </main>

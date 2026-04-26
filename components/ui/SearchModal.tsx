@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { productFamilies } from "@/lib/data/product";
+import { allProducts, SearchProduct } from "@/lib/data/all-products";
 
 interface SearchModalProps {
   isOpen: boolean;
@@ -33,30 +34,33 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
 
   const searchQuery = query.toLowerCase().trim();
 
-  // Smart search logic
-  let exactMatches: any[] = [];
-  let relatedCategories: any[] = [];
+  // Search results
+  let matchingProducts: SearchProduct[] = [];
+  let suggestedCategories: any[] = [];
 
   if (searchQuery) {
-    productFamilies.forEach((family) => {
-      // Check family match
-      if (family.title.toLowerCase().includes(searchQuery) || family.description.toLowerCase().includes(searchQuery)) {
-        exactMatches.push({ type: 'category', title: family.title, href: family.href });
+    // 1. Find matching products
+    matchingProducts = allProducts.filter(product => 
+      product.name.toLowerCase().includes(searchQuery) || 
+      product.category.toLowerCase().includes(searchQuery)
+    ).slice(0, 8); // Limit results for better UI
+
+    // 2. Find matching categories if no products found or for suggestions
+    const matchingCategoryFamilies = productFamilies.filter(family => 
+      family.title.toLowerCase().includes(searchQuery) || 
+      family.description.toLowerCase().includes(searchQuery)
+    );
+
+    if (matchingProducts.length === 0) {
+      // If no products found, suggest categories
+      if (matchingCategoryFamilies.length > 0) {
+        suggestedCategories = matchingCategoryFamilies.slice(0, 3);
       } else {
-        relatedCategories.push({ type: 'category', title: family.title, href: family.href });
+        // Fallback to general categories if nothing matches at all
+        suggestedCategories = productFamilies.slice(0, 3);
       }
-
-      // Check subcategories match
-      family.subcategories.forEach((sub) => {
-        if (sub.title.toLowerCase().includes(searchQuery)) {
-          exactMatches.push({ type: 'product', title: sub.title, href: sub.href, parent: family.title });
-        }
-      });
-    });
+    }
   }
-
-  // If no exact matches, pick some top-level categories to suggest
-  const suggestions = relatedCategories.slice(0, 3);
 
   return (
     <div className="fixed inset-0 z-[200] flex items-start justify-center pt-[10vh]">
@@ -67,7 +71,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
       />
       
       {/* Modal */}
-      <div className="relative w-full max-w-3xl bg-white shadow-2xl p-8 mx-4 animate-in fade-in zoom-in-95 duration-200">
+      <div className="relative w-full max-w-4xl bg-white shadow-2xl p-8 mx-4 animate-in fade-in zoom-in-95 duration-200">
         <div className="flex items-center border-b border-oppolia-neutral pb-4 mb-6">
           <svg className="w-6 h-6 text-oppolia-primary mr-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
@@ -75,7 +79,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
           <input
             autoFocus
             type="text"
-            placeholder="Search products, categories, or keywords..."
+            placeholder="Search products, collections, or materials..."
             className="w-full text-2xl font-light text-oppolia-primary focus:outline-none placeholder:text-neutral-300"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
@@ -87,66 +91,77 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
           </button>
         </div>
 
-        <div className="min-h-[300px] max-h-[60vh] overflow-y-auto pr-2">
+        <div className="min-h-[300px] max-h-[65vh] overflow-y-auto pr-2 custom-scrollbar">
           {!searchQuery ? (
             <div className="flex flex-col items-center justify-center h-[300px] text-neutral-400 font-light">
-              <p>Type to start searching our collections</p>
+              <p className="text-sm tracking-widest uppercase mb-2">Discovery</p>
+              <p className="text-lg">What are you looking for today?</p>
             </div>
-          ) : exactMatches.length > 0 ? (
-            <div className="space-y-6">
-              <h3 className="text-xs uppercase tracking-widest text-oppolia-accent font-medium mb-4">Search Results</h3>
-              <ul className="space-y-2">
-                {exactMatches.map((match, idx) => (
-                  <li key={idx}>
+          ) : matchingProducts.length > 0 ? (
+            <div className="space-y-8">
+              <div>
+                <h3 className="text-[10px] uppercase tracking-[0.3em] text-oppolia-accent font-bold mb-6">Product Results ({matchingProducts.length})</h3>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  {matchingProducts.map((product) => (
                     <Link 
-                      href={match.href}
+                      key={product.id}
+                      href={product.href}
                       onClick={onClose}
-                      className="block p-4 border border-transparent hover:border-oppolia-neutral hover:bg-neutral-50 transition-all group"
+                      className="flex items-center gap-4 p-3 border border-neutral-100 hover:border-oppolia-accent hover:shadow-sm transition-all group"
                     >
-                      <div className="flex justify-between items-center">
-                        <div>
-                          <p className="font-serif text-lg text-oppolia-primary group-hover:text-oppolia-accent transition-colors">
-                            {match.title}
-                          </p>
-                          {match.parent && (
-                            <p className="text-xs text-neutral-500 mt-1 uppercase tracking-wider">{match.parent} Collection</p>
-                          )}
-                        </div>
-                        <span className="text-neutral-300 group-hover:text-oppolia-accent transition-colors">→</span>
+                      <div className="w-20 h-20 bg-neutral-50 overflow-hidden shrink-0">
+                        <img 
+                          src={product.image} 
+                          alt={product.name}
+                          className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                        />
+                      </div>
+                      <div className="min-w-0">
+                        <p className="font-serif text-base text-oppolia-primary truncate group-hover:text-oppolia-accent transition-colors">
+                          {product.name}
+                        </p>
+                        <p className="text-[10px] text-neutral-500 mt-1 uppercase tracking-widest">{product.category}</p>
                       </div>
                     </Link>
-                  </li>
-                ))}
-              </ul>
+                  ))}
+                </div>
+              </div>
             </div>
           ) : (
-            <div className="space-y-8 animate-in fade-in slide-in-from-bottom-2">
-              <div className="bg-neutral-50 p-6 border border-neutral-100 text-center">
-                <p className="text-lg text-oppolia-primary font-serif mb-2">
-                  No exact matches found for "{query}"
+            <div className="space-y-10 animate-in fade-in slide-in-from-bottom-4 duration-500">
+              <div className="bg-neutral-50 p-8 border border-neutral-100 text-center">
+                <p className="text-xl text-oppolia-primary font-serif mb-2">
+                  No exact match found for "{query}"
                 </p>
-                <p className="text-neutral-500 font-light">
-                  However, we recommend exploring these related categories.
+                <p className="text-neutral-500 font-light max-w-md mx-auto">
+                  We couldn't find exactly what you were looking for, but you might find it in these collections.
                 </p>
               </div>
 
               <div>
-                <h3 className="text-xs uppercase tracking-widest text-oppolia-accent font-medium mb-4">Suggested Categories</h3>
-                <ul className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                  {suggestions.map((sug, idx) => (
-                    <li key={idx}>
-                      <Link 
-                        href={sug.href}
-                        onClick={onClose}
-                        className="block p-4 border border-oppolia-neutral hover:border-oppolia-accent hover:shadow-md transition-all group text-center"
-                      >
-                        <p className="font-serif text-oppolia-primary group-hover:text-oppolia-accent transition-colors">
-                          {sug.title}
+                <h3 className="text-[10px] uppercase tracking-[0.3em] text-oppolia-accent font-bold mb-6 text-center">Explore Similar Categories</h3>
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                  {suggestedCategories.map((family) => (
+                    <Link 
+                      key={family.id}
+                      href={family.href}
+                      onClick={onClose}
+                      className="relative h-40 overflow-hidden group"
+                    >
+                      <img 
+                        src={family.image} 
+                        alt={family.title}
+                        className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
+                      />
+                      <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors" />
+                      <div className="absolute inset-0 flex items-center justify-center">
+                        <p className="font-serif text-xl text-white tracking-wide">
+                          {family.title}
                         </p>
-                      </Link>
-                    </li>
+                      </div>
+                    </Link>
                   ))}
-                </ul>
+                </div>
               </div>
             </div>
           )}

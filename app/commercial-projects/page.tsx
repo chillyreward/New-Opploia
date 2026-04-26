@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/Button";
+import { RequestQuoteButton } from "@/components/ui/RequestQuoteButton";
 
 const projects = [
   {
@@ -110,11 +111,9 @@ export default function CommercialProjectsPage() {
           <p className="text-neutral-600 mb-10 leading-relaxed font-light">
             Looking for a reliable manufacturing partner for your next commercial development? Contact our B2B team to discuss volume pricing, custom specifications, and supply chain logistics.
           </p>
-          <Link href="/contact/business-meeting-reservations">
-            <Button className="bg-black text-white px-10 h-14 text-xs tracking-widest uppercase hover:bg-oppolia-accent">
-              Schedule B2B Consultation
-            </Button>
-          </Link>
+          <RequestQuoteButton className="bg-black text-white px-10 h-14 text-xs tracking-widest uppercase hover:bg-oppolia-accent">
+            Schedule B2B Consultation
+          </RequestQuoteButton>
         </div>
       </section>
     </div>

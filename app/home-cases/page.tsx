@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/Button";
+import { RequestQuoteButton } from "@/components/ui/RequestQuoteButton";
 
 const projects = [
   {
@@ -160,6 +161,17 @@ export default function HomeCasesPage() {
               </div>
             ))}
           </div>
+        </div>
+      {/* CTA Section */}
+      <section className="py-24 bg-oppolia-primary text-white text-center">
+        <div className="container mx-auto px-6 max-w-3xl">
+          <h2 className="text-3xl md:text-5xl font-serif mb-8 italic">Ready to transform your home?</h2>
+          <p className="text-white/70 mb-10 font-light text-lg">
+            Connect with our design consultants and bring international luxury to your living space.
+          </p>
+          <RequestQuoteButton className="bg-oppolia-accent text-white px-12 h-14 uppercase tracking-widest text-xs hover:bg-white hover:text-oppolia-primary transition-all duration-300 border-none">
+            Get Started
+          </RequestQuoteButton>
         </div>
       </section>
     </div>

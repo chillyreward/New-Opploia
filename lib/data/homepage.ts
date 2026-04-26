@@ -4,11 +4,11 @@ export const homepageData = {
     subtitle: "Architectural excellence meets meticulous craftsmanship. Discover bespoke solutions tailored for the most discerning palates.",
     primaryCta: {
       text: "EXPLORE COLLECTIONS",
-      href: "/collections",
+      href: "/products",
     },
     secondaryCta: {
       text: "VIEW PROJECTS",
-      href: "/projects",
+      href: "/showcase",
     },
     image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBsUPBkc4dYJPwYRtJ3fpizlGPm1MoSPdSZJIjbTGRhtSouwmQt1Hw46puH1nlqEadVVlrhF4VT4eippdel7zT53pQoGA8XTLT82GxMjzbU70XxX1ccxYV6F2g6wYkVDgE2WWpK2oS_tkCebSri9J0MtJvjiEk00aq7phpvPj9B-prkLcV7JSaVsaWcSY4JiCsyKStsogD4frgmRQNMw3Q0wkzRbtX8GzgK6aiQRwuP7-9y3TdodhGBLaQm0aXAgtA2UWC6ZtevH_w",
   },
@@ -21,7 +21,7 @@ export const homepageData = {
     title: "Curated Spaces",
     viewAllLink: {
       text: "VIEW ALL CATEGORIES",
-      href: "/categories",
+      href: "/products",
     },
     items: [
       {
@@ -83,7 +83,7 @@ export const homepageData = {
     ],
     cta: {
       text: "DISCOVER OUR STORY",
-      href: "/story",
+      href: "/about",
     },
     image: "https://lh3.googleusercontent.com/aida-public/AB6AXuA0mQQlX0xB_8qXKyzux17SNPHvnEh5kBiFhBjWhvmhlXDZ1WXRKgqBgdmR1LttPgng6kGJPybcxo9hXgfvJ3Cb-SISFFpe7u_veo5H7OVbdoLzTNblf5zUMoeLnoJpqx-AV5P75v6PbqNg6Cc_quqEn0ufkDt9DJc-ZYJ_FeuznQWCxPzoPBHiv1iWPHUZ8uWSVgOxVnbtt9ZFsu0xcKohlE7MSwBiXN7SHf9LDRgsCS6oupwIkHfHO6TVVeF8AFTEXJY6Q_6eqvw",
   },

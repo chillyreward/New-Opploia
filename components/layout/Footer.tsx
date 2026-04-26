@@ -73,8 +73,8 @@ export function Footer() {
         <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0 text-white/50 text-xs font-light">
           <p>© {new Date().getFullYear()} Oppolia Woodworths Kenya. All rights reserved.</p>
           <div className="flex space-x-6">
-            <span>📞 +254 700 000000</span>
-            <span>✉️ info@oppoliakenya.com</span>
+            <span>📞 +254 724 523 064</span>
+                        <span>✉️ buire@opoliakenya.co.ke</span>
           </div>
         </div>
       </div>

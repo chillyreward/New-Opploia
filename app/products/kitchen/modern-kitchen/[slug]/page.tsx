@@ -1,6 +1,7 @@
 import { modernKitchenProducts } from "@/lib/data/modern-kitchen-data";
 import Link from "next/link";
 import { Button } from "@/components/ui/Button";
+import { RequestQuoteButton } from "@/components/ui/RequestQuoteButton";
 
 interface ProductPageProps {
   params: Promise<{
@@ -87,9 +88,10 @@ export default async function ModernKitchenProductPage({ params }: ProductPagePr
           </p>
           
           <div className="flex flex-col space-y-4">
-            <Button className="w-full py-8 text-xs tracking-[0.3em] uppercase bg-oppolia-primary text-white hover:bg-oppolia-accent transition-all duration-500 shadow-lg hover:shadow-oppolia-accent/20">
-              Request Quote
-            </Button>
+            <RequestQuoteButton 
+              productName={product.name}
+              className="w-full py-8 text-xs tracking-[0.3em] uppercase bg-oppolia-primary text-white hover:bg-oppolia-accent transition-all duration-500 shadow-lg hover:shadow-oppolia-accent/20"
+            />
             <a 
               href={product.productUrl} 
               target="_blank" 

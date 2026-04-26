@@ -98,7 +98,7 @@ export default function RequestConsultationPage() {
                     id="phone" 
                     required
                     className="w-full border-b border-oppolia-neutral bg-transparent py-3 focus:outline-none focus:border-oppolia-accent transition-colors font-light text-oppolia-primary"
-                    placeholder="+254 700 000000"
+                    placeholder="+254 724 523 064"
                   />
                 </div>
               </div>

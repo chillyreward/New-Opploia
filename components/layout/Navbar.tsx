@@ -8,9 +8,10 @@ import { mainNavigation, NavItem } from "@/lib/navigation";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
 import { Logo } from "@/components/ui/Logo";
-import { SearchModal } from "@/components/ui/SearchModal";
+import { useQuote } from "@/components/providers/QuoteProvider";
 
 export function Navbar() {
+  const { openQuoteModal } = useQuote();
   const [isSearchOpen, setIsSearchOpen] = React.useState(false);
   const [isVisible, setIsVisible] = React.useState(true);
   const [isAtTop, setIsAtTop] = React.useState(true);
@@ -122,13 +123,12 @@ export function Navbar() {
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
               </svg>
             </button>
-            <Link href="/contact/request-consultation">
-              <Button 
-                className="hidden md:flex bg-oppolia-accent text-white hover:bg-white hover:text-oppolia-primary transition-colors text-[10px] tracking-[0.2em] h-10 px-6 rounded-none cursor-pointer"
-              >
-                REQUEST QUOTE
-              </Button>
-            </Link>
+            <Button 
+              onClick={() => openQuoteModal()}
+              className="hidden md:flex bg-oppolia-accent text-white hover:bg-white hover:text-oppolia-primary transition-colors text-[10px] tracking-[0.2em] h-10 px-6 rounded-none cursor-pointer"
+            >
+              REQUEST QUOTE
+            </Button>
             
             <button 
               className="lg:hidden p-2 text-white focus:outline-none"
@@ -264,11 +264,15 @@ export function Navbar() {
           </nav>
           
           <div className="mt-12 pt-10 border-t border-white/10 flex flex-col space-y-4">
-            <Link href="/contact/request-consultation" onClick={() => setIsMobileMenuOpen(false)}>
-              <Button className="w-full bg-oppolia-accent text-white h-14 uppercase tracking-widest text-[11px] font-semibold rounded-none border-none">
-                Book Consultation
-              </Button>
-            </Link>
+            <Button 
+              onClick={() => {
+                setIsMobileMenuOpen(false);
+                openQuoteModal();
+              }}
+              className="w-full bg-oppolia-accent text-white h-14 uppercase tracking-widest text-[11px] font-semibold rounded-none border-none"
+            >
+              Book Consultation
+            </Button>
           </div>
         </div>
       </div>

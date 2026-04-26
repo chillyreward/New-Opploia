@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import React, { useState } from "react";
 import Link from "next/link";
@@ -141,7 +141,7 @@ export default function FreeCataloguePage() {
               {[
                 { icon: "location_on", label: "Showroom", text: "Mombasa Road, Nairobi, Kenya\nMon – Sat: 9:00 AM – 6:00 PM" },
                 { icon: "phone", label: "Phone", text: "+254 700 000 000" },
-                { icon: "mail", label: "Email", text: "info@oppoliakenya.com" },
+                { icon: "mail", label: "Email", text: "buire@opoliakenya.co.ke" },
               ].map((item) => (
                 <div key={item.label} className="flex items-start gap-5">
                   <div className="w-11 h-11 border border-[#C8A96A]/30 flex items-center justify-center shrink-0">

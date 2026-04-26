@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/Button";
+import { RequestQuoteButton } from "@/components/ui/RequestQuoteButton";
 
 const images = {
   capacity: "https://www.oppoliahome.com/wp-content/uploads/2023/09/Capacity.webp",
@@ -131,11 +132,9 @@ export default function FactoryTourPage() {
           <p className="text-neutral-500 max-w-2xl mx-auto mb-10 font-light text-lg">
             Whether you are a homeowner, developer, or designer, our team is ready to discuss how our manufacturing capabilities can serve your next project.
           </p>
-          <Link href="/contact/business-meeting-reservations">
-            <Button className="bg-black text-white px-10 h-14 uppercase tracking-widest text-xs hover:bg-oppolia-accent">
-              Book a Consultation
-            </Button>
-          </Link>
+          <RequestQuoteButton className="bg-black text-white px-10 h-14 uppercase tracking-widest text-xs hover:bg-oppolia-accent">
+            Book a Consultation
+          </RequestQuoteButton>
         </div>
       </section>
     </div>

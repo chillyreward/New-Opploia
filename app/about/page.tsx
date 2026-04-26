@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/Button";
+import { RequestQuoteButton } from "@/components/ui/RequestQuoteButton";
 
 const images = {
   hero: "https://www.oppoliahome.com/wp-content/uploads/2024/05/alice-whole-house-design.webp",
@@ -142,11 +143,9 @@ export default function AboutPage() {
           <p className="text-neutral-500 mb-12 font-light text-xl">
             Book a consultation with our local design experts in Kenya and discover the Oppolia difference.
           </p>
-          <Link href="/contact/business-meeting-reservations">
-            <Button className="bg-black text-white px-12 h-16 uppercase tracking-widest text-sm hover:bg-oppolia-accent">
-              Book a Consultation
-            </Button>
-          </Link>
+          <RequestQuoteButton className="bg-black text-white px-12 h-16 uppercase tracking-widest text-sm hover:bg-oppolia-accent">
+            Book a Consultation
+          </RequestQuoteButton>
           
           <div className="mt-16 flex flex-col md:flex-row justify-center items-center gap-8 text-neutral-500 font-light text-sm">
             <div className="flex items-center">
@@ -156,12 +155,12 @@ export default function AboutPage() {
             <div className="hidden md:block w-1 h-1 bg-neutral-300 rounded-full" />
             <div className="flex items-center">
               <span className="uppercase tracking-wider">Email:</span>
-              <span className="ml-2 text-neutral-900">info@oppoliakenya.com</span>
+              <span className="ml-2 text-neutral-900">buire@opoliakenya.co.ke</span>
             </div>
             <div className="hidden md:block w-1 h-1 bg-neutral-300 rounded-full" />
             <div className="flex items-center">
               <span className="uppercase tracking-wider">Phone:</span>
-              <span className="ml-2 text-neutral-900">+254 700 000000</span>
+              <span className="ml-2 text-neutral-900">+254 724 523 064</span>
             </div>
           </div>
         </div>

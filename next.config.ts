@@ -8,6 +8,7 @@ const nextConfig: NextConfig = {
       { protocol: 'https', hostname: 'i.pinimg.com', pathname: '/**' },
       { protocol: 'https', hostname: 'www.oppoliahome.com', pathname: '/**' },
       { protocol: 'https', hostname: 'oppoliahome.com', pathname: '/**' },
+      { protocol: 'https', hostname: 'lh3.googleusercontent.com', pathname: '/**' },
     ],
   },
 };
