@@ -133,7 +133,7 @@ export default function QualityAfterSalesPage() {
             </Button>
           </Link>
           <div className="mt-8 flex items-center justify-center space-x-8 text-neutral-400 text-sm font-light">
-            <p>📞 +254 (0) 700 000 000</p>
+            <p>📞 +254 724 523 064</p>
             <p>✉️ bwire@oppoliakenya.co.ke</p>
           </div>
         </div>

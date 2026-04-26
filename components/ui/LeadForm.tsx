@@ -78,7 +78,7 @@ export function LeadForm({ productName, source, className }: LeadFormProps) {
             required
             type="tel"
             id="phone"
-            placeholder="+254 --- --- ---"
+            placeholder="+254 724 523 064"
             className="w-full bg-neutral-50 border border-neutral-100 px-4 py-3 focus:outline-none focus:border-oppolia-accent transition-colors text-sm font-light"
           />
         </div>
@@ -112,7 +112,7 @@ export function LeadForm({ productName, source, className }: LeadFormProps) {
       <Button 
         type="submit"
         disabled={isSubmitting}
-        className="w-full py-4 text-xs tracking-[0.3em] uppercase bg-oppolia-accent text-white hover:bg-oppolia-primary transition-all duration-500 shadow-lg mt-2"
+        className="w-full py-4 text-xs tracking-[0.3em] uppercase bg-oppolia-accent text-white hover:bg-oppolia-primary transition-all duration-500 shadow-lg mt-2 border-none"
       >
         {isSubmitting ? "Processing..." : "Get Free Quote"}
       </Button>

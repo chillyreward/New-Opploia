@@ -129,7 +129,7 @@ export function QuoteModal({ isOpen, onClose, productName }: QuoteModalProps) {
                     required
                     type="tel"
                     id="phone"
-                    placeholder="+254 --- --- ---"
+                    placeholder="+254 724 523 064"
                     className="w-full bg-neutral-50 border border-neutral-100 px-4 py-3 focus:outline-none focus:border-oppolia-accent transition-colors text-sm font-light"
                   />
                 </div>
@@ -159,9 +159,9 @@ export function QuoteModal({ isOpen, onClose, productName }: QuoteModalProps) {
               </div>
 
               <Button 
-                type="submit"
+                type="submit" 
                 disabled={isSubmitting}
-                className="w-full py-5 text-xs tracking-[0.3em] uppercase bg-oppolia-primary text-white hover:bg-oppolia-accent transition-all duration-500 shadow-xl mt-4"
+                className="w-full py-5 text-xs tracking-[0.3em] uppercase bg-oppolia-primary text-white hover:bg-oppolia-accent transition-all duration-500 shadow-xl mt-4 border-none"
               >
                 {isSubmitting ? "Processing..." : "Get Free Quote"}
               </Button>

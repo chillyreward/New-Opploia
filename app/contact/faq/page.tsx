@@ -47,6 +47,19 @@ const faqData = [
         a: "Yes. Our local Oppolia Woodworths installation team consists of trained professionals who ensure your cabinetry and fixtures are installed flawlessly according to factory specifications."
       }
     ]
+  },
+  {
+    category: "Warranty & After-Sales",
+    questions: [
+      {
+        q: "What is the warranty period for Oppolia products?",
+        a: "We provide comprehensive warranties on all our cabinetry and hardware. Typically, our cabinets come with a 5-year warranty, and hardware like Blum or Hettich carries its own manufacturer lifetime warranty."
+      },
+      {
+        q: "How do I request maintenance or after-sales support?",
+        a: "You can contact our local support team in Nairobi via phone at +254 724 523 064 or email bwire@oppoliakenya.co.ke. We respond to all maintenance requests within 24-48 business hours."
+      }
+    ]
   }
 ];
 
@@ -62,12 +75,12 @@ export default function FAQPage() {
       {/* Hero Section */}
       <section className="py-24 bg-oppolia-primary text-white text-center">
         <div className="container mx-auto px-6 max-w-3xl">
-          <h1 className="text-4xl md:text-6xl font-serif font-light mb-6 tracking-wider">
+          <h1 className="text-4xl md:text-6xl font-serif font-light mb-6 tracking-wider uppercase">
             Frequently Asked Questions
           </h1>
           <div className="w-16 h-[1px] bg-oppolia-accent mx-auto mb-6" />
           <p className="text-lg font-light opacity-90 leading-relaxed text-neutral-300">
-            Find answers to common questions about our products, customization process, pricing, and installation services.
+            Find answers to common questions about our products, customization process, pricing, delivery, and installation services.
           </p>
         </div>
       </section>
@@ -118,11 +131,21 @@ export default function FAQPage() {
           <p className="text-oppolia-text/70 mb-8 font-light">
             Our design consultants are ready to assist you with any specific inquiries regarding your project.
           </p>
-          <Link href="/contact/request-consultation">
-            <Button className="bg-oppolia-primary text-white px-10 h-14 uppercase tracking-widest text-xs hover:bg-oppolia-accent">
-              Contact Our Team
-            </Button>
-          </Link>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <Link href="/contact/request-consultation">
+              <Button className="bg-oppolia-primary text-white px-10 h-14 uppercase tracking-widest text-xs hover:bg-oppolia-accent border-none">
+                Get Free Quote
+              </Button>
+            </Link>
+            <a 
+              href="https://wa.me/254724523064"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center bg-[#25D366] text-white px-10 h-14 uppercase tracking-widest text-xs font-bold hover:scale-105 transition-transform shadow-md"
+            >
+              WhatsApp Us
+            </a>
+          </div>
         </div>
       </section>
     </div>

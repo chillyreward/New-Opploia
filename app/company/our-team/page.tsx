@@ -1,12 +1,2 @@
-import { PageHero } from "@/components/layout/PageHero";
-
-export default function Page() {
-  return (
-    <div>
-      <PageHero title="Our Team" />
-      <div className="container section-padding">
-        <p className="text-gray-600">Content for Our Team is coming soon.</p>
-      </div>
-    </div>
-  );
-}
+import { redirect } from "next/navigation";
+export default function Redirect() { redirect("/team"); }
