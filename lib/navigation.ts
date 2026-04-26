@@ -20,13 +20,13 @@ export const mainNavigation: NavItem[] = [
       },
       { 
         title: "Doors & Windows", 
-        href: "/products/doors-and-windows",
+        href: "/products/doors-windows",
         image: "https://www.oppoliahome.com/wp-content/uploads/2023/12/Interior-Doors.webp",
         description: "Precision-engineered interior and exterior transitions."
       },
       { 
-        title: "Bedroom", 
-        href: "/products/bedroom",
+        title: "Wardrobe", 
+        href: "/products/wardrobe",
         image: "https://www.oppoliahome.com/wp-content/uploads/2023/10/bedroom.jpg", // Kept generic oppolia one if exists, else fallback
         description: "Intelligent storage solutions wrapped in uncompromising elegance."
       },
@@ -38,7 +38,7 @@ export const mainNavigation: NavItem[] = [
       },
       { 
         title: "Whole Home Solution", 
-        href: "/products/whole-home-solutions",
+        href: "/products/whole-house-solution",
         image: "https://www.oppoliahome.com/wp-content/uploads/2024/05/alice-whole-house-design.webp",
         description: "Cohesive, integrated design language across every room."
       },

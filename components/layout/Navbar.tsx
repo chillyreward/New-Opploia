@@ -8,8 +8,10 @@ import { mainNavigation, NavItem } from "@/lib/navigation";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
 import { Logo } from "@/components/ui/Logo";
+import { SearchModal } from "@/components/ui/SearchModal";
 
 export function Navbar() {
+  const [isSearchOpen, setIsSearchOpen] = React.useState(false);
   const [isVisible, setIsVisible] = React.useState(true);
   const [isAtTop, setIsAtTop] = React.useState(true);
   const [activeMenu, setActiveMenu] = React.useState<string | null>(null);
@@ -111,17 +113,22 @@ export function Navbar() {
           </nav>
 
           <div className="flex items-center space-x-6 z-[101]">
-            <Link 
-              href="/contact/request-consultation"
-              className="hidden md:block text-[10px] uppercase tracking-[0.25em] font-medium text-white/80 hover:text-white transition-colors"
+            <button 
+              onClick={() => setIsSearchOpen(true)}
+              className="text-white hover:text-oppolia-accent transition-colors p-2 hidden md:block"
+              aria-label="Search"
             >
-              Consultation
+              <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+              </svg>
+            </button>
+            <Link href="/contact/request-consultation">
+              <Button 
+                className="hidden md:flex bg-oppolia-accent text-white hover:bg-white hover:text-oppolia-primary transition-colors text-[10px] tracking-[0.2em] h-10 px-6 rounded-none cursor-pointer"
+              >
+                REQUEST QUOTE
+              </Button>
             </Link>
-            <Button 
-              className="hidden md:flex bg-oppolia-accent text-white hover:bg-white hover:text-oppolia-primary transition-colors text-[10px] tracking-[0.2em] h-10 px-6 rounded-none"
-            >
-              REQUEST QUOTE
-            </Button>
             
             <button 
               className="lg:hidden p-2 text-white focus:outline-none"
@@ -272,6 +279,8 @@ export function Navbar() {
           activeMenu ? "opacity-100 backdrop-blur-sm" : "opacity-0"
         )}
       />
+
+      <SearchModal isOpen={isSearchOpen} onClose={() => setIsSearchOpen(false)} />
     </>
   );
 }

@@ -17,8 +17,8 @@ const teamMembers = [
     description: "Oppolia collaborates with Italian designers to enhance global competitiveness and bring European flair to African homes."
   },
   {
-    name: "David K.", // Placeholder for localized Kenyan team
-    role: "Kenya Sales Director",
+    name: "Bwire",
+    role: "Ambassador, Oppolia Kenya",
     image: images[0],
     description: "Leading our multiple sales teams serving retail, commercial, and franchise clients across East Africa."
   },
