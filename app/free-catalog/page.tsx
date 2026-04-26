@@ -140,7 +140,7 @@ export default function FreeCataloguePage() {
             <div className="flex flex-col gap-9 border-t border-black/10 pt-12">
               {[
                 { icon: "location_on", label: "Showroom", text: "Mombasa Road, Nairobi, Kenya\nMon – Sat: 9:00 AM – 6:00 PM" },
-                { icon: "phone", label: "Phone", text: "+254 700 000 000" },
+                { icon: "phone", label: "Phone", text: "+254 724 523 064" },
                 { icon: "mail", label: "Email", text: "buire@opoliakenya.co.ke" },
               ].map((item) => (
                 <div key={item.label} className="flex items-start gap-5">
@@ -170,7 +170,7 @@ export default function FreeCataloguePage() {
               <form onSubmit={handleSubmit} className="grid grid-cols-1 sm:grid-cols-2 gap-7">
                 {[
                   { id: "fullName", label: "Full Name *", type: "text", placeholder: "Your full name", required: true, cols: 1 },
-                  { id: "phone", label: "Phone Number *", type: "tel", placeholder: "+254 700 000 000", required: true, cols: 1 },
+                  { id: "phone", label: "Phone Number *", type: "tel", placeholder: "+254 724 523 064", required: true, cols: 1 },
                   { id: "email", label: "Email Address *", type: "email", placeholder: "you@example.com", required: true, cols: 2 },
                 ].map((field) => (
                   <div key={field.id} className={`flex flex-col gap-2 ${field.cols === 2 ? "sm:col-span-2" : ""}`}>

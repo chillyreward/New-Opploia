@@ -7,7 +7,7 @@ const projects = [
   {
     id: "home-case-01",
     title: "Modern Beige Whole-House Customization Project in Kinshasa, Congo",
-    link: "/home-cases/home-case-01", // Placeholder route for now
+    link: "/home-cases/home-case-01",
     image: "https://www.oppoliahome.com/wp-content/uploads/2026/04/Modern-living-room-with-wooden-fluted-wall-panels-Congo-project-2.webp",
     description: "A modern beige whole-house customization case featuring warm tones, fitted furniture, and coordinated room design."
   },
@@ -162,6 +162,8 @@ export default function HomeCasesPage() {
             ))}
           </div>
         </div>
+      </section>
+
       {/* CTA Section */}
       <section className="py-24 bg-oppolia-primary text-white text-center">
         <div className="container mx-auto px-6 max-w-3xl">

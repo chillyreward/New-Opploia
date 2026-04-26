@@ -9,6 +9,7 @@ import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
 import { Logo } from "@/components/ui/Logo";
 import { useQuote } from "@/components/providers/QuoteProvider";
+import { SearchModal } from "@/components/ui/SearchModal";
 
 export function Navbar() {
   const { openQuoteModal } = useQuote();
