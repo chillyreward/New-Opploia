@@ -16,13 +16,15 @@ export function Logo({ variant = "navbar", className }: LogoProps) {
     )}>
       <div className="flex flex-col items-center justify-center">
         <span className={cn(
-          "font-serif text-4xl md:text-5xl font-bold tracking-[0.1em] leading-none mb-2",
+          "font-serif font-bold tracking-[0.1em] leading-none mb-1",
+          isBrand ? "text-4xl md:text-5xl mb-2" : "text-xl md:text-2xl",
           "text-white"
         )}>
           OPPÔLIA
         </span>
         <span className={cn(
-          "font-serif text-[10px] md:text-[12px] font-medium tracking-[0.6em] leading-none",
+          "font-serif font-medium tracking-[0.6em] leading-none",
+          isBrand ? "text-[10px] md:text-[12px]" : "text-[6px] md:text-[7px]",
           isBrand ? "text-[#BFA046]" : "text-white"
         )}>
           WOODWORTHS

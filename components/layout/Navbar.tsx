@@ -80,14 +80,16 @@ export function Navbar() {
           "fixed top-0 left-0 right-0 z-[100] transition-all duration-500 ease-in-out border-b border-white/5",
           isVisible ? "translate-y-0" : "-translate-y-full",
           isAtTop 
-            ? "bg-oppolia-primary/95 py-6" 
-            : "bg-oppolia-primary py-4 shadow-sm"
+            ? "bg-oppolia-primary/95 py-4 md:py-6" 
+            : "bg-oppolia-primary py-3 md:py-4 shadow-sm"
         )}
       >
-        <div className="container mx-auto px-6 md:px-12 flex items-center justify-between">
-          <Link href="/" className="z-[101] transition-opacity hover:opacity-80">
-            <Logo />
-          </Link>
+        <div className="w-full px-4 md:px-8 flex items-center justify-between">
+          <div className="flex items-center">
+            <Link href="/" className="z-[101] transition-opacity hover:opacity-80">
+              <Logo />
+            </Link>
+          </div>
 
           <nav className="hidden lg:flex items-center space-x-10 h-full">
             {mainNavigation.map((item) => (
