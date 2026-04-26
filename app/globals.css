@@ -2,10 +2,11 @@
 
 @theme {
   /* Brand Palette */
-  --color-oppolia-primary: #0D0D0D;
-  --color-oppolia-accent: #C8A96A;
-  --color-oppolia-background: #F8F6F1;
-  --color-oppolia-text: #111111;
+  --color-oppolia-primary: #0B1F3A; /* Deep Navy */
+  --color-oppolia-accent: #BFA046; /* Gold */
+  --color-oppolia-background: #FFFFFF; /* White */
+  --color-oppolia-text: #111111; /* Dark Gray / Black */
+  --color-oppolia-neutral: #E5E5E5; /* Light Gray */
 
   /* Spacing */
   --spacing-section-gap: 166px;
