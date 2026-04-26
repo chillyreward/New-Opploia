@@ -12,9 +12,37 @@ export function WhatsAppFloat() {
       className="fixed bottom-6 right-6 z-[150] w-14 h-14 bg-[#25D366] rounded-full shadow-2xl flex items-center justify-center hover:scale-110 transition-transform duration-300 group"
       aria-label="Chat on WhatsApp"
     >
-      {/* Tooltip */}
-      <div className="absolute right-full mr-4 bg-white text-oppolia-primary text-xs font-medium px-4 py-2 rounded-lg shadow-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none whitespace-nowrap">
-        Chat with our Designers
+      {/* Tooltip / Label / Quick Options */}
+      <div className="absolute right-0 bottom-full mb-4 opacity-0 group-hover:opacity-100 transition-all duration-500 pointer-events-none group-hover:pointer-events-auto">
+        <div className="bg-white border border-oppolia-accent/20 rounded-xl shadow-2xl p-4 min-w-[200px]">
+          <div className="flex items-center gap-2 mb-4 px-2 pb-2 border-b border-neutral-100">
+            <span className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
+            <span className="text-[10px] uppercase tracking-widest font-bold text-oppolia-primary">Designer Online</span>
+          </div>
+          <div className="flex flex-col gap-1">
+            <a 
+              href="https://wa.me/254724523064?text=I'd%20like%20to%20get%20pricing%20for%20Oppolia%20designs." 
+              className="px-3 py-2 text-xs text-neutral-600 hover:bg-neutral-50 hover:text-oppolia-accent transition-colors flex items-center justify-between group/link"
+            >
+              Get Pricing
+              <span className="opacity-0 group-hover/link:opacity-100 transition-opacity">→</span>
+            </a>
+            <a 
+              href="https://wa.me/254724523064?text=I'm%20interested%20in%20customizing%20an%20Oppolia%20design." 
+              className="px-3 py-2 text-xs text-neutral-600 hover:bg-neutral-50 hover:text-oppolia-accent transition-colors flex items-center justify-between group/link"
+            >
+              Customize Design
+              <span className="opacity-0 group-hover/link:opacity-100 transition-opacity">→</span>
+            </a>
+            <a 
+              href="https://wa.me/254724523064?text=I'd%20like%20to%20book%20a%20design%20consultation." 
+              className="px-3 py-2 text-xs text-neutral-600 hover:bg-neutral-50 hover:text-oppolia-accent transition-colors flex items-center justify-between group/link"
+            >
+              Book Consultation
+              <span className="opacity-0 group-hover/link:opacity-100 transition-opacity">→</span>
+            </a>
+          </div>
+        </div>
       </div>
       
       {/* SVG Icon */}

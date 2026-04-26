@@ -1,7 +1,12 @@
+"use client";
+
 import Link from "next/link";
 import { Logo } from "@/components/ui/Logo";
+import { useQuote } from "@/components/providers/QuoteProvider";
 
 export function Footer() {
+  const { openQuoteModal } = useQuote();
+
   return (
     <footer className="bg-oppolia-primary text-white pt-20 pb-10 border-t border-white/10 mt-auto">
       <div className="container mx-auto px-6 md:px-12">
@@ -17,7 +22,7 @@ export function Footer() {
             </p>
             
             {/* Social Icons */}
-            <div className="flex space-x-5">
+            <div className="flex space-x-5 mb-10">
               <a href="#" className="text-white/50 hover:text-oppolia-accent transition-colors" aria-label="LinkedIn">
                 <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
               </a>
@@ -31,6 +36,13 @@ export function Footer() {
                 <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg>
               </a>
             </div>
+            
+            <button
+              onClick={() => openQuoteModal()}
+              className="px-8 py-3 bg-oppolia-accent text-white text-[10px] uppercase tracking-[0.2em] font-bold hover:bg-white hover:text-oppolia-primary transition-all duration-500 shadow-lg"
+            >
+              Get Free Quote
+            </button>
           </div>
 
           {/* Company Links */}
@@ -58,23 +70,46 @@ export function Footer() {
           </div>
 
           {/* Support Links */}
+          <div className="lg:col-span-2">
+            <h4 className="text-sm font-semibold tracking-widest uppercase mb-6 text-white">Our Location</h4>
+            <div className="w-full h-48 bg-white/5 rounded-sm overflow-hidden border border-white/10 mb-4">
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127641.17387158705!2d36.707307!3d-1.3032036!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f1172d84d49a7%3A0xf7cf0254b297924c!2sNairobi%2C%20Kenya!5e0!3m2!1sen!2ske!4v1714131234567!5m2!1sen!2ske" 
+                width="100%" 
+                height="100%" 
+                style={{ border: 0 }} 
+                allowFullScreen={true} 
+                loading="lazy" 
+                referrerPolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+            <p className="text-[10px] text-white/50 uppercase tracking-[0.2em]">Nairobi, Kenya</p>
+          </div>
+
+          {/* Support Links column was here, I'll combine it or move it */}
           <div>
             <h4 className="text-sm font-semibold tracking-widest uppercase mb-6 text-white">Support</h4>
             <ul className="space-y-4">
               <li><Link href="/contact/request-consultation" className="text-white/60 hover:text-oppolia-accent transition-colors text-sm font-light">Contact Us</Link></li>
               <li><Link href="/contact/faq" className="text-white/60 hover:text-oppolia-accent transition-colors text-sm font-light">FAQ</Link></li>
-              <li><Link href="/terms-and-conditions" className="text-white/60 hover:text-oppolia-accent transition-colors text-sm font-light">Terms & Conditions</Link></li>
-              <li><Link href="/privacy-policy" className="text-white/60 hover:text-oppolia-accent transition-colors text-sm font-light">Privacy Policy</Link></li>
             </ul>
           </div>
 
         </div>
 
-        <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0 text-white/50 text-xs font-light">
-          <p>© {new Date().getFullYear()} Oppolia Woodworths Kenya. All rights reserved.</p>
-          <div className="flex space-x-6">
-            <span>📞 +254 724 523 064</span>
-            <span>✉️ bwire@oppoliakenya.co.ke</span>
+        <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center space-y-6 md:space-y-0 text-white/50 text-[10px] uppercase tracking-widest font-light">
+          <div className="flex flex-col md:flex-row items-center gap-6">
+            <p>© {new Date().getFullYear()} Oppolia Woodworths Kenya.</p>
+            <span className="hidden md:block w-px h-3 bg-white/20"></span>
+            <p>Serving Nairobi, Rongai, Langata & across Kenya</p>
+          </div>
+          <div className="flex space-x-8">
+            <span className="flex items-center gap-2">
+              <span className="text-oppolia-accent">📞</span> +254 724 523 064
+            </span>
+            <span className="flex items-center gap-2">
+              <span className="text-oppolia-accent">✉️</span> bwire@oppoliakenya.co.ke
+            </span>
           </div>
         </div>
       </div>

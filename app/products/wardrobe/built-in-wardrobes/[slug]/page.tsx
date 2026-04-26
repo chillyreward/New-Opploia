@@ -2,6 +2,7 @@ import { builtInWardrobeProducts } from "@/lib/data/built-in-wardrobe-data";
 import Link from "next/link";
 import { Button } from "@/components/ui/Button";
 import { RequestQuoteButton } from "@/components/ui/RequestQuoteButton";
+import { ProductLeadSection } from "@/components/products/ProductLeadSection";
 
 interface ProductPageProps {
   params: Promise<{
@@ -103,6 +104,8 @@ export default async function BuiltInWardrobeProductPage({ params }: ProductPage
           </div>
         </div>
       </div>
+
+      <ProductLeadSection productName={product.name} />
 
       {/* Recommended/Back CTA */}
       <section className="py-24 border-t border-black/5">

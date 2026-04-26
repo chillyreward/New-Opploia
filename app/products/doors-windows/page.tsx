@@ -2,8 +2,8 @@ import React from "react";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Architectural Doors & Windows | Oppolia Woodworths Kenya",
-  description: "Interior doors, WPC systems, and aluminium doors and windows designed for architectural precision and durability.",
+  title: "Interior Doors Kenya | Modern Architectural Door Designs",
+  description: "Premium interior doors in Kenya. Modern designs, architectural precision, and durable finishes. High-end Italian style for luxury Kenyan homes.",
 };
 
 const doorsSubcategories = [

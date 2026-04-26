@@ -4,6 +4,8 @@ import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { WhatsAppFloat } from "@/components/ui/WhatsAppFloat";
+import { StickyCTA } from "@/components/ui/StickyCTA";
+import { ExitIntentModal } from "@/components/ui/ExitIntentModal";
 import { QuoteProvider } from "@/components/providers/QuoteProvider";
 
 const manrope = Manrope({
@@ -41,6 +43,8 @@ export default function RootLayout({
           <main className="flex-grow">{children}</main>
           <Footer />
           <WhatsAppFloat />
+          <StickyCTA />
+          <ExitIntentModal />
         </QuoteProvider>
       </body>
     </html>

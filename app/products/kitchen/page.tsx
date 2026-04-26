@@ -2,8 +2,8 @@ import React from "react";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Luxury Kitchen Cabinets & Modern Designs | Oppolia Woodworths Kenya",
-  description: "Explore our premium architectural kitchen layouts including Modern, Island, U-Shape, L-Shape, Straight, and T-Shape.",
+  title: "Kitchen Cabinets Kenya | Luxury Modern Kitchen Designs",
+  description: "Explore premium kitchen cabinets in Kenya. High-end architectural kitchen layouts including Modern, Island, U-Shape, and L-Shape. Get a free quote today.",
 };
 
 const kitchenSubcategories = [

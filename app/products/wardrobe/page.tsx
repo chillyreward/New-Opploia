@@ -2,8 +2,8 @@ import React from "react";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Premium Wardrobes & Custom Walk-in Closets | Oppolia Woodworths Kenya",
-  description: "Bespoke wardrobe systems — custom built-ins, walk-in closets, and sliding or hinged door collections.",
+  title: "Wardrobes Nairobi | Custom Walk-in Closets Kenya",
+  description: "Bespoke wardrobes in Nairobi, Kenya. Custom built-in closets, luxury walk-in wardrobes, and sliding door solutions. Architectural excellence for your home.",
 };
 
 const wardrobeSubcategories = [

@@ -4,6 +4,8 @@ import { CategoryGrid } from "@/components/homepage/CategoryGrid";
 import { AboutSection } from "@/components/homepage/AboutSection";
 import { SignatureStrip } from "@/components/homepage/SignatureStrip";
 import { RevealSection } from "@/components/ui/RevealSection";
+import { TrustSection } from "@/components/ui/TrustSection";
+import { Testimonials } from "@/components/ui/Testimonials";
 
 export default function Home() {
   return (
@@ -12,6 +14,14 @@ export default function Home() {
       
       <RevealSection>
         <VisualBreakSection />
+      </RevealSection>
+      
+      <RevealSection>
+        <TrustSection />
+      </RevealSection>
+
+      <RevealSection>
+        <Testimonials />
       </RevealSection>
       
       <RevealSection>
