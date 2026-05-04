@@ -5,50 +5,50 @@ import { kitchenImages } from "@/lib/data/image-maps/kitchenImages";
 
 export const metadata = {
   title: "Kitchen Cabinets Kenya | Luxury Modern Kitchen Designs",
-  description: "Explore premium kitchen cabinets in Kenya. High-end architectural kitchen layouts including Modern, Island, U-Shape, and L-Shape. Get a free quote today.",
+  description: "Explore premium kitchen cabinets in Kenya. High-end architectural kitchen layouts including Modern, Island, U-Shaped, and L-Shaped. Get a free quote today.",
 };
 
 const kitchenSubcategories = [
   {
-    id: "modern",
+    id: "modern-kitchen",
     title: "Modern Kitchen",
     description: "Sleek, minimal, and contemporary designs with clean lines and premium finishes.",
     href: "/products/kitchen/modern-kitchen",
     image: kitchenImages.modern,
   },
   {
-    id: "island",
+    id: "island-kitchen",
     title: "Island Kitchen",
     description: "The ultimate culinary centerpiece featuring a standalone central island for prep and gathering.",
     href: "/products/kitchen/island-kitchen",
     image: kitchenImages.island,
   },
   {
-    id: "u-shape",
-    title: "U-Shape Kitchen",
+    id: "u-shaped-kitchen",
+    title: "U-Shaped Kitchen",
     description: "Maximum efficiency and storage with three connected walls of premium cabinetry.",
-    href: "/products/kitchen/u-shape-kitchen",
+    href: "/products/kitchen/u-shaped-kitchen",
     image: kitchenImages.uShape,
   },
   {
-    id: "l-shape",
-    title: "L-Shape Kitchen",
+    id: "l-shaped-kitchen",
+    title: "L-Shaped Kitchen",
     description: "An open, adaptable layout perfect for integrating dining spaces and modern living.",
-    href: "/products/kitchen/l-shape-kitchen",
+    href: "/products/kitchen/l-shaped-kitchen",
     image: kitchenImages.lShape,
   },
   {
-    id: "straight",
+    id: "straight-kitchen",
     title: "Straight Kitchen",
     description: "A single, continuous wall of elegant cabinetry ideal for minimalist or compact spaces.",
     href: "/products/kitchen/straight-kitchen",
     image: kitchenImages.straight,
   },
   {
-    id: "t-shape",
-    title: "T-Shape Kitchen",
+    id: "t-shaped-kitchen",
+    title: "T-Shaped Kitchen",
     description: "A bold architectural statement combining a main wall with a striking perpendicular peninsula.",
-    href: "/products/kitchen/t-shape-kitchen",
+    href: "/products/kitchen/t-shaped-kitchen",
     image: kitchenImages.tShape,
   },
 ];

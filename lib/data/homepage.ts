@@ -10,12 +10,10 @@ export const homepageData = {
       text: "VIEW PROJECTS",
       href: "/showcase",
     },
-    // paste your local image path here: "/images/products/..."
     image: "/images/homepage/hero.png",
   },
   visualBreak: {
     title: "Where Design Meets Precision",
-    // paste your local image path here: "/images/products/..."
     image: "/images/homepage/precision.png",
   },
   categoryGrid: {
@@ -29,17 +27,15 @@ export const homepageData = {
       {
         title: "Kitchen",
         description: "Bespoke culinary spaces blending technology with craftsmanship.",
-        // paste your local image path here: "/images/products/..."
         image: "/images/products/kitchen/modern-kitchen/modern-white-scandinavian-kitchen-design-obk22-l01-1.jpg",
         href: "/products/kitchen",
         gridClass: "col-span-12 lg:col-span-8",
         aspectRatio: "aspect-[4/3]",
       },
       {
-        title: "Wardrobe",
+        title: "Bedroom & Wardrobes",
         description: "Intelligent storage solutions wrapped in uncompromising elegance.",
-        // paste your local image path here: "/images/products/..."
-        image: "/images/products/bedroom-wardrobes/walk-in-closet/Luxury-Italian-Style-Walk-in-Closet-with-Glass-Doors-obw22-l01-1.jpg",
+        image: "/images/products/bedroom-wardrobes/walk-in-closets/Luxury-Italian-Style-Walk-in-Closet-with-Glass-Doors-obw22-l01-1.jpg",
         href: "/products/bedroom-wardrobes",
         gridClass: "col-span-12 md:col-span-6 lg:col-span-4",
         aspectRatio: "aspect-[3/4]",
@@ -47,8 +43,8 @@ export const homepageData = {
       },
       {
         title: "Bathroom",
-        // paste your local image path here: "/images/products/..."
-        image: "/images/products/bathroom/wall-mounted-floating-vanities/luxury-bathroom-vanities-floating-design-obv22-my-1.jpg",
+        description: "Sophisticated vanity systems for the modern sanctuary.",
+        image: "/images/products/bathroom/wall-mounted-vanities/luxury-bathroom-vanities-floating-design-obv22-my-1.jpg",
         href: "/products/bathroom",
         gridClass: "col-span-12 md:col-span-6 lg:col-span-5",
         aspectRatio: "aspect-square",
@@ -56,8 +52,8 @@ export const homepageData = {
       },
       {
         title: "Doors & Windows",
-        // paste your local image path here: "/images/products/..."
-        image: "/images/products/doors-windows/aluminum-doors-windows/Slim-Frame-Aluminum-Sliding-Door-System-1.jpg",
+        description: "Precision-engineered transitions for architectural excellence.",
+        image: "/images/products/doors-windows/aluminium-doors-windows/Slim-Frame-Aluminum-Sliding-Door-System-1.jpg",
         href: "/products/doors-windows",
         gridClass: "col-span-12 md:col-span-6 lg:col-span-4",
         aspectRatio: "aspect-[4/5]",
@@ -65,7 +61,7 @@ export const homepageData = {
       },
       {
         title: "Whole Home Solution",
-        // paste your local image path here: "/images/products/..."
+        description: "Coordinated interior systems that unify your entire residence.",
         image: "/images/products/home-solutions/modern-whole-house-custom-cabinetry-design-1.jpg",
         href: "/products/home-solutions",
         gridClass: "col-span-12 md:col-span-6 lg:col-span-4",
@@ -74,7 +70,7 @@ export const homepageData = {
       },
       {
         title: "Furniture",
-        // paste your local image path here: "/images/products/..."
+        description: "Curated signature pieces for refined luxury living.",
         image: "/images/products/furniture/Modern-Minimalist-L-Shaped-Fabric-Sofa-Design-1.jpg",
         href: "/products/furniture",
         gridClass: "col-span-12 lg:col-span-8",
@@ -93,7 +89,6 @@ export const homepageData = {
       text: "DISCOVER OUR STORY",
       href: "/about",
     },
-    // paste your local image path here: "/images/products/..."
     image: "/images/about/legacy.png",
   },
   signatureStrip: {

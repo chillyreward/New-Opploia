@@ -175,7 +175,7 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/aluminium-swing-door-eod128/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/products/doors-windows/aluminum-doors-windows/aluminium-swing-door-with-glass-and-fly-screen-eod128-1.jpg",
+    "image": "/images/products/doors-windows/aluminium-doors-windows/aluminium-swing-door-with-glass-and-fly-screen-eod128-1.jpg",
     "description": "An interior door with glass detailing, balancing privacy, light flow, and a contemporary architectural look."
   },
   {
@@ -187,7 +187,7 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/internal-sliding-door-esd235j/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/products/doors-windows/aluminum-doors-windows/internal-sliding-door-with-frosted-glass-esd235j.jpg",
+    "image": "/images/products/doors-windows/aluminium-doors-windows/internal-sliding-door-with-frosted-glass-esd235j.jpg",
     "description": "A sliding interior door solution designed for space-saving movement, modern transparency, and smooth everyday access."
   },
   {

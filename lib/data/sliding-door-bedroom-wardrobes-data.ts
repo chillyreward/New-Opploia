@@ -19,7 +19,7 @@ export const slidingDoorWardrobeProducts: SlidingDoorWardrobeProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/bedroom-wardrobes-with-mirror-obw23-l03/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/products/bedroom-wardrobes/built-in-bedroom-wardrobes/white-bedroom-wardrobes-with-mirror-obw23-l03-768x470.jpg",
+    "image": "/images/products/bedroom-wardrobes/built-in-wardrobes/white-bedroom-wardrobes-with-mirror-obw23-l03-768x470.jpg",
     "description": "A white sliding bedroom-wardrobes with mirror doors, designed to combine clean storage, visual brightness, and practical dressing functionality."
   },
   {
@@ -31,7 +31,7 @@ export const slidingDoorWardrobeProducts: SlidingDoorWardrobeProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/sliding-bedroom-wardrobes-obw22-xy/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/products/bedroom-wardrobes/built-in-bedroom-wardrobes/white-3-door-sliding-bedroom-wardrobes-with-dressing-table-obw22-xy-1-1.jpg",
+    "image": "/images/products/bedroom-wardrobes/built-in-wardrobes/white-3-door-sliding-bedroom-wardrobes-with-dressing-table-obw22-xy-1-1.jpg",
     "description": "A white three-door sliding bedroom-wardrobes with an integrated dressing table, offering compact storage and vanity functionality in one refined bedroom unit."
   }
 ];

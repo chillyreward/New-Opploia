@@ -10,38 +10,38 @@ export const metadata = {
 
 const wardrobeSubcategories = [
   {
-    id: "custom-bedroom-wardrobes",
+    id: "custom-wardrobes",
     title: "Custom Wardrobes",
     description: "Fully bespoke bedroom-wardrobes solutions designed around your unique space, lifestyle, and aesthetic vision.",
-    href: "/products/bedroom-wardrobes/custom-bedroom-wardrobes",
+    href: "/products/bedroom-wardrobes/custom-wardrobes",
     image: wardrobeImages.builtIn,
   },
   {
-    id: "built-in-bedroom-wardrobes",
+    id: "built-in-wardrobes",
     title: "Built-In Wardrobes",
     description: "Seamlessly integrated bedroom-wardrobes systems that maximize storage and create a clean, architectural bedroom aesthetic.",
-    href: "/products/bedroom-wardrobes/built-in-bedroom-wardrobes",
+    href: "/products/bedroom-wardrobes/built-in-wardrobes",
     image: wardrobeImages.builtIn,
   },
   {
-    id: "walk-in-closet",
+    id: "walk-in-closets",
     title: "Walk-In Closet",
     description: "Luxury dressing rooms and walk-in closets that transform your bedroom-wardrobes into a curated personal sanctuary.",
-    href: "/products/bedroom-wardrobes/walk-in-closet",
+    href: "/products/bedroom-wardrobes/walk-in-closets",
     image: wardrobeImages.builtIn,
   },
   {
-    id: "hinged-door-bedroom-wardrobes",
+    id: "hinged-door-wardrobes",
     title: "Hinged Door Wardrobes",
     description: "Classic hinged-door bedroom-wardrobes collections with premium finishes and timeless architectural detailing.",
-    href: "/products/bedroom-wardrobes/hinged-door-bedroom-wardrobes",
+    href: "/products/bedroom-wardrobes/hinged-door-wardrobes",
     image: wardrobeImages.fallback,
   },
   {
-    id: "sliding-door-bedroom-wardrobes",
+    id: "sliding-door-wardrobes",
     title: "Sliding Door Wardrobes",
     description: "Space-efficient sliding door bedroom-wardrobes combining mirror panels, clean lines, and practical everyday access.",
-    href: "/products/bedroom-wardrobes/sliding-door-bedroom-wardrobes",
+    href: "/products/bedroom-wardrobes/sliding-door-wardrobes",
     image: wardrobeImages.fallback,
   },
 ];

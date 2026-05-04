@@ -21,19 +21,19 @@ export const mainNavigation: NavItem[] = [
       { 
         title: "Doors & Windows", 
         href: "/products/doors-windows",
-        image: "/images/products/doors-windows/aluminum-doors-windows/Slim-Frame-Aluminum-Sliding-Door-System-1.jpg",
+        image: "/images/products/doors-windows/aluminium-doors-windows/Slim-Frame-Aluminum-Sliding-Door-System-1.jpg",
         description: "Precision-engineered interior and exterior transitions."
       },
       { 
         title: "Bedroom & Wardrobes", 
         href: "/products/bedroom-wardrobes",
-        image: "/images/products/bedroom-wardrobes/walk-in-closet/Luxury-Italian-Style-Walk-in-Closet-with-Glass-Doors-obw22-l01-1.jpg",
+        image: "/images/products/bedroom-wardrobes/walk-in-closets/Luxury-Italian-Style-Walk-in-Closet-with-Glass-Doors-obw22-l01-1.jpg",
         description: "Intelligent storage solutions wrapped in uncompromising elegance."
       },
       { 
         title: "Bathroom", 
         href: "/products/bathroom",
-        image: "/images/products/bathroom/wall-mounted-floating-vanities/luxury-bathroom-vanities-floating-design-obv22-my-1.jpg",
+        image: "/images/products/bathroom/wall-mounted-vanities/luxury-bathroom-vanities-floating-design-obv22-my-1.jpg",
         description: "Floating and freestanding vanities for the modern spa."
       },
       { 
@@ -45,7 +45,7 @@ export const mainNavigation: NavItem[] = [
       { 
         title: "Furniture", 
         href: "/products/furniture",
-        image: "/images/products/furniture/Modern-Minimalist-L-Shaped-Fabric-Sofa-Design-1.jpg",
+        image: "/images/products/furniture/Modern-Style-Living-Room-3-1-2.jpg",
         description: "Curated freestanding pieces to complement architectural joinery."
       },
     ],

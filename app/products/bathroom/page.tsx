@@ -10,18 +10,25 @@ export const metadata = {
 
 const bathroomSubcategories = [
   {
-    id: "wall-mounted-floating",
-    title: "Wall Mounted & Floating Vanities",
+    id: "wall-mounted-vanities",
+    title: "Wall-Mounted Vanities",
     description: "Architectural suspension — floating vanities that keep the floor visually open with refined, elevated storage.",
-    href: "/products/bathroom/wall-mounted-floating-bathroom-vanities",
-    image: bathroomImages.fallback,
+    href: "/products/bathroom/wall-mounted-vanities",
+    image: bathroomImages.wallMounted || bathroomImages.fallback,
   },
   {
-    id: "free-standing",
-    title: "Free Standing Vanities",
+    id: "floating-vanities",
+    title: "Floating Vanities",
+    description: "Sleek, modern floating designs for a minimalist and open bathroom feel.",
+    href: "/products/bathroom/floating-vanities",
+    image: bathroomImages.floating || bathroomImages.fallback,
+  },
+  {
+    id: "free-standing-vanities",
+    title: "Free-Standing Vanities",
     description: "Grounding luxury in architectural strength — freestanding vanities with ample storage and timeless presence.",
-    href: "/products/bathroom/free-standing-bathroom-vanities",
-    image: bathroomImages.fallback,
+    href: "/products/bathroom/free-standing-vanities",
+    image: bathroomImages.freeStanding || bathroomImages.fallback,
   },
 ];
 
@@ -41,7 +48,7 @@ export default function BathroomCategoryPage() {
       </section>
 
       <section className="pb-32 container mx-auto px-6 md:px-12">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-16 max-w-4xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-x-12 gap-y-16">
           {bathroomSubcategories.map((category) => (
             <Link key={category.id} href={category.href} className="group flex flex-col">
               <div className="relative w-full aspect-[4/3] overflow-hidden bg-gray-100 mb-6 shadow-md">

@@ -40,7 +40,7 @@ const mainCategories = [
   },
   {
     id: "home-solutions",
-    title: "Whole House Solution",
+    title: "Home Solutions",
     description: "Coordinated whole-home interior design systems that unify cabinetry, furniture, and styling across every room.",
     href: "/products/home-solutions",
     image: categoryImages.wholeHouse,

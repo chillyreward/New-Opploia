@@ -2,11 +2,11 @@ const FALLBACK = "/images/fallback/opolia-placeholder.webp";
 
 export const categoryImages = {
   kitchen: "/images/products/kitchen/modern-kitchen/modern-white-scandinavian-kitchen-design-obk22-l01-1.jpg",
-  wardrobe: "/images/products/bedroom-wardrobes/walk-in-closet/Luxury-Italian-Style-Walk-in-Closet-with-Glass-Doors-obw22-l01-1.jpg",
-  bathroom: "/images/products/bathroom/wall-mounted-floating-vanities/luxury-bathroom-vanities-floating-design-obv22-my-1.jpg",
-  doorsWindows: "/images/products/doors-windows/aluminum-doors-windows/Slim-Frame-Aluminum-Sliding-Door-System-1.jpg",
-  wholeHouse: "/images/products/home-solutions/modern-whole-house-custom-cabinetry-design-1.jpg",
-  furniture: "/images/products/furniture/Modern-Minimalist-L-Shaped-Fabric-Sofa-Design-1.jpg",
+  wardrobe: "/images/products/bedroom-wardrobes/walk-in-closets/Luxury-Italian-Style-Walk-in-Closet-with-Glass-Doors-obw22-l01-1.jpg",
+  bathroom: "/images/products/bathroom/wall-mounted-vanities/luxury-bathroom-vanities-floating-design-obv22-my-1.jpg",
+  doorsWindows: "/images/products/doors-windows/aluminium-doors-windows/Slim-Frame-Aluminum-Sliding-Door-System-1.jpg",
+  wholeHouse: "/images/products/home-solutions/living-coordinated-01.png",
+  furniture: "/images/products/furniture/Modern-Style-Living-Room-3-1-2.jpg",
   fallback: FALLBACK,
   
   getFallback: (category?: string) => {
