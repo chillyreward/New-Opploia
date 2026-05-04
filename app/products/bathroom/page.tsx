@@ -1,5 +1,7 @@
 import React from "react";
 import Link from "next/link";
+import { SafeImage } from "@/components/ui/SafeImage";
+import { bathroomImages } from "@/lib/data/image-maps/bathroomImages";
 
 export const metadata = {
   title: "Bathroom Vanities Kenya | Luxury Spa Solutions",
@@ -12,14 +14,14 @@ const bathroomSubcategories = [
     title: "Wall Mounted & Floating Vanities",
     description: "Architectural suspension — floating vanities that keep the floor visually open with refined, elevated storage.",
     href: "/products/bathroom/wall-mounted-floating-bathroom-vanities",
-    image: "https://www.oppoliahome.com/wp-content/uploads/2024/03/modern-elegance-bathroom-cabinet1-768x470.webp",
+    image: bathroomImages.fallback,
   },
   {
     id: "free-standing",
     title: "Free Standing Vanities",
     description: "Grounding luxury in architectural strength — freestanding vanities with ample storage and timeless presence.",
     href: "/products/bathroom/free-standing-bathroom-vanities",
-    image: "https://www.oppoliahome.com/wp-content/uploads/2024/03/Red-Light-Luxury-Bathroom-Vanity-Floating-Cabinet1-768x470.webp",
+    image: bathroomImages.fallback,
   },
 ];
 
@@ -43,7 +45,7 @@ export default function BathroomCategoryPage() {
           {bathroomSubcategories.map((category) => (
             <Link key={category.id} href={category.href} className="group flex flex-col">
               <div className="relative w-full aspect-[4/3] overflow-hidden bg-gray-100 mb-6 shadow-md">
-                <img
+                <SafeImage
                   src={category.image}
                   alt={category.title}
                   className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"

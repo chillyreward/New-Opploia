@@ -1,5 +1,7 @@
 import React from "react";
 import Link from "next/link";
+import { SafeImage } from "@/components/ui/SafeImage";
+import { wardrobeImages } from "@/lib/data/image-maps/wardrobeImages";
 
 export const metadata = {
   title: "Wardrobes Nairobi | Custom Walk-in Closets Kenya",
@@ -12,35 +14,35 @@ const wardrobeSubcategories = [
     title: "Custom Wardrobes",
     description: "Fully bespoke wardrobe solutions designed around your unique space, lifestyle, and aesthetic vision.",
     href: "/products/wardrobe/custom-wardrobes",
-    image: "https://www.oppoliahome.com/wp-content/uploads/2023/06/dark-grey-custom-built-in-closet-with-island-obw23-m04-768x470.webp",
+    image: wardrobeImages.builtIn,
   },
   {
     id: "built-in-wardrobes",
     title: "Built-In Wardrobes",
     description: "Seamlessly integrated wardrobe systems that maximize storage and create a clean, architectural bedroom aesthetic.",
     href: "/products/wardrobe/built-in-wardrobes",
-    image: "https://www.oppoliahome.com/wp-content/uploads/2023/06/dark-grey-custom-built-in-closet-with-island-obw23-m04-768x470.webp",
+    image: wardrobeImages.builtIn,
   },
   {
     id: "walk-in-closet",
     title: "Walk-In Closet",
     description: "Luxury dressing rooms and walk-in closets that transform your wardrobe into a curated personal sanctuary.",
     href: "/products/wardrobe/walk-in-closet",
-    image: "https://www.oppoliahome.com/wp-content/uploads/2023/06/dark-grey-custom-built-in-closet-with-island-obw23-m04-768x470.webp",
+    image: wardrobeImages.builtIn,
   },
   {
     id: "hinged-door-wardrobes",
     title: "Hinged Door Wardrobes",
     description: "Classic hinged-door wardrobe collections with premium finishes and timeless architectural detailing.",
     href: "/products/wardrobe/hinged-door-wardrobes",
-    image: "https://www.oppoliahome.com/wp-content/uploads/2023/06/light-grey-wardrobe-in-leather-textured-pvc-finish-obw23-pvc03-1-768x470.webp",
+    image: wardrobeImages.fallback,
   },
   {
     id: "sliding-door-wardrobes",
     title: "Sliding Door Wardrobes",
     description: "Space-efficient sliding door wardrobes combining mirror panels, clean lines, and practical everyday access.",
     href: "/products/wardrobe/sliding-door-wardrobes",
-    image: "https://www.oppoliahome.com/wp-content/uploads/2022/12/white-wardrobe-with-mirror-obw23-l03-768x470.jpg",
+    image: wardrobeImages.fallback,
   },
 ];
 
@@ -64,7 +66,7 @@ export default function WardrobeCategoryPage() {
           {wardrobeSubcategories.map((category) => (
             <Link key={category.id} href={category.href} className="group flex flex-col">
               <div className="relative w-full aspect-[4/3] overflow-hidden bg-gray-100 mb-6 shadow-md">
-                <img
+                <SafeImage
                   src={category.image}
                   alt={category.title}
                   className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"

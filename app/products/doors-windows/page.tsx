@@ -1,5 +1,7 @@
 import React from "react";
 import Link from "next/link";
+import { SafeImage } from "@/components/ui/SafeImage";
+import { doorsWindowsImages } from "@/lib/data/image-maps/doorsWindowsImages";
 
 export const metadata = {
   title: "Interior Doors Kenya | Modern Architectural Door Designs",
@@ -12,21 +14,21 @@ const doorsSubcategories = [
     title: "Interior Doors",
     description: "Bespoke interior doors in wood, glass, flush, and panel designs for refined room separation.",
     href: "/products/doors-windows/interior-doors",
-    image: "https://www.oppoliahome.com/wp-content/uploads/2022/05/modern-white-flush-to-wall-interior-door-ydg156d-1.jpg",
+    image: doorsWindowsImages.interior,
   },
   {
     id: "wpc-doors",
     title: "WPC Doors",
     description: "High-performance Wood Plastic Composite doors — the beauty of natural wood with superior structural stability.",
     href: "/products/doors-windows/wpc-doors",
-    image: "https://www.oppoliahome.com/wp-content/uploads/2024/09/brown-YDM003D-1.webp",
+    image: doorsWindowsImages.fallback,
   },
   {
     id: "aluminum-doors-and-windows",
     title: "Aluminum Doors & Windows",
     description: "Precision-engineered aluminium sliding doors, casement windows, and folding systems for modern architecture.",
     href: "/products/doors-windows/aluminum-doors-and-windows",
-    image: "https://www.oppoliahome.com/wp-content/uploads/2022/09/aluminium-double-glazed-sliding-doors-esd175m-1.jpg",
+    image: doorsWindowsImages.fallback,
   },
 ];
 
@@ -50,7 +52,7 @@ export default function DoorsWindowsCategoryPage() {
           {doorsSubcategories.map((category) => (
             <Link key={category.id} href={category.href} className="group flex flex-col">
               <div className="relative w-full aspect-[4/3] overflow-hidden bg-gray-100 mb-6 shadow-md">
-                <img
+                <SafeImage
                   src={category.image}
                   alt={category.title}
                   className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
