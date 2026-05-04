@@ -17,7 +17,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "modern-pvc-wood-interior-door",
     "productUrl": "https://www.oppoliahome.com/product/interior-door-obd21-016/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/03/1-OBD21-016-1-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wood-finish interior door bringing natural warmth, texture, and timeless character to interior rooms."
   },
   {
@@ -27,7 +29,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "modern-minimalist-white-geometric-wooden-door",
     "productUrl": "https://www.oppoliahome.com/product/interior-door-ydg060d/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/02/white-black-geometry-wooden-door-ydg060d-3-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wood-finish interior door bringing natural warmth, texture, and timeless character to interior rooms."
   },
   {
@@ -37,7 +41,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "bespoke-room-door-in-white-and-wood",
     "productUrl": "https://www.oppoliahome.com/product/interior-door-obd21-003/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/03/1-OBD21-003-1-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wood-finish interior door bringing natural warmth, texture, and timeless character to interior rooms."
   },
   {
@@ -47,7 +53,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "raised-door-in-white-lacquer-finish",
     "productUrl": "https://www.oppoliahome.com/product/interior-door-obd21-008/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/03/1-OBD21-008-1-1-2.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A panel-style interior door with classic structure and modern finishing, suitable for refined residential spaces."
   },
   {
@@ -57,7 +65,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "modern-dark-wood-veneer-internal-door",
     "productUrl": "https://www.oppoliahome.com/product/interior-door-ydg028d/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/02/wood-grain-door-ydg028d-5-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wood-finish interior door bringing natural warmth, texture, and timeless character to interior rooms."
   },
   {
@@ -67,7 +77,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "wooden-door-for-children-room",
     "productUrl": "https://www.oppoliahome.com/product/interior-door-ydg038d/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/02/wooden-door-for-children-room-ydg038d-3-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wood-finish interior door bringing natural warmth, texture, and timeless character to interior rooms."
   },
   {
@@ -77,7 +89,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "brown-walnut-shaker-style-wpc-door",
     "productUrl": "https://www.oppoliahome.com/product/brown-walnut-shaker-style-wpc-door-ydm003d/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/09/brown-YDM003D-1.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A WPC interior door designed for durability, stable performance, and a clean modern finish suitable for residential interiors."
   },
   {
@@ -87,7 +101,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "french-plane-tree-wood-wpc-door",
     "productUrl": "https://www.oppoliahome.com/product/french-plane-tree-wood-wpc-door-ydm003d/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/09/french-YDM003D-1.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A WPC interior door designed for durability, stable performance, and a clean modern finish suitable for residential interiors."
   },
   {
@@ -97,7 +113,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "gray-flat-interior-wpc-door",
     "productUrl": "https://www.oppoliahome.com/product/gray-flat-wpc-interior-door-ydm001d/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/09/YDM001D-2.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A WPC interior door designed for durability, stable performance, and a clean modern finish suitable for residential interiors."
   },
   {
@@ -107,7 +125,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "gray-oak-wpc-interior-door",
     "productUrl": "https://www.oppoliahome.com/product/gray-oak-wpc-interior-door-ydm002d/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/09/grey-YDM002D-2.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A WPC interior door designed for durability, stable performance, and a clean modern finish suitable for residential interiors."
   },
   {
@@ -117,7 +137,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "modern-beige-wpc-interior-door",
     "productUrl": "https://www.oppoliahome.com/product/modern-beige-wpc-interior-door-ydm002d/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/09/white-YDM002D-1.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A WPC interior door designed for durability, stable performance, and a clean modern finish suitable for residential interiors."
   },
   {
@@ -127,7 +149,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "white-oak-interior-wpc-door",
     "productUrl": "https://www.oppoliahome.com/product/white-oak-wpc-interior-door-ydm001d/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/09/oak-YDM001D-2.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A WPC interior door designed for durability, stable performance, and a clean modern finish suitable for residential interiors."
   },
   {
@@ -137,7 +161,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "1-panel-door-in-white-oak-finish",
     "productUrl": "https://www.oppoliahome.com/product/panel-door-ydx017/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/02/1-panel-door-in-white-oak-finish-ydx017-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A panel-style interior door with classic structure and modern finishing, suitable for refined residential spaces."
   },
   {
@@ -147,7 +173,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "aluminium-swing-door-with-glass-and-fly-screen",
     "productUrl": "https://www.oppoliahome.com/product/aluminium-swing-door-eod128/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/09/aluminium-swing-door-with-glass-and-fly-screen-eod128-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "An interior door with glass detailing, balancing privacy, light flow, and a contemporary architectural look."
   },
   {
@@ -157,7 +185,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "internal-sliding-door-with-frosted-glass",
     "productUrl": "https://www.oppoliahome.com/product/internal-sliding-door-esd235j/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/09/internal-sliding-door-with-frosted-glass-esd235j.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A sliding interior door solution designed for space-saving movement, modern transparency, and smooth everyday access."
   },
   {
@@ -167,7 +197,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "bespoke-matte-white-painted-internal-door",
     "productUrl": "https://www.oppoliahome.com/product/white-internal-door-ydg082d/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/bespoke-matte-white-painted-internal-door-ydg082d-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A white interior door design focused on brightness, clean lines, and versatile modern styling."
   },
   {
@@ -177,7 +209,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "black-frame-3-door-sliding-glass-door",
     "productUrl": "https://www.oppoliahome.com/product/sliding-glass-door-ydp032g/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/06/black-frame-3-door-sliding-glass-door-ydp032g.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A sliding interior door solution designed for space-saving movement, modern transparency, and smooth everyday access."
   },
   {
@@ -187,7 +221,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "ceiling-height-wooden-door-in-yellow-oak-pvc-finish",
     "productUrl": "https://www.oppoliahome.com/product/ceiling-height-wooden-door-ydg157d/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/ceiling-height-wooden-door-in-yellow-oak-pvc-finish-ydg157d-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wood-finish interior door bringing natural warmth, texture, and timeless character to interior rooms."
   },
   {
@@ -197,7 +233,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "cilan-series-color-combination-lacquer-fluted-door",
     "productUrl": "https://www.oppoliahome.com/product/swing-door-obd22-l01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/03/White-interior-door-with-red-stripes1-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern interior door designed for clean room separation, durable everyday use, and a polished interior finish."
   },
   {
@@ -207,7 +245,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "floor-to-ceiling-tall-modern-flush-door",
     "productUrl": "https://www.oppoliahome.com/product/flush-door-obd22-m01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/06/floor-to-ceiling-tall-modern-flush-door-obd22-m01.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern flush interior door with clean flat surfaces, built for a minimal and seamless interior style."
   },
   {
@@ -217,7 +257,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "grey-wood-extra-tall-flush-door",
     "productUrl": "https://www.oppoliahome.com/product/flush-door-obd22-pvc01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/06/grey-wood-extra-tall-flush-door-obd22-pvc01.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern flush interior door with clean flat surfaces, built for a minimal and seamless interior style."
   },
   {
@@ -227,7 +269,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "light-grey-pvc-wooden-designer-flush-door",
     "productUrl": "https://www.oppoliahome.com/product/designer-flush-door-ydc022d/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/light-grey-pvc-wooden-designer-flush-door-ydc022d-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern flush interior door with clean flat surfaces, built for a minimal and seamless interior style."
   },
   {
@@ -237,7 +281,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "light-grey-pvc-wooden-internal-door",
     "productUrl": "https://www.oppoliahome.com/product/light-grey-pvc-wooden-internal-door-ydc021d/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/06/light-grey-pvc-wooden-internal-door-ydc021d.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wood-finish interior door bringing natural warmth, texture, and timeless character to interior rooms."
   },
   {
@@ -247,7 +293,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "matte-ivory-white-painting-wood-door",
     "productUrl": "https://www.oppoliahome.com/product/wood-door-ydg091d/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/06/matte-ivory-white-painting-wood-door-ydg091d.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wood-finish interior door bringing natural warmth, texture, and timeless character to interior rooms."
   },
   {
@@ -257,7 +305,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "modern-white-flush-to-wall-interior-door",
     "productUrl": "https://www.oppoliahome.com/product/flush-to-wall-door-ydg156d/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/modern-white-flush-to-wall-interior-door-ydg156d-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern flush interior door with clean flat surfaces, built for a minimal and seamless interior style."
   },
   {
@@ -267,7 +317,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "modern-white-slidng-glass-patio-door",
     "productUrl": "https://www.oppoliahome.com/product/slidng-patio-door-ydm003y/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/06/modern-white-painted-slidng-patio-glass-door-ydm003y.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "An interior door with glass detailing, balancing privacy, light flow, and a contemporary architectural look."
   },
   {
@@ -277,7 +329,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "shaker-1-panel-white-prehung-interior-door",
     "productUrl": "https://www.oppoliahome.com/product/prehung-interior-door-ydn005d/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/shaker-1-panel-white-prehung-interior-door-ydn005d-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A panel-style interior door with classic structure and modern finishing, suitable for refined residential spaces."
   },
   {
@@ -287,7 +341,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "single-frosted-glass-door-for-bathroom",
     "productUrl": "https://www.oppoliahome.com/product/bathroom-door-ydp032d/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/06/single-frosted-glass-door-for-bathroom-ydp032d.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "An interior door with glass detailing, balancing privacy, light flow, and a contemporary architectural look."
   },
   {
@@ -297,7 +353,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "white-and-oak-wood-single-door",
     "productUrl": "https://www.oppoliahome.com/product/single-door-ydl015d/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/06/white-and-oak-wood-single-door-ydl015d.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wood-finish interior door bringing natural warmth, texture, and timeless character to interior rooms."
   },
   {
@@ -307,7 +365,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "white-wooden-internal-door-gri-style",
     "productUrl": "https://www.oppoliahome.com/product/interior-door-obd21-004/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/03/1-OBD21-004-1-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wood-finish interior door bringing natural warmth, texture, and timeless character to interior rooms."
   },
   {
@@ -317,7 +377,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "white-pvc-door-simple-style",
     "productUrl": "https://www.oppoliahome.com/product/interior-door-obd21-015/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/03/1-OBD21-015-1-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A white interior door design focused on brightness, clean lines, and versatile modern styling."
   },
   {
@@ -327,7 +389,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "white-lacquer-shaker-interior-door-with-golden-lines",
     "productUrl": "https://www.oppoliahome.com/product/interior-door-obd21-009/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/03/1-OBD21-009-1-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A panel-style interior door with classic structure and modern finishing, suitable for refined residential spaces."
   },
   {
@@ -337,7 +401,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "simple-modern-wood-door-design",
     "productUrl": "https://www.oppoliahome.com/product/interior-door-ydl055d/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/02/dark-color-wood-grain-door-ydl055d-3-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wood-finish interior door bringing natural warmth, texture, and timeless character to interior rooms."
   },
   {
@@ -347,7 +413,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "interior-room-door-in-melamine-finish",
     "productUrl": "https://www.oppoliahome.com/product/interior-door-obd21-002/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/03/1-OBD21-002-1-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern interior door designed for clean room separation, durable everyday use, and a polished interior finish."
   },
   {
@@ -357,7 +425,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "titanium-magnesium-alloy-glass-sliding-door",
     "productUrl": "https://www.oppoliahome.com/product/interior-door-obd21-006/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/03/1-OBD21-006-1-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A sliding interior door solution designed for space-saving movement, modern transparency, and smooth everyday access."
   },
   {
@@ -367,7 +437,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "white-lacquer-wooden-flat-door",
     "productUrl": "https://www.oppoliahome.com/product/fashion-wooden-door-ydj007d/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/02/fashion-wooden-door-ydj007d-3-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wood-finish interior door bringing natural warmth, texture, and timeless character to interior rooms."
   },
   {
@@ -377,7 +449,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "modern-black-interior-door",
     "productUrl": "https://www.oppoliahome.com/product/interior-door-obd21-007/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/03/1-OBD21-007-1-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A black interior door design with bold contrast and a premium contemporary appearance."
   },
   {
@@ -387,7 +461,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "luxury-bespoke-oak-veneer-internal-door",
     "productUrl": "https://www.oppoliahome.com/product/interior-door-yde055d/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/02/luxury-wooden-door-yde055d-3-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wood-finish interior door bringing natural warmth, texture, and timeless character to interior rooms."
   },
   {
@@ -397,7 +473,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "wooden-interior-door-in-white-and-black",
     "productUrl": "https://www.oppoliahome.com/product/interior-door-obd21-014/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/03/1-OBD21-014-1-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wood-finish interior door bringing natural warmth, texture, and timeless character to interior rooms."
   },
   {
@@ -407,7 +485,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "modern-white-lacquer-wood-single-door",
     "productUrl": "https://www.oppoliahome.com/product/interior-door-obd21-011/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/03/1-OBD21-011-1-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wood-finish interior door bringing natural warmth, texture, and timeless character to interior rooms."
   },
   {
@@ -417,7 +497,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "modern-white-painted-raised-door",
     "productUrl": "https://www.oppoliahome.com/product/interior-door-yde011d/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/02/modern-wooden-door-yde011d-3-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A panel-style interior door with classic structure and modern finishing, suitable for refined residential spaces."
   },
   {
@@ -427,7 +509,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "beige-natural-wood-internal-single-door",
     "productUrl": "https://www.oppoliahome.com/product/interior-door-ydg041d/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/02/natural-wooden-door-ydg041d-5-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wood-finish interior door bringing natural warmth, texture, and timeless character to interior rooms."
   },
   {
@@ -437,7 +521,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "hinged-door-simple-design-for-bedroom",
     "productUrl": "https://www.oppoliahome.com/product/interior-door-obd21-005/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/03/2-OBD21-005-1-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern interior door designed for clean room separation, durable everyday use, and a polished interior finish."
   },
   {
@@ -447,7 +533,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "modern-white-interior-pvc-door",
     "productUrl": "https://www.oppoliahome.com/product/interior-door-obd21-001/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/03/1-OBD21-001-1-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A white interior door design focused on brightness, clean lines, and versatile modern styling."
   },
   {
@@ -457,7 +545,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "simple-design-pvc-wooden-interior-door",
     "productUrl": "https://www.oppoliahome.com/product/interior-door-obd21-012/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/03/1-OBD21-012-1-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wood-finish interior door bringing natural warmth, texture, and timeless character to interior rooms."
   },
   {
@@ -467,7 +557,9 @@ export const interiorDoorProducts: InteriorDoorProduct[] = [
     "category": "Interior Doors",
     "slug": "bathroom-and-kitchen-door-with-glass",
     "productUrl": "https://www.oppoliahome.com/product/interior-door-obd21-010/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/03/1-OBD21-010-1-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "An interior door with glass detailing, balancing privacy, light flow, and a contemporary architectural look."
   }
 ];

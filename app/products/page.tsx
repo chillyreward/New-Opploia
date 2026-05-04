@@ -1,6 +1,8 @@
 import React from "react";
 import Link from "next/link";
 import { RequestQuoteButton } from "@/components/ui/RequestQuoteButton";
+import { categoryImages } from "@/lib/data/image-maps/categoryImages";
+import { SafeImage } from "@/components/ui/SafeImage";
 
 export const metadata = {
   title: "Premium Custom Home Solutions & Collections | Oppolia Woodworths Kenya",
@@ -13,42 +15,42 @@ const mainCategories = [
     title: "Kitchen",
     description: "Architectural kitchen systems from island layouts to minimalist straight kitchens, engineered for culinary excellence.",
     href: "/products/kitchen",
-    image: "https://www.oppoliahome.com/wp-content/uploads/2024/03/Two-Tone-Luxury-Style-Kitchen-Cabinets1-768x470.webp",
+    image: categoryImages.kitchen,
   },
   {
     id: "wardrobe",
     title: "Bedroom & Wardrobes",
     description: "Bespoke wardrobe systems — custom built-ins, walk-in closets, and sliding or hinged door collections.",
     href: "/products/wardrobe",
-    image: "https://www.oppoliahome.com/wp-content/uploads/2023/06/dark-grey-custom-built-in-closet-with-island-obw23-m04-768x470.webp",
+    image: categoryImages.wardrobe,
   },
   {
     id: "bathroom",
     title: "Bathroom",
     description: "Premium vanity collections from sleek floating wall-mounted units to elegant freestanding floor designs.",
     href: "/products/bathroom",
-    image: "https://www.oppoliahome.com/wp-content/uploads/2024/03/modern-elegance-bathroom-cabinet1-768x470.webp",
+    image: categoryImages.bathroom,
   },
   {
     id: "doors-windows",
     title: "Doors & Windows",
     description: "Interior doors, WPC systems, and aluminium doors and windows designed for architectural precision and durability.",
     href: "/products/doors-windows",
-    image: "https://www.oppoliahome.com/wp-content/uploads/2022/09/aluminium-double-glazed-sliding-doors-esd175m-1.jpg",
+    image: categoryImages.doorsWindows,
   },
   {
     id: "whole-house-solution",
     title: "Whole House Solution",
     description: "Coordinated whole-home interior design systems that unify cabinetry, furniture, and styling across every room.",
     href: "/products/whole-house-solution",
-    image: "https://www.oppoliahome.com/wp-content/uploads/2024/04/Modern-Elegance-Italian-Style-Contemporary-Interior-Design15-1.webp",
+    image: categoryImages.wholeHouse,
   },
   {
     id: "furniture",
     title: "Furniture",
     description: "Premium sofas, dining tables, TV units, and bespoke storage pieces curated for modern luxury living.",
     href: "/products/furniture",
-    image: "https://www.oppoliahome.com/wp-content/uploads/2021/02/cow-leather-sofa-os-0120019-3-1-1.jpg",
+    image: categoryImages.furniture,
   },
 ];
 
@@ -79,7 +81,7 @@ export default function ProductsPage() {
               className="group flex flex-col"
             >
               <div className="relative w-full aspect-[4/3] overflow-hidden bg-gray-100 mb-6 shadow-md">
-                <img
+                <SafeImage
                   src={category.image}
                   alt={category.title}
                   className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"

@@ -22,7 +22,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK24L04",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/two-tone-luxury-style-kitchen-cabinets-with-lacquer-finish-obk24l04/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/03/Two-Tone-Luxury-Style-Kitchen-Cabinets1-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "cloud-series-luxury-style-kitchen-cabinets-with-lacquer-finish-obk24l04",
     "description": "A polished modern kitchen using glossy or lacquer finishes to create a bright, sleek, and premium appearance."
   },
@@ -32,7 +34,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK24L03",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/red-modern-minimalist-stylish-kitchen-cabinets-obk24l03/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/03/Red-Modern-Minimalist-Stylish-Kitchen-Cabinets-1-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "hull-series-red-modern-minimalist-stylish-kitchen-cabinets-obk24l03",
     "description": "A modern kitchen concept featuring hull series red modern minimalist stylish kitchen cabinets, designed for a clean, functional, and premium residential interior."
   },
@@ -42,7 +46,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK24L06",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/moqi-series-modern-elegant-kitchen-cabinets-with-island-table-obk24l06/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/06/moqi-minimalist-kitchen-cabinet-1.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "moqi-series-modern-elegant-kitchen-cabinets-with-island-table-obk24l06",
     "description": "A modern kitchen with a strong island-centered layout, built for premium cooking, storage, and social dining zones."
   },
@@ -52,7 +58,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK24L05",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/patti-series-scandinavian-style-kitchen-cabinet-with-island-obk24l05/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/06/patti-series-kitchen1.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "patti-series-scandinavian-style-kitchen-cabinet-with-island-obk24l05",
     "description": "A modern kitchen with a strong island-centered layout, built for premium cooking, storage, and social dining zones."
   },
@@ -62,7 +70,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK25L04",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/puffy-series-neutral-color-closed-concept-kitchen-obk25l04/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2025/06/puffy-warm-color-closed-concept-kitchen-2.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "puffy-series-neutral-color-closed-concept-kitchen-obk25l04",
     "description": "A modern kitchen concept featuring puffy series neutral color closed concept kitchen, designed for a clean, functional, and premium residential interior."
   },
@@ -72,7 +82,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK25L03",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/renaut-series-closed-concept-natural-wood-kitchen-obk25l03/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2025/06/renaut-wood-veneer-open-kitchen-1.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "renaut-series-closed-concept-natural-wood-kitchen-obk25l03",
     "description": "A warm modern kitchen using wood-inspired tones to create a natural, premium, and welcoming interior."
   },
@@ -82,7 +94,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK24L01",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/modern-white-shaker-kitchen-cabinet-with-island/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/03/1-410x252.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "welsh-series-modern-white-shaker-kitchen-cabinet-with-island-obk24l01",
     "description": "A bright modern kitchen built around white cabinetry and clean finishes for an open, timeless look."
   },
@@ -92,7 +106,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK23-PVC01",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/grey-stained-kitchen-cabinets-obk23-pvc01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/05/metallic-copper-and-grey-stained-kitchen-cabinets-obk23-pvc01-1-410x252.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "grey-stained-kitchen-cabinets-with-copper-island-obk23-pvc01",
     "description": "A contemporary modern kitchen using grey tones for a sleek, calm, and versatile interior aesthetic."
   },
@@ -102,7 +118,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK23-L11",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/double-island-kitchen-obk23-l11/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/05/double-island-kitchen-design-for-long-kitchen-layout-obk23-l11-1-410x252.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "double-island-kitchen-design-for-long-kitchen-layout-obk23-l11",
     "description": "A modern kitchen with a strong island-centered layout, built for premium cooking, storage, and social dining zones."
   },
@@ -112,7 +130,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-L27",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/white-cabinets-grey-countertops-obk22-l27/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/12/white-cabinets-grey-countertops-large-kitchen-obk22-l27--410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "white-cabinets-grey-countertops-large-kitchen-obk22-l27",
     "description": "A contemporary modern kitchen using grey tones for a sleek, calm, and versatile interior aesthetic."
   },
@@ -122,7 +142,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK23-L09",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/champagne-kitchen-cabinets-obk23-l09/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/04/high-gloss-metallic-champagne-kitchen-cabinets-obk23-l09-11-410x252.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "high-gloss-metallic-champagne-kitchen-cabinets-obk23-l09",
     "description": "A polished modern kitchen using glossy or lacquer finishes to create a bright, sleek, and premium appearance."
   },
@@ -132,7 +154,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-M03",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/dark-grey-cabinets-obk22-m03/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/12/dark-grey-cabinets-with-black-worktop-obk22-m03-5-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "dark-grey-cabinets-with-black-worktop-obk22-m03",
     "description": "A contemporary modern kitchen using grey tones for a sleek, calm, and versatile interior aesthetic."
   },
@@ -142,7 +166,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK23-L09",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/warm-minimalist-kitchen-cabinets-obk23-l09/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/04/warm-minimalist-kitchen-cabinets-in-beige-and-light-wood-obk23-l09--410x252.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "beige-and-wood-warm-minimalist-kitchen-cabinets-obk23-l09",
     "description": "A warm modern kitchen using wood-inspired tones to create a natural, premium, and welcoming interior."
   },
@@ -152,7 +178,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK23-M01",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/dark-wood-kitchen-cabinets-obk23-m01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/04/dark-wood-kitchen-cabinets-with-grey-countertop-obk23-m01-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "dark-wood-kitchen-cabinets-with-grey-countertop-obk23-m01",
     "description": "A contemporary modern kitchen using grey tones for a sleek, calm, and versatile interior aesthetic."
   },
@@ -162,7 +190,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK23-L05",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/cream-kitchen-cabinets-obk23-l05/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/04/cream-kitchen-cabinets-with-white-island-obk23-l05-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "cream-kitchen-cabinets-with-white-island-obk23-l05",
     "description": "A bright modern kitchen built around white cabinetry and clean finishes for an open, timeless look."
   },
@@ -172,7 +202,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK23-L10",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/blue-green-kitchen-cabinets-obk23-l10/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/04/blue-green-kitchen-cabinets-modern-style-obk23-l10-1-410x252.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "blue-green-kitchen-cabinets-modern-style-obk23-l10",
     "description": "A modern kitchen with colored cabinetry accents, creating a stylish and distinctive contemporary look."
   },
@@ -182,7 +214,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK23-L08",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/grey-and-red-kitchen-obk23-l08/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/04/grey-and-red-kitchen-design-with-partition-cabinets-obk23-l08-1-410x252.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "grey-and-red-kitchen-design-with-partition-cabinets-obk23-l08",
     "description": "A contemporary modern kitchen using grey tones for a sleek, calm, and versatile interior aesthetic."
   },
@@ -192,7 +226,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK23-L06",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/industrial-kitchen-design-obk23-l06/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/04/industrial-kitchen-design-with-grey-stone-effect-doors-obk23-l06-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "industrial-kitchen-design-with-grey-stone-effect-doors-obk23-l06",
     "description": "A contemporary modern kitchen using grey tones for a sleek, calm, and versatile interior aesthetic."
   },
@@ -202,7 +238,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-Cha",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-obk22-cha/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/04/Contemporary-Parallel-White-Kitchen-Cabinets-Design-obk22-cha-1-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "white-parallel-kitchens-with-handleless-cabinets-obk22-cha",
     "description": "A bright modern kitchen built around white cabinetry and clean finishes for an open, timeless look."
   },
@@ -212,7 +250,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "BLCC22300",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/curved-kitchen-cabinetry-blcc22300/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/modern-curved-kitchen-cabinetry-with-island-blcc22300-4-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "cilan-series-modern-curved-kitchen-cabinetry-with-island-blcc22300",
     "description": "A modern kitchen with a strong island-centered layout, built for premium cooking, storage, and social dining zones."
   },
@@ -222,7 +262,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK23-M02",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/high-end-kitchen-cabinets-obk23-m02/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/04/high-end-greenish-blue-kitchen-cabinets-obk23-m02-63-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "high-end-greenish-blue-kitchen-cabinets-obk23-m02",
     "description": "A modern kitchen with colored cabinetry accents, creating a stylish and distinctive contemporary look."
   },
@@ -232,7 +274,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "BLCC23070",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/contemporary-kitchen-design-blcc23070/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/03/contemporary-white-kitchen-design-with-green-island-blcc23070-7-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "stindee-series-contemporary-white-kitchen-design-with-green-island-blcc23070",
     "description": "A modern kitchen with colored cabinetry accents, creating a stylish and distinctive contemporary look."
   },
@@ -242,7 +286,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK23-L07",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/single-wall-kitchen-obk23-l07/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/04/single-wall-kitchen-design-with-long-wood-island-obk23-l07-1-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "single-wall-kitchen-design-with-long-wood-island-obk23-l07",
     "description": "A warm modern kitchen using wood-inspired tones to create a natural, premium, and welcoming interior."
   },
@@ -252,7 +298,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "BLCC23072",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/thermofoil-cabinets-blcc23072/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/03/thermofoil-cabinets-kitchen-in-t-shaped-layout-blcc23072-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "thermofoil-cabinets-kitchen-in-t-shaped-layout-blcc23072",
     "description": "A modern kitchen concept featuring thermofoil cabinets kitchen in t shaped layout, designed for a clean, functional, and premium residential interior."
   },
@@ -262,7 +310,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-PVC02",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/charcoal-grey-cabinets-obk22-pvc02/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/11/grey-painted-kitchen-cabinets-with-white-island-obk22-pvc02--410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "charcoal-grey-kitchen-cabinets-with-white-island-obk22-pvc02",
     "description": "A contemporary modern kitchen using grey tones for a sleek, calm, and versatile interior aesthetic."
   },
@@ -272,7 +322,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "BLCC23074",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/l-shaped-kitchen-blcc23074/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/03/l-shaped-kitchen-in-off-white-and-gold-blcc23074-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "l-shaped-kitchen-in-off-white-and-gold-blcc23074",
     "description": "A bright modern kitchen built around white cabinetry and clean finishes for an open, timeless look."
   },
@@ -282,7 +334,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-L21",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-obk22-l21/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/11/two-tone-grey-and-white-kitchen-cabinets-obk22-l21-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "two-tone-grey-and-white-kitchen-cabinets-obk22-l21",
     "description": "A contemporary modern kitchen using grey tones for a sleek, calm, and versatile interior aesthetic."
   },
@@ -292,7 +346,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "BLCC23001",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/greige-kitchen-cabinets-blcc23001-2/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/03/modern-greige-and-dark-red-kitchen-cabinets-blcc23001-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "modern-greige-and-dark-red-kitchen-cabinets-blcc23001",
     "description": "A bold modern kitchen using darker cabinet tones for a dramatic, premium, and high-contrast interior feel."
   },
@@ -302,7 +358,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-Dark",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-obk22-dark/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/04/Modern-Matte-Black-Kitchen-Cabinets-OBK22-Dark-main-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "modern-matte-black-kitchen-cabinets-obk22-dark",
     "description": "A bold modern kitchen using darker cabinet tones for a dramatic, premium, and high-contrast interior feel."
   },
@@ -312,7 +370,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-L23",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/painted-white-kitchen-obk22-l23/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/12/painted-white-kitchen-with-grey-island-obk22-l23-6-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "painted-white-kitchen-with-grey-island-obk22-l23",
     "description": "A contemporary modern kitchen using grey tones for a sleek, calm, and versatile interior aesthetic."
   },
@@ -322,7 +382,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-L24",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/gray-cabinets-obk22-l24/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/11/dovetail-gray-cabinets-peninsula-kitchen-obk22-l24-5-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "dovetail-gray-cabinets-peninsula-kitchen-obk22-l24",
     "description": "A contemporary modern kitchen using grey tones for a sleek, calm, and versatile interior aesthetic."
   },
@@ -332,7 +394,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "BLCC23075",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/beige-kitchen-blcc23075/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/02/beige-kitchen-in-l-shape-with-a-peninsula-blcc23075-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "beige-kitchen-in-l-shape-with-a-peninsula-blcc23075",
     "description": "A modern kitchen concept featuring beige kitchen in l shape with a peninsula, designed for a clean, functional, and premium residential interior."
   },
@@ -342,7 +406,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-Moher",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-obk22-moher/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/04/Medium-Grey-Lacquer-Modern-Kitchen-Cabinets-OB22-Moher-1-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "medium-grey-lacquer-modern-kitchen-cabinets-obk22-moher",
     "description": "A polished modern kitchen using glossy or lacquer finishes to create a bright, sleek, and premium appearance."
   },
@@ -352,7 +418,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-L25",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/white-timber-kitchen-obk22-l25/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/12/white-and-timber-kitchen-warm-minimalist-design-obk22-l25-5-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "white-and-timber-kitchen-warm-minimalist-design-obk22-l25",
     "description": "A warm modern kitchen using wood-inspired tones to create a natural, premium, and welcoming interior."
   },
@@ -362,7 +430,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-L22",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/minimalist-kitchen-obk22-l22/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/12/minimalist-shiny-white-kitchen-cabinets-with-island-obk22-l22-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "minimalist-shiny-white-kitchen-cabinets-with-island-obk22-l22",
     "description": "A bright modern kitchen built around white cabinetry and clean finishes for an open, timeless look."
   },
@@ -372,7 +442,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-M02",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/u-shaped-kitchen-obk22-m02/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/12/u-shaped-kitchen-with-peninsula-seating-obk22-m02-5-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "u-shaped-kitchen-with-peninsula-seating-obk22-m02",
     "description": "A modern kitchen concept featuring u-shaped kitchen with peninsula seating, designed for a clean, functional, and premium residential interior."
   },
@@ -382,7 +454,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK23-L01",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/painted-green-kitchen-obk23-l01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/12/painted-green-j-pull-wet-kitchen-obk23-l01-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "painted-green-j-pull-wet-kitchen-obk23-l01",
     "description": "A modern kitchen with colored cabinetry accents, creating a stylish and distinctive contemporary look."
   },
@@ -392,7 +466,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-L11",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/dark-grey-kitchen-cabinets-with-white-countertops-obk22-l11/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/07/dark-grey-kitchen-cabinets-with-white-countertops-obk22-l11-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "dark-grey-kitchen-cabinets-with-white-countertops-obk22-l11",
     "description": "A contemporary modern kitchen using grey tones for a sleek, calm, and versatile interior aesthetic."
   },
@@ -402,7 +478,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-PVC01",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/handleless-shaker-kitchen-obk22-pvc01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/12/contemporary-handleless-shaker-kitchen-obk22-pvc01-4-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "contemporary-handleless-shaker-kitchen-obk22-pvc01",
     "description": "A modern shaker-style kitchen balancing classic cabinet detailing with a clean contemporary layout."
   },
@@ -412,7 +490,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-L28",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-obk22-l28/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/12/green-and-white-kitchen-cabinets-obk22-l28-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "green-and-white-flat-front-kitchen-cabinets-obk22-l28",
     "description": "A modern kitchen with colored cabinetry accents, creating a stylish and distinctive contemporary look."
   },
@@ -422,7 +502,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-L02",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/waterfall-island-kitchen-obk22-l02/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/06/modern-waterfall-island-kitchen-with-quartz-countertop-obk22-l02.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "modern-waterfall-kitchen-island-with-quartz-countertop-obk22-l02",
     "description": "A modern kitchen with a strong island-centered layout, built for premium cooking, storage, and social dining zones."
   },
@@ -432,7 +514,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-L20",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/light-grey-kitchen-obk22-l20/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/09/light-grey-kitchen-with-black-hardware-obk22-l20-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "light-grey-kitchen-with-black-hardware-obk22-l20",
     "description": "A contemporary modern kitchen using grey tones for a sleek, calm, and versatile interior aesthetic."
   },
@@ -442,7 +526,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "BLCC22305",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/modern-kitchen-cabinets-blcc22305/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/modern-f-shaped-kitchen-cabinets-in-grey-and-green-blcc22305-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "modern-f-shaped-kitchen-cabinets-in-grey-and-green-blcc22305",
     "description": "A modern kitchen with colored cabinetry accents, creating a stylish and distinctive contemporary look."
   },
@@ -452,7 +538,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-L20",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/modern-galley-kitchen-obk22-l20/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/09/modern-galley-kitchen-in-grey-and-white-obk22-l20-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "modern-galley-kitchen-in-grey-and-white-obk22-l20",
     "description": "A contemporary modern kitchen using grey tones for a sleek, calm, and versatile interior aesthetic."
   },
@@ -462,7 +550,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-Vita",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-obk22-vita/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/04/White-and-Dark-Wood-Kitchen-Cabinets-OBK22-Vita-1-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "kitchen-cabinets-with-waterfall-edge-island-countertop-obk22-vita",
     "description": "A modern kitchen with a strong island-centered layout, built for premium cooking, storage, and social dining zones."
   },
@@ -472,7 +562,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "BLCC21223",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-blcc21223/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/04/Contemporary-Thermofoil-Kitchen-Cabinet-Set-Kitchen-1-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "contemporary-thermofoil-kitchen-cabinet-set-blcc21223",
     "description": "A modern kitchen concept featuring contemporary thermofoil kitchen cabinet set, designed for a clean, functional, and premium residential interior."
   },
@@ -482,7 +574,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-L12",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/u-shaped-kitchen-obk22-l12/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/08/u-shaped-kitchen-with-peninsula-obk22-l12-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "light-grey-u-shaped-kitchen-with-peninsula-obk22-l12",
     "description": "A contemporary modern kitchen using grey tones for a sleek, calm, and versatile interior aesthetic."
   },
@@ -492,7 +586,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "BLCC21221",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-blcc21221/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/04/Wood-Tune-Modular-Kitchen-design-OBK22-12-1-2-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "wood-tune-modular-kitchen-design-blcc21221",
     "description": "A warm modern kitchen using wood-inspired tones to create a natural, premium, and welcoming interior."
   },
@@ -502,7 +598,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-L01",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/scandinavian-kitchen-obk22-l01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/06/modern-white-scandinavian-kitchen-design-obk22-l01-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "modern-white-scandinavian-kitchen-design-obk22-l01",
     "description": "A bright modern kitchen built around white cabinetry and clean finishes for an open, timeless look."
   },
@@ -512,7 +610,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "BLCC22309",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/grey-kitchen-cabinets-blcc22309/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/grey-kitchen-cabinets-with-white-countertops-blcc22309-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "grey-kitchen-cabinets-with-white-countertops-blcc22309",
     "description": "A contemporary modern kitchen using grey tones for a sleek, calm, and versatile interior aesthetic."
   },
@@ -522,7 +622,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "BLCC21217",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-design-blcc21217/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/04/Gray-Blue-Simple-Kitchen-Design-OBK22-17-3-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "gray-blue-simple-pvc-kitchen-design-blcc21217",
     "description": "A modern kitchen with colored cabinetry accents, creating a stylish and distinctive contemporary look."
   },
@@ -532,7 +634,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-L06",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/modular-kitchen-obk22-l06/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/06/modular-kitchen-designs-for-small-kitchens-obk22-l06-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "modular-kitchen-designs-for-small-kitchens-obk22-l06",
     "description": "A modern kitchen concept featuring modular kitchen designs for small kitchens, designed for a clean, functional, and premium residential interior."
   },
@@ -542,7 +646,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "BLCC20024",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-furniture-blcc20024/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/04/Grey-and-Red-Matte-Lacquer-Kitchen-Furniture-OBK22-16-kitchen-1-2-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "gray-and-red-matte-lacquer-kitchen-furniture-blcc20024",
     "description": "A polished modern kitchen using glossy or lacquer finishes to create a bright, sleek, and premium appearance."
   },
@@ -552,7 +658,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-L07",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/grey-kitchen-cabinets-obk22-l07/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/06/dark-grey-kitchen-cabinets-minimalist-style-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "dark-grey-kitchen-cabinets-minimalist-style-obk22-l07",
     "description": "A contemporary modern kitchen using grey tones for a sleek, calm, and versatile interior aesthetic."
   },
@@ -562,7 +670,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-L14",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/minimalist-kitchen-design-obk22-l14/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/09/minimalist-kitchen-design-in-white-obk22-l14-11-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "minimalist-kitchen-design-in-white-obk22-l14",
     "description": "A bright modern kitchen built around white cabinetry and clean finishes for an open, timeless look."
   },
@@ -572,7 +682,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-L09",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/modern-kitchen-obk22-l09/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/07/modern-kitchen-dark-cabinets-with-island-obk22-l09-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "modern-kitchen-dark-cabinets-with-island-obk22-l09",
     "description": "A bold modern kitchen using darker cabinet tones for a dramatic, premium, and high-contrast interior feel."
   },
@@ -582,7 +694,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-L08",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-obk22-l08/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/07/mindful-gray-kitchen-cabinets-with-island-obk22-l08-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "mindful-gray-kitchen-cabinets-with-island-obk22-l08",
     "description": "A contemporary modern kitchen using grey tones for a sleek, calm, and versatile interior aesthetic."
   },
@@ -592,7 +706,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "BLCC22308",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/high-gloss-white-kitchen-blcc22308/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/high-gloss-white-and-wood-frameless-kitchen-cabinets-blcc22308-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "high-gloss-white-and-wood-frameless-kitchen-cabinets-blcc22308",
     "description": "A polished modern kitchen using glossy or lacquer finishes to create a bright, sleek, and premium appearance."
   },
@@ -602,7 +718,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-L13",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/all-white-kitchen-obk22-l13/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/08/all-white-kitchen-cabinets-in-minimalist-look-obk22-l13-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "all-white-kitchen-cabinets-with-island-obk22-l13",
     "description": "A bright modern kitchen built around white cabinetry and clean finishes for an open, timeless look."
   },
@@ -612,7 +730,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-Moma",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/frameless-kitchen-cabinets-obk22-moma/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/high-gloss-frameless-kitchen-cabinets-obk22-moma-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "high-gloss-frameless-kitchen-cabinets-obk22-moma",
     "description": "A polished modern kitchen using glossy or lacquer finishes to create a bright, sleek, and premium appearance."
   },
@@ -622,7 +742,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "BLCC22304A",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/grey-and-green-kitchen-blcc22304a/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/innovative-dark-grey-and-green-kitchen-idea-blcc22304a-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "innovative-dark-grey-and-green-kitchen-idea-blcc22304a",
     "description": "A modern kitchen with colored cabinetry accents, creating a stylish and distinctive contemporary look."
   },
@@ -632,7 +754,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "BLCC21210",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-blcc21210/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/04/Textured-Melamine-Finish-Kitchen-Cabinets-OBK22-13-Kitchen-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "textured-melamine-finish-kitchen-cabinets-blcc21210",
     "description": "A modern kitchen concept featuring textured melamine finish kitchen cabinets, designed for a clean, functional, and premium residential interior."
   },
@@ -642,7 +766,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "BLCC21224",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-blcc21224/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/04/Grey-and-White-UV-Lacquer-Kitchen-Cabinets-OBK22-15-1-2.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "white-glossy-uv-lacquer-kitchen-cabinets-blcc21224",
     "description": "A polished modern kitchen using glossy or lacquer finishes to create a bright, sleek, and premium appearance."
   },
@@ -652,7 +778,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "BLCC22307",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/custom-built-kitchen-cabinets-in-coffee-color-blcc22307/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/custom-built-kitchen-cabinets-in-coffee-color-blcc22307-1-2-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "custom-built-kitchen-cabinets-in-coffee-color-blcc22307",
     "description": "A warm modern kitchen using wood-inspired tones to create a natural, premium, and welcoming interior."
   },
@@ -662,7 +790,9 @@ export const modernKitchenProducts: Product[] = [
     "code": "OBK22-S01",
     "category": "Modern Kitchen",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-obk22-s01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/06/stainless-steel-kitchen-cabinets-with-center-island-obk22-s01-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "slug": "stainless-steel-kitchen-cabinets-with-center-island-obk22-s01",
     "description": "An industrial-inspired modern kitchen featuring stainless steel cabinetry and a center island for durability and a professional finish."
   }

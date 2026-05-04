@@ -17,7 +17,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "airis-series-italian-white-and-wood-minimalist-whole-house-interior-design",
     "productUrl": "https://www.oppoliahome.com/product/italian-white-and-wood-minimalist-whole-house-interior-design-ob24ap02/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/04/Italian-White-and-Wood-cabinet8-1.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   },
   {
@@ -27,7 +29,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "cilan-series-modern-elegance-italian-style-contemporary-interior-design",
     "productUrl": "https://www.oppoliahome.com/product/modern-elegance-italian-style-contemporary-interior-design-ob24ap03/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/04/Modern-Elegance-Italian-Style-Contemporary-Interior-Design15-1.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   },
   {
@@ -37,7 +41,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "contemporary-home-design-with-custom-joinery",
     "productUrl": "https://www.oppoliahome.com/product/contemporary-home-design-ob23-villa01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/07/contemporary-home-design-ob23-villa01-1-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   },
   {
@@ -47,7 +53,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "cream-interior-design-warm-white-fitted-furniture",
     "productUrl": "https://www.oppoliahome.com/product/cream-interior-design-ob23-apart02/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/08/cream-interior-design-warm-white-fitted-furniture-ob23-apart02-111-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   },
   {
@@ -57,7 +65,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "cybel-series-modern-whole-house-interior-design",
     "productUrl": "https://www.oppoliahome.com/product/cybel-series-modern-whole-house-interior-design-ob24ap09/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/07/cybel-minilist-living-room-2.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   },
   {
@@ -67,7 +77,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "erian-series-elegant-minimalist-whole-house-interior-design",
     "productUrl": "https://www.oppoliahome.com/product/erian-series-elegant-minimalist-whole-house-interior-design-ob24ap07/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/06/1.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   },
   {
@@ -77,7 +89,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "hull-series-modern-elegant-and-stylish-interior-design",
     "productUrl": "https://www.oppoliahome.com/product/modern-elegant-and-stylish-interior-design-ob24ap01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/03/Modern-Elegant-and-Stylish-Whole-House-Design1-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   },
   {
@@ -87,7 +101,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "jane-alice-modern-minimalist-utopian-style-whole-home-interior-design",
     "productUrl": "https://www.oppoliahome.com/product/alice-modern-minimalist-utopian-style-whole-home-interior-design-ob24ap04/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/05/alice-interior-design1-2.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   },
   {
@@ -97,7 +113,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "lumi-series-purple-elegant-whole-house-design",
     "productUrl": "https://www.oppoliahome.com/product/lumi-series-purple-elegant-whole-house-design-ob24ap10/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/07/lumi-living-room-2.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   },
   {
@@ -107,7 +125,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "milight-series-beige-green-seamless-whole-house-interior-design",
     "productUrl": "https://www.oppoliahome.com/product/milight-series-beige-green-seamless-whole-house-interior-design-ob24ap08/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/07/milight-living-room-2.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   },
   {
@@ -117,7 +137,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "minimalist-apartment-design-in-white-and-wood",
     "productUrl": "https://www.oppoliahome.com/product/minimalist-apartment-ob23-apart01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/07/minimalist-apartment-design-in-white-and-wood-ob23-apart01-1-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   },
   {
@@ -127,7 +149,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "minimalist-elegance-red-and-beige-whole-house-design",
     "productUrl": "https://www.oppoliahome.com/product/minimalist-elegance-red-and-beige-whole-house-design-ob25ap02/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2025/06/modern-minimalist-red-and-beige-living-room-1.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   },
   {
@@ -137,7 +161,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "modern-large-apartment-design-in-white-and-wood-tone",
     "productUrl": "https://www.oppoliahome.com/product/modern-large-apartment-design-ob23-apart03/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/09/modern-large-apartment-design-in-white-and-wood-tone-ob23-apart03-100-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   },
   {
@@ -147,7 +173,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "monet-series-serene-modern-elegance-green-whole-house-design",
     "productUrl": "https://www.oppoliahome.com/product/monet-series-serene-modern-elegance-green-whole-house-design-ob25ap03/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2025/06/monet-living-room-1.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   },
   {
@@ -157,7 +185,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "monika-series-scandinavian-modern-green-whole-house-design",
     "productUrl": "https://www.oppoliahome.com/product/monica-series-scandinavian-modern-green-whole-house-design-ob25ap01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2025/05/Monica-Series-green-living-room.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   },
   {
@@ -167,7 +197,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "moqi-series-modern-luxury-whole-house-design",
     "productUrl": "https://www.oppoliahome.com/product/moqi-series-modern-luxury-whole-house-design-ob24ap06/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/06/moqi-whole-house-design-8.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   },
   {
@@ -177,7 +209,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "patti-series-luxury-whole-house-customization",
     "productUrl": "https://www.oppoliahome.com/product/patti-series-luxury-whole-house-customization-ob24ap05/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/06/patti-series-tv-cabinet-living-room1.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   },
   {
@@ -187,7 +221,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "renaut-series-natural-wood-whole-house-design",
     "productUrl": "https://www.oppoliahome.com/product/renaut-series-natural-wood-whole-house-design-ob25ap04/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2025/06/renaut-wood-veneer-living-room.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   },
   {
@@ -197,7 +233,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "matte-white-and-walnut-full-apartment-furniture",
     "productUrl": "https://www.oppoliahome.com/product/apartment-furniture-ob22-apart01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/08/matte-white-and-walnut-full-apartment-furniture-ob22-apart01-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   },
   {
@@ -207,7 +245,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "minimalist-glossy-painting-built-ins-for-high-end-villa",
     "productUrl": "https://www.oppoliahome.com/product/minimalist-villa-ob22-villa07/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/08/minimalist-glossy-painting-built-ins-for-high-end-villa-ob22-villa07-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   },
   {
@@ -217,7 +257,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "white-shaker-style-cabinetry-for-house-in-canada",
     "productUrl": "https://www.oppoliahome.com/product/shaker-cabinetry-ob22-villa06/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/08/white-shaker-style-cabinetry-for-house-in-canada-ob22-villa06-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   },
   {
@@ -227,7 +269,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "contemporary-house-interior-design-in-thailand",
     "productUrl": "https://www.oppoliahome.com/product/contemporary-house-ob22-villa03/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/07/contemporary-house-design-in-thailand-ob22-villa03-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   },
   {
@@ -237,7 +281,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "polyurethane-finish-joinery-for-australian-house",
     "productUrl": "https://www.oppoliahome.com/product/polyurethane-joinery-ob22-villa04/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/07/polyurethane-finish-joinery-for-australian-house-ob22-villa04-black-kitchen.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   },
   {
@@ -247,7 +293,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "real-wood-shaker-furniture-for-american-traditional-house",
     "productUrl": "https://www.oppoliahome.com/product/shaker-furniture-ob22-villa05/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/07/real-wood-shaker-furniture-for-american-traditional-house-ob22-villa05.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   },
   {
@@ -257,7 +305,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "ghana-house-project-minimalist-villa",
     "productUrl": "https://www.oppoliahome.com/product/ghana-villa-project-ob22-villa01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/04/Ghana-Minimalist-Villa-Whole-House-Project-main-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   },
   {
@@ -267,7 +317,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "reunion-villa-project-modern-luxury-house",
     "productUrl": "https://www.oppoliahome.com/product/reunion-luxury-villa-ob22-villa02/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/04/Reunion-Villa-Project-Modern-Luxury-House-OB22-Villa02-1-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   },
   {
@@ -277,7 +329,9 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "category": "Whole House Solution",
     "slug": "modern-industrial-style-lacquer-villa-furniture",
     "productUrl": "https://www.oppoliahome.com/product/whole-house-furniture-ob16-villa05/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/03/ob16-vill05-1-1-2.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   }
 ];

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Product } from "@/lib/data/modern-kitchen-data";
-import { cn, getProductImage } from "@/lib/utils";
+import { cn } from "@/lib/utils";
+import { SafeImage } from "@/components/ui/SafeImage";
 
 interface ProductCardProps {
   product: Product;
@@ -8,16 +9,14 @@ interface ProductCardProps {
 }
 
 export function ProductCard({ product, basePath }: ProductCardProps) {
-  const imageSrc = getProductImage(product);
-  
   return (
     <Link 
       href={`${basePath}/${product.slug}`}
       className="group flex flex-col bg-white overflow-hidden transition-all duration-500"
     >
       <div className="relative aspect-[4/3] overflow-hidden bg-gray-100">
-        <img
-          src={imageSrc}
+        <SafeImage
+          src={product.image}
           alt={product.name}
           className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
         />

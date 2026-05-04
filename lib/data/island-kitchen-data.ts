@@ -17,7 +17,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "moqi-series-modern-elegant-kitchen-cabinets-with-island-table",
     "productUrl": "https://www.oppoliahome.com/product/moqi-series-modern-elegant-kitchen-cabinets-with-island-table-obk24l06/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/06/moqi-minimalist-kitchen-cabinet-1.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern island kitchen layout with a functional centerpiece and premium cabinetry details. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -27,7 +29,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "patti-series-scandinavian-style-kitchen-cabinet-with-island",
     "productUrl": "https://www.oppoliahome.com/product/patti-series-scandinavian-style-kitchen-cabinet-with-island-obk24l05/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/06/patti-series-kitchen1.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern island kitchen layout with a functional centerpiece and premium cabinetry details. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -37,7 +41,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "welsh-series-modern-white-shaker-kitchen-cabinet-with-island",
     "productUrl": "https://www.oppoliahome.com/product/modern-white-shaker-kitchen-cabinet-with-island/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/03/1-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A shaker-inspired island kitchen with clean cabinetry and a balanced classic-modern feel. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -47,7 +53,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "grey-stained-kitchen-cabinets-with-copper-island",
     "productUrl": "https://www.oppoliahome.com/product/grey-stained-kitchen-cabinets-obk23-pvc01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/05/metallic-copper-and-grey-stained-kitchen-cabinets-obk23-pvc01-1-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A refined grey-toned island kitchen with a calm, contemporary palette. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -57,7 +65,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "double-island-kitchen-design-for-long-kitchen-layout",
     "productUrl": "https://www.oppoliahome.com/product/double-island-kitchen-obk23-l11/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/05/double-island-kitchen-design-for-long-kitchen-layout-obk23-l11-1-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern island kitchen layout with a functional centerpiece and premium cabinetry details. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -67,7 +77,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "white-cabinets-grey-countertops-large-kitchen",
     "productUrl": "https://www.oppoliahome.com/product/white-cabinets-grey-countertops-obk22-l27/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/12/white-cabinets-grey-countertops-large-kitchen-obk22-l27--768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A bright white island kitchen with a clean, airy, and timeless modern finish. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -77,7 +89,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "high-gloss-metallic-champagne-kitchen-cabinets",
     "productUrl": "https://www.oppoliahome.com/product/champagne-kitchen-cabinets-obk23-l09/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/04/high-gloss-metallic-champagne-kitchen-cabinets-obk23-l09-11-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern island kitchen layout with a functional centerpiece and premium cabinetry details. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -87,7 +101,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "dark-grey-cabinets-with-black-worktop",
     "productUrl": "https://www.oppoliahome.com/product/dark-grey-cabinets-obk22-m03/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/12/dark-grey-cabinets-with-black-worktop-obk22-m03-5-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A bold dark-toned island kitchen with a sleek contemporary mood. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -97,7 +113,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "dark-wood-kitchen-cabinets-with-grey-countertop",
     "productUrl": "https://www.oppoliahome.com/product/dark-wood-kitchen-cabinets-obk23-m01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/04/dark-wood-kitchen-cabinets-with-grey-countertop-obk23-m01-1-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A bold dark-toned island kitchen with a sleek contemporary mood. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -107,7 +125,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "cream-kitchen-cabinets-with-white-island",
     "productUrl": "https://www.oppoliahome.com/product/cream-kitchen-cabinets-obk23-l05/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/04/cream-kitchen-cabinets-with-white-island-obk23-l05-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A bright white island kitchen with a clean, airy, and timeless modern finish. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -117,7 +137,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "blue-green-kitchen-cabinets-modern-style",
     "productUrl": "https://www.oppoliahome.com/product/blue-green-kitchen-cabinets-obk23-l10/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/04/blue-green-kitchen-cabinets-modern-style-obk23-l10-1-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A statement island kitchen using blue/green tones for a premium contemporary look. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -127,7 +149,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "industrial-kitchen-design-with-grey-stone-effect-doors",
     "productUrl": "https://www.oppoliahome.com/product/industrial-kitchen-design-obk23-l06/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/04/industrial-kitchen-design-with-grey-stone-effect-doors-obk23-l06-1-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A refined grey-toned island kitchen with a calm, contemporary palette. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -137,7 +161,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "white-parallel-kitchens-with-handleless-cabinets",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-obk22-cha/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/04/Contemporary-Parallel-White-Kitchen-Cabinets-Design-obk22-cha-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A bright white island kitchen with a clean, airy, and timeless modern finish. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -147,7 +173,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "cilan-series-modern-curved-kitchen-cabinetry-with-island",
     "productUrl": "https://www.oppoliahome.com/product/curved-kitchen-cabinetry-blcc22300/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/modern-curved-kitchen-cabinetry-with-island-blcc22300-4.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern island kitchen layout with a functional centerpiece and premium cabinetry details. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -157,7 +185,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "high-end-greenish-blue-kitchen-cabinets",
     "productUrl": "https://www.oppoliahome.com/product/high-end-kitchen-cabinets-obk23-m02/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/04/high-end-greenish-blue-kitchen-cabinets-obk23-m02-63-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A statement island kitchen using blue/green tones for a premium contemporary look. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -167,7 +197,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "stindee-series-contemporary-white-kitchen-design-with-green-island",
     "productUrl": "https://www.oppoliahome.com/product/contemporary-kitchen-design-blcc23070/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/03/contemporary-white-kitchen-design-with-green-island-blcc23070-7-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A bright white island kitchen with a clean, airy, and timeless modern finish. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -177,7 +209,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "single-wall-kitchen-design-with-long-wood-island",
     "productUrl": "https://www.oppoliahome.com/product/single-wall-kitchen-obk23-l07/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/04/single-wall-kitchen-design-with-long-wood-island-obk23-l07-1-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A warm wood-accented island kitchen designed for a natural modern look. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -187,7 +221,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "charcoal-grey-kitchen-cabinets-with-white-island",
     "productUrl": "https://www.oppoliahome.com/product/charcoal-grey-cabinets-obk22-pvc02/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/11/grey-painted-kitchen-cabinets-with-white-island-obk22-pvc02--768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A bright white island kitchen with a clean, airy, and timeless modern finish. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -197,7 +233,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "two-tone-grey-and-white-kitchen-cabinets",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-obk22-l21/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/11/two-tone-grey-and-white-kitchen-cabinets-obk22-l21-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A bright white island kitchen with a clean, airy, and timeless modern finish. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -207,7 +245,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "modern-matte-black-kitchen-cabinets",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-obk22-dark/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/04/Modern-Matte-Black-Kitchen-Cabinets-OBK22-Dark-main-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A bold dark-toned island kitchen with a sleek contemporary mood. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -217,7 +257,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "dark-blue-kitchen-cabinets-shaker-style",
     "productUrl": "https://www.oppoliahome.com/product/dark-blue-kitchen-obk23-l02/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/12/dark-blue-kitchen-cabinets-shaker-style-obk23-l02-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A shaker-inspired island kitchen with clean cabinetry and a balanced classic-modern feel. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -227,7 +269,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "light-grey-shaker-kitchen-cabinets-open-concept",
     "productUrl": "https://www.oppoliahome.com/product/grey-cabinets-obk23-l03/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/02/light-grey-shaker-kitchen-cabinets-open-concept-obk23-l03-5-1-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A shaker-inspired island kitchen with clean cabinetry and a balanced classic-modern feel. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -237,7 +281,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "painted-white-kitchen-with-grey-island",
     "productUrl": "https://www.oppoliahome.com/product/painted-white-kitchen-obk22-l23/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/12/painted-white-kitchen-with-grey-island-obk22-l23-6-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A bright white island kitchen with a clean, airy, and timeless modern finish. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -247,7 +293,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "medium-grey-lacquer-modern-kitchen-cabinets",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-ob22-moher/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/04/Medium-Grey-Lacquer-Modern-Kitchen-Cabinets-OB22-Moher-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A refined grey-toned island kitchen with a calm, contemporary palette. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -257,7 +305,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "white-and-timber-kitchen-warm-minimalist-design",
     "productUrl": "https://www.oppoliahome.com/product/white-timber-kitchen-obk22-l25/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/12/white-and-timber-kitchen-warm-minimalist-design-obk22-l25-5-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A bright white island kitchen with a clean, airy, and timeless modern finish. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -267,7 +317,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "minimalist-shiny-white-kitchen-cabinets-with-island",
     "productUrl": "https://www.oppoliahome.com/product/minimalist-kitchen-obk22-l22/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/12/minimalist-shiny-white-kitchen-cabinets-with-island-obk22-l22-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A bright white island kitchen with a clean, airy, and timeless modern finish. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -277,7 +329,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "dark-grey-kitchen-cabinets-with-white-countertops",
     "productUrl": "https://www.oppoliahome.com/product/dark-grey-kitchen-cabinets-with-white-countertops-obk22-l11/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/07/dark-grey-kitchen-cabinets-with-white-countertops-obk22-l11-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A bold dark-toned island kitchen with a sleek contemporary mood. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -287,7 +341,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "contemporary-handleless-shaker-kitchen",
     "productUrl": "https://www.oppoliahome.com/product/handleless-shaker-kitchen-obk22-pvc01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/12/contemporary-handleless-shaker-kitchen-obk22-pvc01-4-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A shaker-inspired island kitchen with clean cabinetry and a balanced classic-modern feel. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -297,7 +353,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "two-tone-blue-and-white-kitchen-cabinets",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-obk23-l04/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/02/two-tone-blue-and-white-kitchen-cabinets-obk23-l04-3-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A bright white island kitchen with a clean, airy, and timeless modern finish. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -307,7 +365,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "green-and-white-flat-front-kitchen-cabinets",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-obk22-l28/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/12/green-and-white-kitchen-cabinets-obk22-l28-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A bright white island kitchen with a clean, airy, and timeless modern finish. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -317,7 +377,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "modern-waterfall-kitchen-island-with-quartz-countertop",
     "productUrl": "https://www.oppoliahome.com/product/waterfall-island-kitchen-obk22-l02/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/06/modern-waterfall-island-kitchen-with-quartz-countertop-obk22-l02-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern island kitchen with a waterfall countertop effect and a bold centerpiece layout. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -327,7 +389,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "light-grey-kitchen-with-black-hardware",
     "productUrl": "https://www.oppoliahome.com/product/light-grey-kitchen-obk22-l20/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/09/light-grey-kitchen-with-black-hardware-obk22-l20-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A refined grey-toned island kitchen with a calm, contemporary palette. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -337,7 +401,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "modern-galley-kitchen-in-grey-and-white",
     "productUrl": "https://www.oppoliahome.com/product/modern-galley-kitchen-obk22-l20/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/09/modern-galley-kitchen-in-grey-and-white-obk22-l20-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A bright white island kitchen with a clean, airy, and timeless modern finish. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -347,7 +413,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "kitchen-cabinets-with-waterfall-edge-island-countertop",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-obk22-vita/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/04/White-and-Dark-Wood-Kitchen-Cabinets-OBK22-Vita-1-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern island kitchen with a waterfall countertop effect and a bold centerpiece layout. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -357,7 +425,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "modern-farmhouse-kitchen-cabinets",
     "productUrl": "https://www.oppoliahome.com/product/modern-farmhouse-kitchen-cabinets-obk22-l15/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/09/modern-farmhouse-kitchen-cabinets-obk22-l15-0-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern island kitchen layout with a functional centerpiece and premium cabinetry details. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -367,7 +437,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "modern-white-scandinavian-kitchen-design",
     "productUrl": "https://www.oppoliahome.com/product/scandinavian-kitchen-obk22-l01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/06/modern-white-scandinavian-kitchen-design-obk22-l01-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A bright white island kitchen with a clean, airy, and timeless modern finish. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -377,7 +449,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "white-shaker-style-frameless-kitchen-cabinets",
     "productUrl": "https://www.oppoliahome.com/product/shaker-cabinets-obk22-l03/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/06/white-shaker-style-frameless-kitchen-cabinets-obk22-l03-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A shaker-inspired island kitchen with clean cabinetry and a balanced classic-modern feel. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -387,7 +461,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "traditional-farmhouse-kitchen-white-shaker-cabinets",
     "productUrl": "https://www.oppoliahome.com/product/traditional-kitchen-obk22-l05/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/06/traditional-farmhouse-kitchen-white-shaker-cabinets-obk22-l05-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A shaker-inspired island kitchen with clean cabinetry and a balanced classic-modern feel. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -397,7 +473,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "minimalist-kitchen-design-in-white",
     "productUrl": "https://www.oppoliahome.com/product/minimalist-kitchen-design-obk22-l14/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/09/minimalist-kitchen-design-in-white-obk22-l14-11-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A bright white island kitchen with a clean, airy, and timeless modern finish. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -407,7 +485,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "modern-kitchen-dark-cabinets-with-island",
     "productUrl": "https://www.oppoliahome.com/product/modern-kitchen-obk22-l09/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/07/modern-kitchen-dark-cabinets-with-island-obk22-l09-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A bold dark-toned island kitchen with a sleek contemporary mood. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -417,7 +497,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "white-shaker-kitchen-cabinets-with-black-island",
     "productUrl": "https://www.oppoliahome.com/product/shaker-kitchen-cabinets-obk22-l04/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/06/white-shaker-kitchen-cabinets-with-black-island-obk22-l04.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A shaker-inspired island kitchen with clean cabinetry and a balanced classic-modern feel. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -427,7 +509,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "mindful-gray-kitchen-cabinets-with-island",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-obk22-l08/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/07/mindful-gray-kitchen-cabinets-with-island-obk22-l08-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A refined grey-toned island kitchen with a calm, contemporary palette. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -437,7 +521,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "all-white-kitchen-cabinets-with-island",
     "productUrl": "https://www.oppoliahome.com/product/all-white-kitchen-obk22-l13/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/08/all-white-kitchen-cabinets-in-minimalist-look-obk22-l13-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A bright white island kitchen with a clean, airy, and timeless modern finish. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -447,7 +533,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "high-gloss-frameless-kitchen-cabinets",
     "productUrl": "https://www.oppoliahome.com/product/frameless-kitchen-cabinets-obk22-moma/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/high-gloss-frameless-kitchen-cabinets-obk22-moma.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern island kitchen layout with a functional centerpiece and premium cabinetry details. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -457,7 +545,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "innovative-dark-grey-and-green-kitchen-idea",
     "productUrl": "https://www.oppoliahome.com/product/grey-and-green-kitchen-blcc22304a/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/innovative-dark-grey-and-green-kitchen-idea-blcc22304a-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A bold dark-toned island kitchen with a sleek contemporary mood. Ideal for showcasing premium kitchen design on a clean product catalog page."
   },
   {
@@ -467,7 +557,9 @@ export const islandKitchenProducts: IslandProduct[] = [
     "category": "Island Kitchen",
     "slug": "stainless-steel-kitchen-cabinets-with-center-island",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-obk22-s01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/06/stainless-steel-kitchen-cabinets-with-center-island-obk22-s01.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A durable stainless-steel island kitchen with a crisp industrial-modern character. Ideal for showcasing premium kitchen design on a clean product catalog page."
   }
 ];

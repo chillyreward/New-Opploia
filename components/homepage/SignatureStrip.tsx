@@ -1,4 +1,5 @@
 import { homepageData } from "@/lib/data/homepage";
+import { SafeImage } from "@/components/ui/SafeImage";
 
 export function SignatureStrip() {
   const { signatureStrip } = homepageData;
@@ -13,8 +14,8 @@ export function SignatureStrip() {
       <div className="w-full flex overflow-x-auto no-scrollbar snap-x snap-mandatory h-[400px]">
         {signatureStrip.images.map((img, i) => (
           <div key={i} className="w-full md:w-1/2 lg:w-1/3 flex-none snap-center">
-            <img
-              src={img.src}
+            <SafeImage
+              src={img.image}
               alt={img.alt}
               className="w-full h-full object-cover"
             />

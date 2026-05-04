@@ -1,6 +1,6 @@
 import { wholeHouseSolutionProducts } from "@/lib/data/whole-house-solution-data";
 import Link from "next/link";
-import { getProductImage } from "@/lib/utils";
+import { SafeImage } from "@/components/ui/SafeImage";
 import { Button } from "@/components/ui/Button";
 import { RequestQuoteButton } from "@/components/ui/RequestQuoteButton";
 
@@ -57,8 +57,8 @@ export default async function WholeHouseSolutionProductPage({ params }: ProductP
         {/* Large Hero Image */}
         <div className="lg:col-span-8">
           <div className="relative aspect-[16/10] overflow-hidden bg-gray-100 shadow-2xl group">
-            <img
-              src={getProductImage(product)}
+            <SafeImage
+              src={product?.image}
               alt={product.name}
               className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
             />

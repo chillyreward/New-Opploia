@@ -17,7 +17,9 @@ export const walkInClosetProducts: WalkInClosetProduct[] = [
     "category": "Walk-In Closet",
     "slug": "dark-grey-custom-built-in-closet-with-island",
     "productUrl": "https://www.oppoliahome.com/product/built-in-closet-obw23-m04/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/06/dark-grey-custom-built-in-closet-with-island-obw23-m04-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A dark grey walk-in closet with a central island, designed for premium storage, display, and a luxury dressing-room feel."
   },
   {
@@ -27,7 +29,9 @@ export const walkInClosetProducts: WalkInClosetProduct[] = [
     "category": "Walk-In Closet",
     "slug": "minimalist-elegance-bedroom-with-walk-in-closet",
     "productUrl": "https://www.oppoliahome.com/product/minimalist-elegance-bedroom-with-walk-in-closet-obw25l02/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2025/06/modern-minimalist-red-and-beige-bedroom-2.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A minimalist bedroom and walk-in closet concept with refined colors, clean cabinetry, and a calm premium atmosphere."
   },
   {
@@ -37,7 +41,9 @@ export const walkInClosetProducts: WalkInClosetProduct[] = [
     "category": "Walk-In Closet",
     "slug": "modern-luxury-closet-in-dark-grey-and-dark-wood",
     "productUrl": "https://www.oppoliahome.com/product/modern-luxury-closet-obw23-l07/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/07/modern-luxury-closet-in-dark-grey-and-dark-wood-obw23-l07-1-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A luxury walk-in closet combining dark grey cabinetry and dark wood finishes for a bold, high-end bedroom storage design."
   },
   {
@@ -47,7 +53,9 @@ export const walkInClosetProducts: WalkInClosetProduct[] = [
     "category": "Walk-In Closet",
     "slug": "monet-series-modern-elegance-bedroom-with-walk-in-closet",
     "productUrl": "https://www.oppoliahome.com/product/monet-series-modern-elegance-bedroom-with-walk-in-closet-obw25l03/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2025/06/monet-green-bedroom-with-closet-1.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern elegance bedroom with a walk-in closet, using a soft green palette and practical storage planning."
   },
   {
@@ -57,7 +65,9 @@ export const walkInClosetProducts: WalkInClosetProduct[] = [
     "category": "Walk-In Closet",
     "slug": "monika-series-scandinavian-modern-green-bedroom-with-closet",
     "productUrl": "https://www.oppoliahome.com/product/monica-series-scandinavian-modern-green-bedroom-with-closet-obw25l01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2025/05/monica-green-bedroom-design.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A Scandinavian modern bedroom closet design with green tones, clean lines, and a warm contemporary feel."
   },
   {
@@ -67,7 +77,9 @@ export const walkInClosetProducts: WalkInClosetProduct[] = [
     "category": "Walk-In Closet",
     "slug": "moqi-series-modern-elegant-bedroom-walk-in-closet",
     "productUrl": "https://www.oppoliahome.com/product/moqi-series-modern-elegant-bedroom-walk-in-closet-obw24l06/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/06/moqi-walk-in-closet-2.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern elegant walk-in closet with refined cabinetry, organized storage zones, and a premium bedroom aesthetic."
   },
   {
@@ -77,7 +89,9 @@ export const walkInClosetProducts: WalkInClosetProduct[] = [
     "category": "Walk-In Closet",
     "slug": "welsh-series-italian-style-white-walk-in-closet",
     "productUrl": "https://www.oppoliahome.com/product/italian-style-white-walk-in-closet-obw24l01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/03/cilan-wardrobe-1-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "An Italian-style white walk-in closet with bright surfaces, elegant cabinetry, and a boutique wardrobe feel."
   },
   {
@@ -87,7 +101,9 @@ export const walkInClosetProducts: WalkInClosetProduct[] = [
     "category": "Walk-In Closet",
     "slug": "luxury-walk-in-closet-with-beige-and-light-wood-cabinets",
     "productUrl": "https://www.oppoliahome.com/product/big-walk-in-closet-obw23-l05/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/06/big-walk-in-closet-with-beige-and-light-wood-cabinets-obw23-l05-1-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A luxury walk-in closet using beige and light wood cabinets to create a warm, spacious, and organized dressing environment."
   },
   {
@@ -97,7 +113,9 @@ export const walkInClosetProducts: WalkInClosetProduct[] = [
     "category": "Walk-In Closet",
     "slug": "beige-walk-in-closet-in-textured-uv-lacquer",
     "productUrl": "https://www.oppoliahome.com/product/walk-in-closet-blyj23009/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/03/beige-walk-in-closet-in-textured-uv-lacquer-blyj23009-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A beige walk-in closet with textured UV lacquer finishes, combining durability with soft contemporary styling."
   },
   {
@@ -107,7 +125,9 @@ export const walkInClosetProducts: WalkInClosetProduct[] = [
     "category": "Walk-In Closet",
     "slug": "luxury-walk-in-closet-with-island",
     "productUrl": "https://www.oppoliahome.com/product/walk-in-closet-obw23-pvc01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/12/luxury-walk-in-closet-with-island-obw23-pvc01-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A walk-in closet with a central island, designed for organized storage, display, and a premium dressing experience."
   },
   {
@@ -117,7 +137,9 @@ export const walkInClosetProducts: WalkInClosetProduct[] = [
     "category": "Walk-In Closet",
     "slug": "white-pvc-u-shaped-walk-in-closet",
     "productUrl": "https://www.oppoliahome.com/product/walk-in-closet-obw21-pvc02/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/white-pvc-u-shaped-walk-in-closet-obw21-pvc02-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A white PVC U-shaped walk-in closet designed to maximize wall storage and create a practical full-room wardrobe layout."
   },
   {
@@ -127,7 +149,9 @@ export const walkInClosetProducts: WalkInClosetProduct[] = [
     "category": "Walk-In Closet",
     "slug": "grey-large-master-bedroom-closet-design",
     "productUrl": "https://www.oppoliahome.com/product/bedroom-closet-design-obw22-hera/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/grey-large-master-bedroom-closet-design-obw22-hera-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A large grey master bedroom closet design with generous storage, clean cabinet lines, and a refined organization system."
   },
   {
@@ -137,7 +161,9 @@ export const walkInClosetProducts: WalkInClosetProduct[] = [
     "category": "Walk-In Closet",
     "slug": "light-grey-and-purple-pvc-bedroom-cupboards",
     "productUrl": "https://www.oppoliahome.com/product/pvc-bedroom-cupboards-obw22-rosy/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/light-grey-and-purple-pvc-bedroom-cupboards-obw22-rosy-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A light grey and purple PVC bedroom cupboard design with a soft contemporary look and functional storage planning."
   },
   {
@@ -147,7 +173,9 @@ export const walkInClosetProducts: WalkInClosetProduct[] = [
     "category": "Walk-In Closet",
     "slug": "white-and-pink-women-closet-with-dressing-table",
     "productUrl": "https://www.oppoliahome.com/product/closet-obw21-pvc01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/white-and-pink-girl-wardrobe-with-dressing-table-obw21-pvc01.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A white and pink closet with dressing table, designed for a bright, feminine, and organized wardrobe experience."
   }
 ];

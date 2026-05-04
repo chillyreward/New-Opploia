@@ -17,7 +17,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "cloud-series-modern-luxury-bathroom-cabinet-floating-vanity",
     "productUrl": "https://www.oppoliahome.com/product/modern-luxury-bathroom-cabinet-floating-vanity-obv24l02/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/03/modern-elegance-bathroom-cabinet1-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A floating bathroom vanity design that keeps the floor visually open while offering modern storage and a polished contemporary look."
   },
   {
@@ -27,7 +29,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "contemporary-floating-bathroom-vanity-with-led-mirror-cabinet",
     "productUrl": "https://www.oppoliahome.com/product/contemporary-floating-bathroom-vanity-with-led-mirror-cabinet-obv24l05/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2025/04/%E7%91%BE%C2%B7%E7%BE%BD1.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern wall-mounted bathroom vanity with LED mirror integration, designed for a clean, bright, and premium bathroom experience."
   },
   {
@@ -37,7 +41,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "modern-floating-bathroom-vanity-with-led-mirror",
     "productUrl": "https://www.oppoliahome.com/product/modern-floating-bathroom-vanity-with-led-mirror/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2025/04/%E7%91%BE%C2%B7%E7%BE%BD1-2.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern wall-mounted bathroom vanity with LED mirror integration, designed for a clean, bright, and premium bathroom experience."
   },
   {
@@ -47,7 +53,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "modern-floating-vanity-in-textured-melamine-finish",
     "productUrl": "https://www.oppoliahome.com/product/modern-floating-vanity-obv23-m01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/07/modern-floating-vanity-in-textured-melamine-finish-obv23-m01-1-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A floating bathroom vanity design that keeps the floor visually open while offering modern storage and a polished contemporary look."
   },
   {
@@ -57,7 +65,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "modern-gray-wall-mounted-bathroom-vanity-with-mirror-cabinet",
     "productUrl": "https://www.oppoliahome.com/product/modern-gray-wall-mounted-bathroom-vanity-with-mirror-cabinet-obv24l03/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2025/04/%E7%B4%A0%C2%B7%E8%BE%B0-1.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wall-mounted bathroom vanity built for space-saving storage, clean lines, and a modern elevated bathroom aesthetic."
   },
   {
@@ -67,7 +77,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "modern-minimalist-gray-wall-mounted-bathroom-vanity-with-storage",
     "productUrl": "https://www.oppoliahome.com/product/modern-minimalist-gray-wall-mounted-bathroom-vanity-with-storage-blwy24001/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2025/04/%E7%B4%A0%C2%B7%E6%82%A6BLWY24001-1.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wall-mounted bathroom vanity built for space-saving storage, clean lines, and a modern elevated bathroom aesthetic."
   },
   {
@@ -77,7 +89,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "modern-minimalist-red-wall-mounted-bathroom-vanity",
     "productUrl": "https://www.oppoliahome.com/product/modern-minimalist-red-wall-mounted-bathroom-vanity-blwy24002/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2025/04/%E7%B4%A0%C2%B7%E7%BB%AFBLWY24002-1.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wall-mounted bathroom vanity built for space-saving storage, clean lines, and a modern elevated bathroom aesthetic."
   },
   {
@@ -87,7 +101,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "modern-terracotta-floating-bathroom-vanity-with-led-backlit-mirror",
     "productUrl": "https://www.oppoliahome.com/product/modern-terracotta-floating-bathroom-vanity-with-led-backlit-mirror-obv24l06/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2025/04/%E7%91%BE%C2%B7%E5%B8%8C-1.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern wall-mounted bathroom vanity with LED mirror integration, designed for a clean, bright, and premium bathroom experience."
   },
   {
@@ -97,7 +113,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "wall-hung-vanity-in-teal-blue-modern-style",
     "productUrl": "https://www.oppoliahome.com/product/wall-hung-vanity-obv23-l01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/07/wall-hung-vanity-in-teal-blue-modern-style-obv23-l01-1-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wall-mounted bathroom vanity built for space-saving storage, clean lines, and a modern elevated bathroom aesthetic."
   },
   {
@@ -107,7 +125,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "welsh-series-urban-style-white-and-black-bathroom-cabinet",
     "productUrl": "https://www.oppoliahome.com/product/urban-style-white-and-black-bathroom-cabinet-obv24l01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/03/Urban-Style-White-and-Black-Bathroom-Cabinet-1-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A bold black bathroom vanity with contrasting countertop detail, built for a sleek and contemporary bathroom statement."
   },
   {
@@ -117,7 +137,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "beige-bathroom-vanity-with-sink",
     "productUrl": "https://www.oppoliahome.com/product/beige-bathroom-vanity-blwy23007/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/03/beige-bathroom-vanity-with-sink-blwy23007-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A warm-toned bathroom vanity using beige, brown, or wood-grain finishes for a calm natural bathroom atmosphere."
   },
   {
@@ -127,7 +149,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "modern-bathroom-vanity-with-toilet-cabinets",
     "productUrl": "https://www.oppoliahome.com/product/modern-bathroom-vanit-blwy23004/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/03/modern-bathroom-vanity-with-toilet-cabinets-blwy23004-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern bathroom vanity designed for practical storage, clean cabinet styling, and a polished bathroom interior."
   },
   {
@@ -137,7 +161,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "mint-green-floating-vanity-with-vessel-sink",
     "productUrl": "https://www.oppoliahome.com/product/green-vanity-blwy23003/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/11/mint-green-floating-vanity-with-vessel-sink-blwy23003.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A floating bathroom vanity design that keeps the floor visually open while offering modern storage and a polished contemporary look."
   },
   {
@@ -147,7 +173,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "red-and-white-bathroom-vanity",
     "productUrl": "https://www.oppoliahome.com/product/bathroom-vanity-blwy23001/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/11/red-and-white-bathroom-vanity-blwy23001-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A red bathroom vanity design created as a bold statement piece with practical cabinet storage and modern styling."
   },
   {
@@ -157,7 +185,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "scale-pattern-brown-bathroom-vanity",
     "productUrl": "https://www.oppoliahome.com/product/brown-bathroom-vanity-blwy23002/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/11/scale-pattern-brown-bathroom-vanity-blwy23002-3.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A warm-toned bathroom vanity using beige, brown, or wood-grain finishes for a calm natural bathroom atmosphere."
   },
   {
@@ -167,7 +197,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "black-bathroom-vanity-with-blue-grey-countertop",
     "productUrl": "https://www.oppoliahome.com/product/black-bathroom-vanity-obv22-en/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/07/black-bathroom-vanity-with-blue-grey-countertop-obv22-en-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A bold black bathroom vanity with contrasting countertop detail, built for a sleek and contemporary bathroom statement."
   },
   {
@@ -177,7 +209,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "contemporary-wall-hung-vanity-unit-with-double-sink",
     "productUrl": "https://www.oppoliahome.com/product/vanity-unit-obv22-ph/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/07/contemporary-wall-hung-vanity-unit-with-double-sink-obv22-ph-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wall-mounted bathroom vanity built for space-saving storage, clean lines, and a modern elevated bathroom aesthetic."
   },
   {
@@ -187,7 +221,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "custom-bathroom-vanity-with-tall-side-cabinet",
     "productUrl": "https://www.oppoliahome.com/product/bathroom-vanity-obv22-ce/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/07/custom-bathroom-vanity-with-tall-side-cabinet-obv22-ce.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern bathroom vanity designed for practical storage, clean cabinet styling, and a polished bathroom interior."
   },
   {
@@ -197,7 +233,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "double-bathroom-vanity-with-sink",
     "productUrl": "https://www.oppoliahome.com/product/double-vanity-obv22-sw/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/07/double-bathroom-vanity-with-sink-obv22-sw-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A double bathroom vanity designed for shared spaces, combining generous countertop area with practical modern storage."
   },
   {
@@ -207,7 +245,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "floating-double-vanity-white-bathroom-cabinets",
     "productUrl": "https://www.oppoliahome.com/product/floating-vanity-obv22-tra/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/07/floating-double-vanity-white-bathroom-cabinets-obv22-tra-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A floating bathroom vanity design that keeps the floor visually open while offering modern storage and a polished contemporary look."
   },
   {
@@ -217,7 +257,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "grey-vanity-with-black-countertop",
     "productUrl": "https://www.oppoliahome.com/product/grey-vanity-obv22-tr/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/07/grey-vanity-with-black-countertop-obv22-tr-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A bold black bathroom vanity with contrasting countertop detail, built for a sleek and contemporary bathroom statement."
   },
   {
@@ -227,7 +269,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "large-bathroom-vanity-with-makeup-table",
     "productUrl": "https://www.oppoliahome.com/product/bathroom-vanity-obv22-dr/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/07/large-bathroom-vanity-with-makeup-table-obv22-dr-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A large bathroom vanity with integrated makeup table, combining grooming functionality with premium cabinet storage."
   },
   {
@@ -237,7 +281,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "luxury-bathroom-vanities-floating-design",
     "productUrl": "https://www.oppoliahome.com/product/luxury-vanities-obv22-my/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/07/luxury-bathroom-vanities-floating-design-obv22-my-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A floating bathroom vanity design that keeps the floor visually open while offering modern storage and a polished contemporary look."
   },
   {
@@ -247,7 +293,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "gray-wall-mounted-bathroom-vanity-units",
     "productUrl": "https://www.oppoliahome.com/product/wall-mounted-bathroom-vanity-blwy21001/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/single-wall-mounted-bathroom-vanity-units-blwy21001-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wall-mounted bathroom vanity built for space-saving storage, clean lines, and a modern elevated bathroom aesthetic."
   },
   {
@@ -257,7 +305,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "modern-blue-gray-wall-hung-vanity-unit",
     "productUrl": "https://www.oppoliahome.com/product/wall-hung-vanity-unit-blwy21002/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/modern-blue-gray-wall-hung-vanity-unit-blwy21002-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wall-mounted bathroom vanity built for space-saving storage, clean lines, and a modern elevated bathroom aesthetic."
   },
   {
@@ -267,7 +317,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "modern-grey-floating-bathroom-vanity",
     "productUrl": "https://www.oppoliahome.com/product/floating-bathroom-vanity-blwy21003/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/modern-grey-floating-bathroom-vanity-blwy21003-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A floating bathroom vanity design that keeps the floor visually open while offering modern storage and a polished contemporary look."
   },
   {
@@ -277,7 +329,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "red-powder-room-vanity-with-integrated-handles",
     "productUrl": "https://www.oppoliahome.com/product/powder-room-vanity-obv22-l01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/red-bathroom-cabinet-with-integrated-handles-obv22-l01-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A red bathroom vanity design created as a bold statement piece with practical cabinet storage and modern styling."
   },
   {
@@ -287,7 +341,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "double-basin-bathroom-vanity-in-red",
     "productUrl": "https://www.oppoliahome.com/product/bathroom-vanity-obv22-001/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/02/OBV22-001-2-1-1-2-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A double bathroom vanity designed for shared spaces, combining generous countertop area with practical modern storage."
   },
   {
@@ -297,7 +353,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "blue-and-white-pvc-wood-bathroom-vanity",
     "productUrl": "https://www.oppoliahome.com/product/bathroom-vanity-obv21-006/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/03/1-OBV21-006-1-1-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A warm-toned bathroom vanity using beige, brown, or wood-grain finishes for a calm natural bathroom atmosphere."
   },
   {
@@ -307,7 +365,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "contemporary-bathroom-cabinets-with-ceramic-sink",
     "productUrl": "https://www.oppoliahome.com/product/bathroom-cabinets-obv21-005/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/03/1-OBV21-005-1-1-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern bathroom vanity designed for practical storage, clean cabinet styling, and a polished bathroom interior."
   },
   {
@@ -317,7 +377,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "l-shaped-bathroom-vanity-with-high-gloss-doors",
     "productUrl": "https://www.oppoliahome.com/product/bathroom-vanity-plwy20098/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/02/High-end-Bathroom-Cabinet-with-UV-Lacquer-and-Glass-Door-PLWY20098-4-1-2-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern bathroom vanity designed for practical storage, clean cabinet styling, and a polished bathroom interior."
   },
   {
@@ -327,7 +389,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "single-floating-lacquer-bathroom-vanity",
     "productUrl": "https://www.oppoliahome.com/product/bathroom-vanity-obv21-010/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/03/1-OBV21-010-1-1-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A floating bathroom vanity design that keeps the floor visually open while offering modern storage and a polished contemporary look."
   },
   {
@@ -337,7 +401,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "modern-brown-bathroom-cabinet",
     "productUrl": "https://www.oppoliahome.com/product/bathroom-cabinet-plwy20101/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/02/Modern-Bathroom-Cabinet-PLWY20101-3-1-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A warm-toned bathroom vanity using beige, brown, or wood-grain finishes for a calm natural bathroom atmosphere."
   },
   {
@@ -347,7 +413,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "wall-mounted-gray-and-white-bathroom-cabinets",
     "productUrl": "https://www.oppoliahome.com/product/bathroom-cabinets-obv21-011/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/03/1-OBV21-011-1-1-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wall-mounted bathroom vanity built for space-saving storage, clean lines, and a modern elevated bathroom aesthetic."
   },
   {
@@ -357,7 +425,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "bathroom-vanity-cabinets-beige-and-wood-grain",
     "productUrl": "https://www.oppoliahome.com/product/bathroom-vanity-obv21-004/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/03/1-OBV21-004-1-1-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A warm-toned bathroom vanity using beige, brown, or wood-grain finishes for a calm natural bathroom atmosphere."
   },
   {
@@ -367,7 +437,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "white-modern-bathroom-vanity-design",
     "productUrl": "https://www.oppoliahome.com/product/bathroom-vanity-obv21-012/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/03/1-OBV21-012-1-1-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A clean white bathroom vanity design focused on brightness, simplicity, and timeless modern bathroom storage."
   },
   {
@@ -377,7 +449,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "modern-wall-mounted-bathroom-cabinets-set",
     "productUrl": "https://www.oppoliahome.com/product/bathroom-cabinets-set-obv21-008/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/03/1-OBV21-008-1-1-1-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wall-mounted bathroom vanity built for space-saving storage, clean lines, and a modern elevated bathroom aesthetic."
   },
   {
@@ -387,7 +461,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "waterproof-wood-modern-bathroom-cabinets",
     "productUrl": "https://www.oppoliahome.com/product/bathroom-cabinets-obv21-015/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/03/1-OBV21-015-1-1-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A warm-toned bathroom vanity using beige, brown, or wood-grain finishes for a calm natural bathroom atmosphere."
   },
   {
@@ -397,7 +473,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "wall-mounted-white-bathroom-vanity",
     "productUrl": "https://www.oppoliahome.com/product/bathroom-vanity-plwy20096/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/02/Natural-Style-Lacquer-and-Timber-Melamine-Bathroom-Cabinet-PLWY20096-4-1-2-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wall-mounted bathroom vanity built for space-saving storage, clean lines, and a modern elevated bathroom aesthetic."
   },
   {
@@ -407,7 +485,9 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "category": "Wall Mounted & Floating Bathroom Vanities",
     "slug": "dark-green-lacquer-bathroom-cabinets-vanity",
     "productUrl": "https://www.oppoliahome.com/product/bathroom-cabinets-obv21-013/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2021/03/1-OBV21-013-1-1-1-410x252.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A colorful modern bathroom vanity that adds fresh visual character while maintaining practical storage and a clean cabinet profile."
   }
 ];

@@ -1,6 +1,19 @@
 import { homepageData } from "@/lib/data/homepage";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
+import { SafeImage } from "@/components/ui/SafeImage";
+import { categoryImages } from "@/lib/data/image-maps/categoryImages";
+
+// Map to our new local category images based on the item title/href
+const getCategoryImage = (href: string, fallback: string) => {
+  if (href.includes("kitchen")) return categoryImages.kitchen;
+  if (href.includes("wardrobe")) return categoryImages.wardrobe;
+  if (href.includes("bathroom")) return categoryImages.bathroom;
+  if (href.includes("doors-windows")) return categoryImages.doorsWindows;
+  if (href.includes("whole-house")) return categoryImages.wholeHouse;
+  if (href.includes("furniture")) return categoryImages.furniture;
+  return fallback;
+};
 
 export function CategoryGrid() {
   const { categoryGrid } = homepageData;
@@ -33,8 +46,8 @@ export function CategoryGrid() {
           >
             <Link href={item.href} className="flex flex-col">
               <div className={cn("relative w-full overflow-hidden mb-6 bg-gray-200", item.aspectRatio)}>
-                <img
-                  src={item.image}
+                <SafeImage
+                  src={getCategoryImage(item.href, item.image)}
                   alt={item.title}
                   className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
                 />

@@ -17,7 +17,9 @@ export const hingedDoorWardrobeProducts: HingedDoorWardrobeProduct[] = [
     "category": "Hinged Door Wardrobes",
     "slug": "light-grey-wardrobe-in-leather-textured-pvc-finish",
     "productUrl": "https://www.oppoliahome.com/product/light-grey-wardrobe-obw23-pvc03/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/06/light-grey-wardrobe-in-leather-textured-pvc-finish-obw23-pvc03-1-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A hinged wardrobe in light grey leather-textured PVC, offering a refined finish, practical storage, and a soft modern look."
   },
   {
@@ -27,7 +29,9 @@ export const hingedDoorWardrobeProducts: HingedDoorWardrobeProduct[] = [
     "category": "Hinged Door Wardrobes",
     "slug": "modern-luxury-closet-in-dark-grey-and-dark-wood",
     "productUrl": "https://www.oppoliahome.com/product/modern-luxury-closet-obw23-l07/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/07/modern-luxury-closet-in-dark-grey-and-dark-wood-obw23-l07-1-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A luxury hinged wardrobe concept blending dark grey cabinetry with dark wood tones for a bold premium bedroom interior."
   },
   {
@@ -37,7 +41,9 @@ export const hingedDoorWardrobeProducts: HingedDoorWardrobeProduct[] = [
     "category": "Hinged Door Wardrobes",
     "slug": "stindee-series-white-and-green-modern-style-bedroom-wardrobe-closet",
     "productUrl": "https://www.oppoliahome.com/product/white-and-green-modern-style-bedroom-wardrobe-closet-obw24l03/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/03/White-And-Green-Modern-Style-Bedroom-Wardrobe-Closet1-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern hinged wardrobe design with white and green finishes, bringing a fresh contemporary look to bedroom storage."
   },
   {
@@ -47,7 +53,9 @@ export const hingedDoorWardrobeProducts: HingedDoorWardrobeProduct[] = [
     "category": "Hinged Door Wardrobes",
     "slug": "welsh-series-italian-style-white-walk-in-closet",
     "productUrl": "https://www.oppoliahome.com/product/italian-style-white-walk-in-closet-obw24l01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/03/cilan-wardrobe-1-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "An Italian-style white wardrobe and closet design with clean finishes, bright surfaces, and an elegant boutique feel."
   },
   {
@@ -57,7 +65,9 @@ export const hingedDoorWardrobeProducts: HingedDoorWardrobeProduct[] = [
     "category": "Hinged Door Wardrobes",
     "slug": "white-and-wood-minimalist-wardrobe",
     "productUrl": "https://www.oppoliahome.com/product/italian-white-and-wood-minimalist-wardrobe/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/03/White-and-Wood-Wardrobe-9-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A minimalist hinged wardrobe combining white panels and warm wood tones for a clean, balanced bedroom aesthetic."
   },
   {
@@ -67,7 +77,9 @@ export const hingedDoorWardrobeProducts: HingedDoorWardrobeProduct[] = [
     "category": "Hinged Door Wardrobes",
     "slug": "off-white-and-green-walk-in-wardrobe",
     "productUrl": "https://www.oppoliahome.com/product/wardrobe-blyj23004/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/03/off-white-and-green-walk-in-wardrobe-blyj23004-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern hinged wardrobe design with white and green finishes, bringing a fresh contemporary look to bedroom storage."
   },
   {
@@ -77,7 +89,9 @@ export const hingedDoorWardrobeProducts: HingedDoorWardrobeProduct[] = [
     "category": "Hinged Door Wardrobes",
     "slug": "red-wardrobe-with-modern-long-brass-handles",
     "productUrl": "https://www.oppoliahome.com/product/red-wardrobe-obw23-m03/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/06/red-wardrobe-with-modern-long-brass-handles-obw23-m03-4-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A red hinged wardrobe with long brass handles, designed as a bold statement piece with modern luxury detailing."
   },
   {
@@ -87,7 +101,9 @@ export const hingedDoorWardrobeProducts: HingedDoorWardrobeProduct[] = [
     "category": "Hinged Door Wardrobes",
     "slug": "white-and-taupe-wardrobe-with-reeded-glass-doors",
     "productUrl": "https://www.oppoliahome.com/product/wardrobe-blyp23003/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/03/white-and-taupe-wardrobe-with-reeded-glass-doors-blyp23003-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A white and taupe wardrobe with reeded glass doors, combining texture, elegance, and contemporary transparency."
   },
   {
@@ -97,7 +113,9 @@ export const hingedDoorWardrobeProducts: HingedDoorWardrobeProduct[] = [
     "category": "Hinged Door Wardrobes",
     "slug": "hinged-fitted-wardrobe-in-off-white-and-elephant-grey",
     "productUrl": "https://www.oppoliahome.com/product/hinged-fitted-wardrobe-obw23-l04/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/06/hinged-wardrobes-in-off-white-and-elephant-grey-obw23-l04-7-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A hinged fitted wardrobe in off-white and elephant grey, designed for polished built-in storage and a refined modern bedroom."
   },
   {
@@ -107,7 +125,9 @@ export const hingedDoorWardrobeProducts: HingedDoorWardrobeProduct[] = [
     "category": "Hinged Door Wardrobes",
     "slug": "modern-bedroom-cupboard-in-white-and-green",
     "productUrl": "https://www.oppoliahome.com/product/modern-bedroom-cupboard-obw23-pvc02/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/06/modern-bedroom-cupboard-in-white-and-green-obw23-pvc02-1-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern hinged wardrobe design with white and green finishes, bringing a fresh contemporary look to bedroom storage."
   },
   {
@@ -117,7 +137,9 @@ export const hingedDoorWardrobeProducts: HingedDoorWardrobeProduct[] = [
     "category": "Hinged Door Wardrobes",
     "slug": "off-white-wardrobe-with-dressing-table",
     "productUrl": "https://www.oppoliahome.com/product/off-white-wardrobe-obw23-m02/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/03/off-white-wardrobe-with-dressing-table-obw23-m02-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wardrobe with integrated dressing table, combining storage and vanity functionality in a clean bedroom layout."
   },
   {
@@ -127,7 +149,9 @@ export const hingedDoorWardrobeProducts: HingedDoorWardrobeProduct[] = [
     "category": "Hinged Door Wardrobes",
     "slug": "cream-fitted-wardrobe-with-rounded-door-edge",
     "productUrl": "https://www.oppoliahome.com/product/cream-wardrobe-blyp23002/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/03/cream-fitted-wardrobe-with-rounded-door-edge-blyp23002-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A cream fitted wardrobe with rounded door edges, adding softness and modern detail to built-in bedroom storage."
   },
   {
@@ -137,7 +161,9 @@ export const hingedDoorWardrobeProducts: HingedDoorWardrobeProduct[] = [
     "category": "Hinged Door Wardrobes",
     "slug": "dark-beige-textured-melamine-wardrobe",
     "productUrl": "https://www.oppoliahome.com/product/melamine-wardrobe-obw23-m01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/03/dark-beige-textured-melamine-wardrobe-obw23-m01-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A dark beige textured melamine wardrobe designed for durability, warm tones, and a premium fitted finish."
   },
   {
@@ -147,7 +173,9 @@ export const hingedDoorWardrobeProducts: HingedDoorWardrobeProduct[] = [
     "category": "Hinged Door Wardrobes",
     "slug": "designer-wardrobe-with-long-handle",
     "productUrl": "https://www.oppoliahome.com/product/designer-wardrobe-obw23-l01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/12/designer-wardrobe-with-long-handle-obw23-l01-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A designer hinged wardrobe with long handles, emphasizing clean vertical lines and a modern fitted look."
   },
   {
@@ -157,7 +185,9 @@ export const hingedDoorWardrobeProducts: HingedDoorWardrobeProduct[] = [
     "category": "Hinged Door Wardrobes",
     "slug": "luxury-walk-in-closet-with-island",
     "productUrl": "https://www.oppoliahome.com/product/walk-in-closet-obw23-pvc01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/12/luxury-walk-in-closet-with-island-obw23-pvc01-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A luxury closet with island storage, offering premium organization and a high-end dressing-room experience."
   },
   {
@@ -167,7 +197,9 @@ export const hingedDoorWardrobeProducts: HingedDoorWardrobeProduct[] = [
     "category": "Hinged Door Wardrobes",
     "slug": "white-wardrobe-with-dressing-table",
     "productUrl": "https://www.oppoliahome.com/product/white-wardrobe-obw23-l02/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/12/white-wardrobe-with-dressing-table-obw23-l02-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A wardrobe with integrated dressing table, combining storage and vanity functionality in a clean bedroom layout."
   },
   {
@@ -177,7 +209,9 @@ export const hingedDoorWardrobeProducts: HingedDoorWardrobeProduct[] = [
     "category": "Hinged Door Wardrobes",
     "slug": "fitted-l-shaped-wardrobe-with-desk",
     "productUrl": "https://www.oppoliahome.com/product/wardrobe-with-desk-obw22-l03/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/11/fitted-l-shaped-wardrobe-with-desk-obw22-l03-2.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A fitted L-shaped wardrobe with desk, combining wardrobe storage and workspace functionality in one bedroom system."
   },
   {
@@ -187,7 +221,9 @@ export const hingedDoorWardrobeProducts: HingedDoorWardrobeProduct[] = [
     "category": "Hinged Door Wardrobes",
     "slug": "contemporary-fitted-wardrobe-with-built-in-metal-handles",
     "productUrl": "https://www.oppoliahome.com/product/contemporary-fitted-wardrobe-obw21-pvc03/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/contemporary-bedroom-cupboards-with-built-in-metal-handles-obw21-pvc03-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A contemporary fitted wardrobe with built-in metal handles, designed for sleek storage and a refined modern profile."
   },
   {
@@ -197,7 +233,9 @@ export const hingedDoorWardrobeProducts: HingedDoorWardrobeProduct[] = [
     "category": "Hinged Door Wardrobes",
     "slug": "fitted-light-grey-and-red-walk-in-wardrobe",
     "productUrl": "https://www.oppoliahome.com/product/walk-in-wardrobe-obw22-star/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/fitted-light-grey-and-red-walk-in-wardrobe-obw22-star-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A fitted light grey and red wardrobe design with walk-in styling, balancing bold accents with practical storage."
   },
   {
@@ -207,7 +245,9 @@ export const hingedDoorWardrobeProducts: HingedDoorWardrobeProduct[] = [
     "category": "Hinged Door Wardrobes",
     "slug": "fitted-white-wall-wardrobe-designs",
     "productUrl": "https://www.oppoliahome.com/product/fitted-wardrobe-designs-obw21-l01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/fitted-white-wall-wardrobe-designs-obw21-l01.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A fitted white wall wardrobe design focused on clean storage, bright finishes, and seamless bedroom integration."
   }
 ];

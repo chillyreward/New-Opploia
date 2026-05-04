@@ -10,11 +10,13 @@ export const homepageData = {
       text: "VIEW PROJECTS",
       href: "/showcase",
     },
-    image: "https://www.oppoliahome.com/wp-content/uploads/2024/04/Modern-Elegance-Italian-Style-Contemporary-Interior-Design15-1.webp",
+    // paste your local image path here: "/images/products/..."
+    image: "/images/fallback/opolia-placeholder.webp",
   },
   visualBreak: {
     title: "Where Design Meets Precision",
-    image: "https://www.oppoliahome.com/wp-content/uploads/2024/03/Two-Tone-Luxury-Style-Kitchen-Cabinets1-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    image: "/images/fallback/opolia-placeholder.webp",
   },
   categoryGrid: {
     label: "THE COLLECTION",
@@ -27,7 +29,8 @@ export const homepageData = {
       {
         title: "Kitchen",
         description: "Bespoke culinary spaces blending technology with craftsmanship.",
-        image: "https://www.oppoliahome.com/wp-content/uploads/2024/03/Two-Tone-Luxury-Style-Kitchen-Cabinets1-768x470.webp",
+        // paste your local image path here: "/images/products/..."
+        image: "/images/fallback/opolia-placeholder.webp",
         href: "/products/kitchen",
         gridClass: "col-span-12 lg:col-span-8",
         aspectRatio: "aspect-[4/3]",
@@ -35,7 +38,8 @@ export const homepageData = {
       {
         title: "Wardrobe",
         description: "Intelligent storage solutions wrapped in uncompromising elegance.",
-        image: "https://www.oppoliahome.com/wp-content/uploads/2023/06/dark-grey-custom-built-in-closet-with-island-obw23-m04-768x470.webp",
+        // paste your local image path here: "/images/products/..."
+        image: "/images/fallback/opolia-placeholder.webp",
         href: "/products/wardrobe",
         gridClass: "col-span-12 md:col-span-6 lg:col-span-4",
         aspectRatio: "aspect-[3/4]",
@@ -43,7 +47,8 @@ export const homepageData = {
       },
       {
         title: "Bathroom",
-        image: "https://www.oppoliahome.com/wp-content/uploads/2024/03/modern-elegance-bathroom-cabinet1-768x470.webp",
+        // paste your local image path here: "/images/products/..."
+        image: "/images/fallback/opolia-placeholder.webp",
         href: "/products/bathroom",
         gridClass: "col-span-12 md:col-span-6 lg:col-span-5",
         aspectRatio: "aspect-square",
@@ -51,7 +56,8 @@ export const homepageData = {
       },
       {
         title: "Doors & Windows",
-        image: "https://www.oppoliahome.com/wp-content/uploads/2024/03/White-interior-door-with-red-stripes1-768x470.webp",
+        // paste your local image path here: "/images/products/..."
+        image: "/images/fallback/opolia-placeholder.webp",
         href: "/products/doors-windows",
         gridClass: "col-span-12 md:col-span-6 lg:col-span-4",
         aspectRatio: "aspect-[4/5]",
@@ -59,7 +65,8 @@ export const homepageData = {
       },
       {
         title: "Whole Home Solution",
-        image: "https://www.oppoliahome.com/wp-content/uploads/2024/05/alice-whole-house-design.webp",
+        // paste your local image path here: "/images/products/..."
+        image: "/images/fallback/opolia-placeholder.webp",
         href: "/products/whole-house-solution",
         gridClass: "col-span-12 md:col-span-6 lg:col-span-4",
         aspectRatio: "aspect-[4/3]",
@@ -67,7 +74,8 @@ export const homepageData = {
       },
       {
         title: "Furniture",
-        image: "https://www.oppoliahome.com/wp-content/uploads/2026/04/Modern-living-room-with-wooden-fluted-wall-panels-Congo-project-2.webp",
+        // paste your local image path here: "/images/products/..."
+        image: "/images/fallback/opolia-placeholder.webp",
         href: "/products/furniture",
         gridClass: "col-span-12 lg:col-span-8",
         aspectRatio: "aspect-[21/9]",
@@ -85,22 +93,23 @@ export const homepageData = {
       text: "DISCOVER OUR STORY",
       href: "/about",
     },
-    image: "https://www.oppoliahome.com/wp-content/uploads/2024/03/modern-elegance-bathroom-cabinet1-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    image: "/images/fallback/opolia-placeholder.webp",
   },
   signatureStrip: {
     title: "The Details That Define Us",
     images: [
       {
         alt: "Texture Detail 1",
-        src: "https://www.oppoliahome.com/wp-content/uploads/2024/03/Two-Tone-Luxury-Style-Kitchen-Cabinets1-768x470.webp",
+        image: "/images/fallback/opolia-placeholder.webp",
       },
       {
         alt: "Hardware Detail",
-        src: "https://www.oppoliahome.com/wp-content/uploads/2023/06/dark-grey-custom-built-in-closet-with-island-obw23-m04-768x470.webp",
+        image: "/images/fallback/opolia-placeholder.webp",
       },
       {
         alt: "Material Detail",
-        src: "https://www.oppoliahome.com/wp-content/uploads/2024/03/modern-elegance-bathroom-cabinet1-768x470.webp",
+        image: "/images/fallback/opolia-placeholder.webp",
       },
     ],
   },

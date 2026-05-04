@@ -17,7 +17,9 @@ export const lShapeKitchenProducts: LShapeProduct[] = [
     "category": "L Shape Kitchen",
     "slug": "cloud-series-luxury-style-kitchen-cabinets-with-lacquer-finish",
     "productUrl": "https://www.oppoliahome.com/product/two-tone-luxury-style-kitchen-cabinets-with-lacquer-finish-obk24l04/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/03/Two-Tone-Luxury-Style-Kitchen-Cabinets1-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A refined L-shape luxury kitchen with lacquer finishes, soft modern tones, and a clean premium layout for contemporary homes."
   },
   {
@@ -27,7 +29,9 @@ export const lShapeKitchenProducts: LShapeProduct[] = [
     "category": "L Shape Kitchen",
     "slug": "lumi-series-purple-elegant-handleless-kitchen-cabinet",
     "productUrl": "https://www.oppoliahome.com/product/lumi-series-purple-elegant-handleless-kitchen-cabinet-obk24l07/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2024/07/lumi-elegent-kitchen-cabinet-1-1.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "An elegant purple handleless kitchen cabinet design with a bold modern character and smooth minimalist surfaces."
   },
   {
@@ -37,7 +41,9 @@ export const lShapeKitchenProducts: LShapeProduct[] = [
     "category": "L Shape Kitchen",
     "slug": "minimalist-elegance-red-and-grey-open-concept-kitchen-with-island",
     "productUrl": "https://www.oppoliahome.com/product/minimalist-elegance-red-and-grey-open-concept-kitchen-with-island-obk25l02/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2025/05/modern-red-and-grey-open-concept-kitchen-1.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern open-concept kitchen combining red and grey tones with island functionality for a strong contemporary statement."
   },
   {
@@ -47,7 +53,9 @@ export const lShapeKitchenProducts: LShapeProduct[] = [
     "category": "L Shape Kitchen",
     "slug": "beige-and-wood-warm-minimalist-kitchen-cabinets",
     "productUrl": "https://www.oppoliahome.com/product/warm-minimalist-kitchen-cabinets-obk23-l09/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/04/warm-minimalist-kitchen-cabinets-in-beige-and-light-wood-obk23-l09--768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A warm minimalist L-shape kitchen combining beige cabinetry with natural wood textures for a calm, premium interior."
   },
   {
@@ -57,7 +65,9 @@ export const lShapeKitchenProducts: LShapeProduct[] = [
     "category": "L Shape Kitchen",
     "slug": "l-shaped-kitchen-in-off-white-and-gold",
     "productUrl": "https://www.oppoliahome.com/product/l-shaped-kitchen-blcc23074/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/03/l-shaped-kitchen-in-off-white-and-gold-blcc23074-1-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A polished L-shaped kitchen using off-white cabinetry and gold accents to create a bright, elegant, high-end look."
   },
   {
@@ -67,7 +77,9 @@ export const lShapeKitchenProducts: LShapeProduct[] = [
     "category": "L Shape Kitchen",
     "slug": "beige-kitchen-in-l-shape-with-a-peninsula",
     "productUrl": "https://www.oppoliahome.com/product/beige-kitchen-blcc23075/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/02/beige-kitchen-in-l-shape-with-a-peninsula-blcc23075-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A beige L-shape kitchen with a peninsula layout, adding workspace, storage, and casual seating potential."
   },
   {
@@ -77,7 +89,9 @@ export const lShapeKitchenProducts: LShapeProduct[] = [
     "category": "L Shape Kitchen",
     "slug": "painted-green-j-pull-wet-kitchen",
     "productUrl": "https://www.oppoliahome.com/product/painted-green-kitchen-obk23-l01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/12/painted-green-j-pull-wet-kitchen-obk23-l01-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A painted green J-pull wet kitchen design with a clean modern finish and practical everyday functionality."
   },
   {
@@ -87,7 +101,9 @@ export const lShapeKitchenProducts: LShapeProduct[] = [
     "category": "L Shape Kitchen",
     "slug": "navy-and-white-shaker-kitchen-cabinets",
     "productUrl": "https://www.oppoliahome.com/product/navy-and-white-shaker-kitchen-cabinets-obk22-l10/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/07/navy-and-white-shaker-kitchen-cabinets-obk22-l10.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A navy and white shaker kitchen that blends classic cabinet detailing with a crisp modern L-shape layout."
   },
   {
@@ -97,7 +113,9 @@ export const lShapeKitchenProducts: LShapeProduct[] = [
     "category": "L Shape Kitchen",
     "slug": "textured-melamine-finish-kitchen-cabinets",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-blcc21210/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/04/Textured-Melamine-Finish-Kitchen-Cabinets-OBK22-13-Kitchen-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A textured melamine kitchen cabinet design focused on durability, clean surfaces, and modern visual depth."
   },
   {
@@ -107,7 +125,9 @@ export const lShapeKitchenProducts: LShapeProduct[] = [
     "category": "L Shape Kitchen",
     "slug": "white-glossy-uv-lacquer-kitchen-cabinets",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-blcc21224/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/04/Grey-and-White-UV-Lacquer-Kitchen-Cabinets-OBK22-15-1-2.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A glossy UV lacquer kitchen cabinet design with bright reflective finishes and a sleek contemporary profile."
   }
 ];

@@ -17,7 +17,9 @@ export const uShapeKitchenProducts: UShapeProduct[] = [
     "category": "U Shape Kitchen",
     "slug": "monika-series-open-concept-u-shaped-kitchen",
     "productUrl": "https://www.oppoliahome.com/product/monica-series-open-concept-u-shaped-kitchen-obk25l01/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2025/05/monica-small-open-kitchen-for-apartment.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "An open-concept U-shaped kitchen designed for compact apartments, combining practical workflow, clean cabinetry, and efficient storage."
   },
   {
@@ -27,7 +29,9 @@ export const uShapeKitchenProducts: UShapeProduct[] = [
     "category": "U Shape Kitchen",
     "slug": "grey-and-red-kitchen-design-with-partition-cabinets",
     "productUrl": "https://www.oppoliahome.com/product/grey-and-red-kitchen-obk23-l08/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2023/04/grey-and-red-kitchen-design-with-partition-cabinets-obk23-l08-1-768x470.webp",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A bold U-shaped kitchen design using grey cabinetry with red accents and partition cabinets for a strong modern statement."
   },
   {
@@ -37,7 +41,9 @@ export const uShapeKitchenProducts: UShapeProduct[] = [
     "category": "U Shape Kitchen",
     "slug": "dovetail-gray-cabinets-peninsula-kitchen",
     "productUrl": "https://www.oppoliahome.com/product/gray-cabinets-obk22-l24/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/11/dovetail-gray-cabinets-peninsula-kitchen-obk22-l24-5-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A peninsula-style kitchen with dovetail gray cabinetry, offering extra prep space and a refined contemporary layout."
   },
   {
@@ -47,7 +53,9 @@ export const uShapeKitchenProducts: UShapeProduct[] = [
     "category": "U Shape Kitchen",
     "slug": "u-shaped-kitchen-with-peninsula-seating",
     "productUrl": "https://www.oppoliahome.com/product/u-shaped-kitchen-obk22-m02/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/12/u-shaped-kitchen-with-peninsula-seating-obk22-m02-5-768x470.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A peninsula-style kitchen with dovetail gray cabinetry, offering extra prep space and a refined contemporary layout."
   },
   {
@@ -57,7 +65,9 @@ export const uShapeKitchenProducts: UShapeProduct[] = [
     "category": "U Shape Kitchen",
     "slug": "contemporary-thermofoil-kitchen-cabinet-set",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-blcc21223/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/04/Contemporary-Thermofoil-Kitchen-Cabinet-Set-Kitchen-1-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A contemporary thermofoil cabinet set with smooth finishes, durable surfaces, and a clean modern kitchen profile."
   },
   {
@@ -67,7 +77,9 @@ export const uShapeKitchenProducts: UShapeProduct[] = [
     "category": "U Shape Kitchen",
     "slug": "light-grey-u-shaped-kitchen-with-peninsula",
     "productUrl": "https://www.oppoliahome.com/product/u-shaped-kitchen-obk22-l12/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/08/u-shaped-kitchen-with-peninsula-obk22-l12-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A peninsula-style kitchen with dovetail gray cabinetry, offering extra prep space and a refined contemporary layout."
   },
   {
@@ -77,7 +89,9 @@ export const uShapeKitchenProducts: UShapeProduct[] = [
     "category": "U Shape Kitchen",
     "slug": "modular-kitchen-designs-for-small-kitchens",
     "productUrl": "https://www.oppoliahome.com/product/modular-kitchen-obk22-l06/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/06/modular-kitchen-designs-for-small-kitchens-obk22-l06.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modular kitchen design optimized for smaller spaces, using smart storage and compact planning to maximize functionality."
   },
   {
@@ -87,7 +101,9 @@ export const uShapeKitchenProducts: UShapeProduct[] = [
     "category": "U Shape Kitchen",
     "slug": "gray-and-red-matte-lacquer-kitchen-furniture",
     "productUrl": "https://www.oppoliahome.com/product/kitchen-furniture-blcc20024/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/04/Grey-and-Red-Matte-Lacquer-Kitchen-Furniture-OBK22-16-kitchen-1-2.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A bold U-shaped kitchen design using grey cabinetry with red accents and partition cabinets for a strong modern statement."
   },
   {
@@ -97,7 +113,9 @@ export const uShapeKitchenProducts: UShapeProduct[] = [
     "category": "U Shape Kitchen",
     "slug": "high-gloss-white-and-wood-frameless-kitchen-cabinets",
     "productUrl": "https://www.oppoliahome.com/product/high-gloss-white-kitchen-blcc22308/",
-    "image": "https://www.oppoliahome.com/wp-content/uploads/2022/05/high-gloss-white-and-wood-frameless-kitchen-cabinets-blcc22308-1.jpg",
+    // paste your local image path here: "/images/products/..."
+    // paste your local image path here: "/images/products/..."
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A high-gloss frameless kitchen design combining white and wood tones for a bright, sleek, and premium modern finish."
   }
 ];
