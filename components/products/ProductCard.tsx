@@ -18,6 +18,7 @@ export function ProductCard({ product, basePath }: ProductCardProps) {
         <SafeImage
           src={product.image}
           alt={product.name}
+          category={product.category}
           className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
         />
         <div className="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors duration-500" />

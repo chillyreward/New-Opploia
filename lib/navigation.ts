@@ -15,37 +15,37 @@ export const mainNavigation: NavItem[] = [
       { 
         title: "Kitchen", 
         href: "/products/kitchen",
-        image: "https://www.oppoliahome.com/wp-content/uploads/2024/03/Two-Tone-Luxury-Style-Kitchen-Cabinets1-768x470.webp",
+        image: "/images/products/kitchen/modern-kitchen/modern-white-scandinavian-kitchen-design-obk22-l01-1.jpg",
         description: "Bespoke culinary spaces blending technology with craftsmanship."
       },
       { 
         title: "Doors & Windows", 
         href: "/products/doors-windows",
-        image: "https://www.oppoliahome.com/wp-content/uploads/2024/03/White-interior-door-with-red-stripes1-768x470.webp",
+        image: "/images/products/doors-windows/aluminum-doors-windows/Slim-Frame-Aluminum-Sliding-Door-System-1.jpg",
         description: "Precision-engineered interior and exterior transitions."
       },
       { 
-        title: "Wardrobe", 
-        href: "/products/wardrobe",
-        image: "https://www.oppoliahome.com/wp-content/uploads/2023/06/dark-grey-custom-built-in-closet-with-island-obw23-m04-768x470.webp",
+        title: "Bedroom & Wardrobes", 
+        href: "/products/bedroom-wardrobes",
+        image: "/images/products/bedroom-wardrobes/walk-in-closet/Luxury-Italian-Style-Walk-in-Closet-with-Glass-Doors-obw22-l01-1.jpg",
         description: "Intelligent storage solutions wrapped in uncompromising elegance."
       },
       { 
         title: "Bathroom", 
         href: "/products/bathroom",
-        image: "https://www.oppoliahome.com/wp-content/uploads/2024/03/modern-elegance-bathroom-cabinet1-768x470.webp",
+        image: "/images/products/bathroom/wall-mounted-floating-vanities/luxury-bathroom-vanities-floating-design-obv22-my-1.jpg",
         description: "Floating and freestanding vanities for the modern spa."
       },
       { 
-        title: "Whole Home Solution", 
-        href: "/products/whole-house-solution",
-        image: "https://www.oppoliahome.com/wp-content/uploads/2024/05/alice-whole-house-design.webp",
+        title: "Whole House Solution", 
+        href: "/products/home-solutions",
+        image: "/images/products/home-solutions/modern-whole-house-custom-cabinetry-design-1.jpg",
         description: "Cohesive, integrated design language across every room."
       },
       { 
         title: "Furniture", 
         href: "/products/furniture",
-        image: "https://www.oppoliahome.com/wp-content/uploads/2026/04/Modern-living-room-with-wooden-fluted-wall-panels-Congo-project-2.webp",
+        image: "/images/products/furniture/Modern-Minimalist-L-Shaped-Fabric-Sofa-Design-1.jpg",
         description: "Curated freestanding pieces to complement architectural joinery."
       },
     ],

@@ -19,7 +19,7 @@ export const bathroomFreestandingVanityProducts: FreestandingVanityProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/red-light-luxury-bathroom-cabinet-floating-vanity-obv24p01/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/home-solutions/1.webp",
     "description": "A luxury bathroom cabinet with a red-light design language, combining dramatic styling with refined vanity storage."
   },
   {
@@ -31,7 +31,7 @@ export const bathroomFreestandingVanityProducts: FreestandingVanityProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/vanity-units-obv22-hi/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/bathroom/free-standing-vanities/floor-standing-vanity-units-with-basin-shaker-style-obv22-hi-1.jpg",
     "description": "A floor-standing vanity unit with basin in shaker style, built for stable storage, classic detailing, and practical bathroom use."
   },
   {
@@ -43,7 +43,7 @@ export const bathroomFreestandingVanityProducts: FreestandingVanityProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/bathroom-vanity-obv22-al/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/bathroom/free-standing-vanities/modern-bathroom-vanity-with-light-obv22-al.jpg",
     "description": "A modern bathroom vanity with integrated lighting, creating a polished grooming area with clean contemporary cabinetry."
   },
   {
@@ -55,7 +55,7 @@ export const bathroomFreestandingVanityProducts: FreestandingVanityProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/bathroom-cabinets-obv21-003/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/bathroom/free-standing-vanities/1-OBV21-003-1-1-1.jpg",
     "description": "A white and brown bathroom cabinet design combining warm contrast, practical storage, and a clean modern vanity profile."
   },
   {
@@ -67,7 +67,7 @@ export const bathroomFreestandingVanityProducts: FreestandingVanityProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/bathroom-vanities-obv21-014/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/bathroom/free-standing-vanities/1-OBV21-014-1-1-1.jpg",
     "description": "A high-gloss bathroom vanity with a modern finish, designed for a sleek, bright, and polished bathroom atmosphere."
   },
   {
@@ -79,7 +79,7 @@ export const bathroomFreestandingVanityProducts: FreestandingVanityProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/bathroom-cabinets-obv21-007/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/bathroom/free-standing-vanities/1-OBV21-007-1-1-2.jpg",
     "description": "A bathroom cabinet in light wood tone, bringing natural warmth, simple storage, and a calm contemporary look."
   }
 ];

@@ -61,11 +61,11 @@ export function Footer() {
             <h4 className="text-sm font-semibold tracking-widest uppercase mb-6 text-white">Products</h4>
             <ul className="space-y-4">
               <li><Link href="/products/kitchen" className="text-white/60 hover:text-oppolia-accent transition-colors text-sm font-light">Kitchen Cabinets</Link></li>
-              <li><Link href="/products/wardrobe" className="text-white/60 hover:text-oppolia-accent transition-colors text-sm font-light">Wardrobes</Link></li>
+              <li><Link href="/products/bedroom-wardrobes" className="text-white/60 hover:text-oppolia-accent transition-colors text-sm font-light">Wardrobes</Link></li>
               <li><Link href="/products/doors-windows" className="text-white/60 hover:text-oppolia-accent transition-colors text-sm font-light">Doors & Windows</Link></li>
               <li><Link href="/products/bathroom" className="text-white/60 hover:text-oppolia-accent transition-colors text-sm font-light">Bathroom Vanities</Link></li>
               <li><Link href="/products/furniture" className="text-white/60 hover:text-oppolia-accent transition-colors text-sm font-light">Furniture</Link></li>
-              <li><Link href="/products/whole-house-solution" className="text-white/60 hover:text-oppolia-accent transition-colors text-sm font-light">Whole Home</Link></li>
+              <li><Link href="/products/home-solutions" className="text-white/60 hover:text-oppolia-accent transition-colors text-sm font-light">Whole Home</Link></li>
             </ul>
           </div>
 

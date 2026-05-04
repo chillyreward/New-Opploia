@@ -1,23 +1,28 @@
 "use client";
 
 import React, { useState } from 'react';
+import { categoryImages } from '@/lib/data/image-maps/categoryImages';
 
 interface SafeImageProps extends React.ImgHTMLAttributes<HTMLImageElement> {
   fallbackSrc?: string;
+  category?: string;
 }
 
 export function SafeImage({ 
   src, 
   alt, 
   className, 
-  fallbackSrc = "/images/fallback/opolia-placeholder.webp",
+  fallbackSrc,
+  category,
   ...props 
 }: SafeImageProps) {
-  const [imgSrc, setImgSrc] = useState(src || fallbackSrc);
+  const defaultFallback = categoryImages.getFallback(category);
+  const [imgSrc, setImgSrc] = useState(src || fallbackSrc || defaultFallback);
 
   const handleError = () => {
-    if (imgSrc !== fallbackSrc) {
-      setImgSrc(fallbackSrc);
+    const fallback = fallbackSrc || defaultFallback;
+    if (imgSrc !== fallback) {
+      setImgSrc(fallback);
     }
   };
 
@@ -25,7 +30,7 @@ export function SafeImage({
     <img
       {...props}
       src={imgSrc}
-      alt={alt || "Oppolia Placeholder"}
+      alt={alt || "Oppolia Premium Interior"}
       className={className}
       onError={handleError}
     />

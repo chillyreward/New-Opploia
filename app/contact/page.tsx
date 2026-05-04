@@ -8,7 +8,7 @@ import { LeadForm } from "@/components/ui/LeadForm";
 const faqPreview = [
   {
     q: "What products does Oppolia Woodworths offer?",
-    a: "We offer premium whole-house customization including modern kitchen cabinets, custom wardrobes, bathroom vanities, interior and exterior doors, windows, and curated freestanding furniture."
+    a: "We offer premium whole-house customization including modern kitchen cabinets, custom bedroom-wardrobes, bathroom vanities, interior and exterior doors, windows, and curated freestanding furniture."
   },
   {
     q: "Can I customize the dimensions and finishes of my cabinetry?",

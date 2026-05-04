@@ -24,10 +24,10 @@ const doorsSubcategories = [
     image: doorsWindowsImages.fallback,
   },
   {
-    id: "aluminum-doors-and-windows",
+    id: "aluminum-doors-windows",
     title: "Aluminum Doors & Windows",
     description: "Precision-engineered aluminium sliding doors, casement windows, and folding systems for modern architecture.",
-    href: "/products/doors-windows/aluminum-doors-and-windows",
+    href: "/products/doors-windows/aluminum-doors-windows",
     image: doorsWindowsImages.fallback,
   },
 ];

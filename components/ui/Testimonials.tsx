@@ -10,7 +10,7 @@ const testimonials = [
     role: "Homeowner"
   },
   {
-    quote: "Architectural wardrobes that finally fit our lifestyle. The team in Nairobi handled everything from design to final fitting with extreme professionalism.",
+    quote: "Architectural bedroom-wardrobes that finally fit our lifestyle. The team in Nairobi handled everything from design to final fitting with extreme professionalism.",
     author: "David O.",
     location: "Langata, Nairobi",
     role: "Real Estate Developer"

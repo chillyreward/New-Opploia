@@ -19,7 +19,7 @@ export const straightKitchenProducts: StraightProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/white-and-wood-two-tone-modern-style-kitchen-cabinet-obk24l02/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/kitchen/modern-kitchen/modern-white-scandinavian-kitchen-design-obk22-l01-1.jpg",
     "description": "A straight-line modern kitchen cabinet design combining clean white surfaces with warm wood tones for a balanced, elegant look."
   },
   {
@@ -31,7 +31,7 @@ export const straightKitchenProducts: StraightProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/red-modern-minimalist-stylish-kitchen-cabinets-obk24l03/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/kitchen/modern-kitchen/modern-white-scandinavian-kitchen-design-obk22-l01-1.jpg",
     "description": "A bold straight kitchen concept with red minimalist cabinetry, smooth modern finishes, and a strong contemporary presence."
   },
   {
@@ -43,7 +43,7 @@ export const straightKitchenProducts: StraightProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/greige-kitchen-cabinets-blcc23001-2/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/kitchen/modern-kitchen/modern-greige-and-dark-red-kitchen-cabinets-blcc23001-768x470.jpg",
     "description": "A modern straight kitchen featuring greige and dark red tones, designed for visual contrast and a refined urban aesthetic."
   },
   {
@@ -55,7 +55,7 @@ export const straightKitchenProducts: StraightProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-blcc21221/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/kitchen/modern-kitchen/Wood-Tune-Modular-Kitchen-design-OBK22-12-1-2.jpg",
     "description": "A modular straight kitchen design with wood-inspired finishes, practical cabinet planning, and a warm natural feel."
   }
 ];

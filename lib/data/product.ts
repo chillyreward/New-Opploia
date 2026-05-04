@@ -34,16 +34,16 @@ export const productFamilies: ProductFamily[] = [
         id: "bedroom",
         title: "Wardrobe",
         description: "Your personal sanctuary. Intelligent storage solutions wrapped in uncompromising elegance.",
-        href: "/products/wardrobe",
+        href: "/products/bedroom-wardrobes",
         // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
     image: "/images/fallback/opolia-placeholder.webp",
         subcategories: [
-            { title: "Custom Wardrobes", href: "/products/wardrobe/custom-wardrobes" },
-            { title: "Built-In Wardrobes", href: "/products/wardrobe/built-in-wardrobes" },
-            { title: "Walk-In Closets", href: "/products/wardrobe/walk-in-closet" },
-            { title: "Hinged Door", href: "/products/wardrobe/hinged-door-wardrobes" },
-            { title: "Sliding Door", href: "/products/wardrobe/sliding-door-wardrobes" },
+            { title: "Custom Wardrobes", href: "/products/bedroom-wardrobes/custom-bedroom-wardrobes" },
+            { title: "Built-In Wardrobes", href: "/products/bedroom-wardrobes/built-in-bedroom-wardrobes" },
+            { title: "Walk-In Closets", href: "/products/bedroom-wardrobes/walk-in-closet" },
+            { title: "Hinged Door", href: "/products/bedroom-wardrobes/hinged-door-bedroom-wardrobes" },
+            { title: "Sliding Door", href: "/products/bedroom-wardrobes/sliding-door-bedroom-wardrobes" },
         ],
     },
     {
@@ -71,14 +71,14 @@ export const productFamilies: ProductFamily[] = [
         subcategories: [
             { title: "Interior Doors", href: "/products/doors-windows/interior-doors" },
             { title: "WPC Doors", href: "/products/doors-windows/wpc-doors" },
-            { title: "Aluminum Doors & Windows", href: "/products/doors-windows/aluminum-doors-and-windows" },
+            { title: "Aluminum Doors & Windows", href: "/products/doors-windows/aluminum-doors-windows" },
         ],
     },
     {
         id: "whole-home",
         title: "Whole Home Solutions",
         description: "Cohesive, integrated design language applied seamlessly across every room of your residence.",
-        href: "/products/whole-house-solution",
+        href: "/products/home-solutions",
         // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
     image: "/images/fallback/opolia-placeholder.webp",

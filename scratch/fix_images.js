@@ -4,7 +4,7 @@ const path = require('path');
 const filesToFix = [
   "app/products/bathroom/free-standing-bathroom-vanities/[slug]/page.tsx",
   "app/products/bathroom/wall-mounted-floating-bathroom-vanities/[slug]/page.tsx",
-  "app/products/doors-windows/aluminum-doors-and-windows/[slug]/page.tsx",
+  "app/products/doors-windows/aluminum-doors-windows/[slug]/page.tsx",
   "app/products/doors-windows/interior-doors/[slug]/page.tsx",
   "app/products/doors-windows/wpc-doors/[slug]/page.tsx",
   "app/products/furniture/[slug]/page.tsx",
@@ -14,12 +14,12 @@ const filesToFix = [
   "app/products/kitchen/straight-kitchen/[slug]/page.tsx",
   "app/products/kitchen/t-shape-kitchen/[slug]/page.tsx",
   "app/products/kitchen/u-shape-kitchen/[slug]/page.tsx",
-  "app/products/wardrobe/built-in-wardrobes/[slug]/page.tsx",
-  "app/products/wardrobe/custom-wardrobes/[slug]/page.tsx",
-  "app/products/wardrobe/hinged-door-wardrobes/[slug]/page.tsx",
-  "app/products/wardrobe/sliding-door-wardrobes/[slug]/page.tsx",
-  "app/products/wardrobe/walk-in-closet/[slug]/page.tsx",
-  "app/products/whole-house-solution/[slug]/page.tsx"
+  "app/products/bedroom-wardrobes/built-in-bedroom-wardrobes/[slug]/page.tsx",
+  "app/products/bedroom-wardrobes/custom-bedroom-wardrobes/[slug]/page.tsx",
+  "app/products/bedroom-wardrobes/hinged-door-bedroom-wardrobes/[slug]/page.tsx",
+  "app/products/bedroom-wardrobes/sliding-door-bedroom-wardrobes/[slug]/page.tsx",
+  "app/products/bedroom-wardrobes/walk-in-closet/[slug]/page.tsx",
+  "app/products/home-solutions/[slug]/page.tsx"
 ];
 
 for (const file of filesToFix) {

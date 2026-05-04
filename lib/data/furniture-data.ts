@@ -19,7 +19,7 @@ export const furnitureProducts: FurnitureProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/tatami-obt22-001/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/furniture/Modern-Tatami-Bedroom-Design-1-1.jpg",
     "description": "A modern tatami room design created for compact living, combining sleeping space, storage, and minimalist interior styling."
   },
   {
@@ -31,7 +31,7 @@ export const furnitureProducts: FurnitureProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/sofa-os-0120019/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/furniture/cow-leather-sofa-os-0120019-3-1-1.jpg",
     "description": "A premium sofa design built for comfortable modern living rooms, combining refined materials, clean proportions, and everyday usability."
   },
   {
@@ -43,7 +43,7 @@ export const furnitureProducts: FurnitureProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/dining-table-ot-0120032/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/furniture/elegant-dinning-room-ot-0120032-3-1-1.jpg",
     "description": "A modern dining table designed for elegant dining spaces, balancing clean form, practical use, and premium interior styling."
   },
   {
@@ -55,7 +55,7 @@ export const furnitureProducts: FurnitureProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/side-cabinet-blcg20016-033/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/furniture/high-end-Side-Cabinet-with-UV-Lacquer-and-Glass-Materials-BLCG20016-033-3-1-1.jpg",
     "description": "A high-gloss side cabinet designed for stylish storage and display, with a polished finish suitable for luxury interiors."
   },
   {
@@ -67,7 +67,7 @@ export const furnitureProducts: FurnitureProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/tv-units-bltv20014-033/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/furniture/High-end-TV-Cabinet-with-UV-Lacquer-and-Glass-Materials-BLTV20014-033-3-1-2.jpg",
     "description": "A glossy modern TV unit designed for living room media storage, clean presentation, and premium interior coordination."
   },
   {
@@ -79,7 +79,7 @@ export const furnitureProducts: FurnitureProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/dining-table-ot-0120045-2/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/furniture/modern-dinning-room-ot-0120045-3-1-1.jpg",
     "description": "A modern dining table designed for elegant dining spaces, balancing clean form, practical use, and premium interior styling."
   },
   {
@@ -91,7 +91,7 @@ export const furnitureProducts: FurnitureProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/modern-style-living/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/home-solutions/1.webp",
     "description": "A coordinated living room furniture solution combining white and wood tones for a warm, clean, and modern interior."
   },
   {
@@ -103,7 +103,7 @@ export const furnitureProducts: FurnitureProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/sofa-os-0119004/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/furniture/OS-0119004-4-1-1.jpg",
     "description": "A premium sofa design built for comfortable modern living rooms, combining refined materials, clean proportions, and everyday usability."
   },
   {
@@ -115,7 +115,7 @@ export const furnitureProducts: FurnitureProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/sofa-os-0218001-2/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/furniture/OS-0218001-2-3-1-1.jpg",
     "description": "A premium sofa design built for comfortable modern living rooms, combining refined materials, clean proportions, and everyday usability."
   },
   {
@@ -127,7 +127,7 @@ export const furnitureProducts: FurnitureProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/sofa-os-0218003-2/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/home-solutions/1.webp",
     "description": "A premium sofa design built for comfortable modern living rooms, combining refined materials, clean proportions, and everyday usability."
   },
   {
@@ -139,7 +139,7 @@ export const furnitureProducts: FurnitureProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/sofa-os-0218003-4/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/furniture/OS-0218003-4-4-1-1.jpg",
     "description": "A premium sofa design built for comfortable modern living rooms, combining refined materials, clean proportions, and everyday usability."
   },
   {
@@ -151,7 +151,7 @@ export const furnitureProducts: FurnitureProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/sofa-os-0219001-38/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/furniture/OS-0219001-38-3-1-1.jpg",
     "description": "A premium sofa design built for comfortable modern living rooms, combining refined materials, clean proportions, and everyday usability."
   },
   {
@@ -163,7 +163,7 @@ export const furnitureProducts: FurnitureProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/sofa-os-0318008-1/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/furniture/OS-0318008-1-4-1-1.jpg",
     "description": "A premium sofa design built for comfortable modern living rooms, combining refined materials, clean proportions, and everyday usability."
   },
   {
@@ -175,7 +175,7 @@ export const furnitureProducts: FurnitureProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/os-0318008-2/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/furniture/OS-0318008-2-4-1-1.jpg",
     "description": "A premium sofa design built for comfortable modern living rooms, combining refined materials, clean proportions, and everyday usability."
   },
   {
@@ -187,7 +187,7 @@ export const furnitureProducts: FurnitureProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/dining-table-ot-0117001/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/furniture/OT-0117001-1-1-1.jpg",
     "description": "A modern dining table designed for elegant dining spaces, balancing clean form, practical use, and premium interior styling."
   },
   {
@@ -199,7 +199,7 @@ export const furnitureProducts: FurnitureProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/dining-table-ot-0119012-1/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/furniture/OT-0119012-1-4-1-1.jpg",
     "description": "A modern dining table designed for elegant dining spaces, balancing clean form, practical use, and premium interior styling."
   },
   {
@@ -211,7 +211,7 @@ export const furnitureProducts: FurnitureProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/dining-table-ot-0119013/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/furniture/OT-0119013-3-1-1.jpg",
     "description": "A modern dining table designed for elegant dining spaces, balancing clean form, practical use, and premium interior styling."
   },
   {
@@ -223,7 +223,7 @@ export const furnitureProducts: FurnitureProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/dining-table-ot-0120036/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/furniture/OT-0120036-4-1-1.jpg",
     "description": "A modern dining table designed for elegant dining spaces, balancing clean form, practical use, and premium interior styling."
   },
   {
@@ -235,7 +235,7 @@ export const furnitureProducts: FurnitureProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/dining-table-ot-0120045/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/furniture/modern-dinning-room-ot-0120045-3-1-1.jpg",
     "description": "A modern dining table designed for elegant dining spaces, balancing clean form, practical use, and premium interior styling."
   }
 ];

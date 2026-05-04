@@ -5,7 +5,7 @@ import Link from "next/link";
 
 const CATALOGUE_CATEGORIES = [
   { title: "Kitchen Collections", description: "Bespoke cabinetry, islands, and full kitchen systems crafted for modern Kenyan homes.", image: "/images/catalogue/kitchen.png", pages: "48 Pages", tag: "Most Requested" },
-  { title: "Wardrobe & Bedroom", description: "Floor-to-ceiling storage systems, walk-in wardrobes, and custom bedroom furniture.", image: "/images/catalogue/wardrobe.png", pages: "36 Pages", tag: "New Edition" },
+  { title: "Wardrobe & Bedroom", description: "Floor-to-ceiling storage systems, walk-in bedroom-wardrobes, and custom bedroom furniture.", image: "/images/catalogue/bedroom-wardrobes.png", pages: "36 Pages", tag: "New Edition" },
   { title: "Bathroom Vanities", description: "Spa-inspired vanities, floating cabinets, and complete bathroom furniture solutions.", image: "/images/catalogue/bathroom.png", pages: "28 Pages", tag: null },
   { title: "Doors & Windows", description: "Solid wood doors, pivot entries, and custom frames with premium hardware finishes.", image: "/images/catalogue/doors.png", pages: "24 Pages", tag: null },
 ];
@@ -18,7 +18,7 @@ const STATS = [
 ];
 
 const FEATURES = [
-  { icon: "auto_stories", title: "Full Product Range", desc: "Browse every kitchen, wardrobe, bathroom, door, whole-home, and furniture collection in one guide." },
+  { icon: "auto_stories", title: "Full Product Range", desc: "Browse every kitchen, bedroom-wardrobes, bathroom, door, whole-home, and furniture collection in one guide." },
   { icon: "palette", title: "Material & Finish Guides", desc: "Detailed swatches, hardware finishes, and colour palette options for each product line." },
   { icon: "straighten", title: "Dimension Specifications", desc: "Technical drawings and dimensions to help plan your space before your consultation." },
   { icon: "verified", title: "Quality Certifications", desc: "Our manufacturing standards, sustainability credentials, and after-sales guarantees." },
@@ -56,7 +56,7 @@ export default function FreeCataloguePage() {
             Get the Oppolia Woodworths<br />Free Catalogue
           </h1>
           <p className="font-sans text-white/80 text-lg leading-relaxed max-w-xl mb-12">
-            Over 130 pages of premium kitchens, wardrobes, bathrooms, doors, whole-house solutions, and furniture — crafted for the discerning Kenyan homeowner.
+            Over 130 pages of premium kitchens, bedroom-wardrobes, bathrooms, doors, whole-house solutions, and furniture — crafted for the discerning Kenyan homeowner.
           </p>
           <div className="flex flex-wrap gap-5">
             <a href="#request-form" className="inline-flex items-center justify-center px-10 py-4 bg-[#C8A96A] text-black font-sans text-[11px] uppercase tracking-[0.2em] font-bold hover:bg-white transition-colors duration-300">Request Catalogue</a>

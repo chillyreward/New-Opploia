@@ -6,7 +6,7 @@ import { SafeImage } from "@/components/ui/SafeImage";
 
 export const metadata = {
   title: "Premium Custom Home Solutions & Collections | Oppolia Woodworths Kenya",
-  description: "Experience architectural excellence with Oppolia Woodworths. Explore our custom kitchens, wardrobes, bathrooms, and whole-home interiors.",
+  description: "Experience architectural excellence with Oppolia Woodworths. Explore our custom kitchens, bedroom-wardrobes, bathrooms, and whole-home interiors.",
 };
 
 const mainCategories = [
@@ -18,10 +18,10 @@ const mainCategories = [
     image: categoryImages.kitchen,
   },
   {
-    id: "wardrobe",
+    id: "bedroom-wardrobes",
     title: "Bedroom & Wardrobes",
     description: "Bespoke wardrobe systems — custom built-ins, walk-in closets, and sliding or hinged door collections.",
-    href: "/products/wardrobe",
+    href: "/products/bedroom-wardrobes",
     image: categoryImages.wardrobe,
   },
   {
@@ -39,10 +39,10 @@ const mainCategories = [
     image: categoryImages.doorsWindows,
   },
   {
-    id: "whole-house-solution",
+    id: "home-solutions",
     title: "Whole House Solution",
     description: "Coordinated whole-home interior design systems that unify cabinetry, furniture, and styling across every room.",
-    href: "/products/whole-house-solution",
+    href: "/products/home-solutions",
     image: categoryImages.wholeHouse,
   },
   {
@@ -84,6 +84,7 @@ export default function ProductsPage() {
                 <SafeImage
                   src={category.image}
                   alt={category.title}
+                  category={category.title}
                   className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-500" />

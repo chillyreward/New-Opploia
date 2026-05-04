@@ -22,15 +22,15 @@ function updatePage(file, imports, replacements) {
 }
 
 // Wardrobe
-updatePage('wardrobe/page.tsx', 
+updatePage('bedroom-wardrobes/page.tsx', 
   `import { SafeImage } from "@/components/ui/SafeImage";\nimport { wardrobeImages } from "@/lib/data/image-maps/wardrobeImages";`,
   [
     [/image:\s*".*built-in-closet.*",/g, 'image: wardrobeImages.builtIn,'],
-    [/image:\s*".*custom-wardrobe.*",/g, 'image: wardrobeImages.custom,'],
+    [/image:\s*".*custom-bedroom-wardrobes.*",/g, 'image: wardrobeImages.custom,'],
     [/image:\s*".*walk-in-closet.*",/g, 'image: wardrobeImages.walkIn,'],
     [/image:\s*".*hinged-door.*",/g, 'image: wardrobeImages.hingedDoor,'],
     [/image:\s*".*sliding-door.*",/g, 'image: wardrobeImages.slidingDoor,'],
-    // Catch-all generic replacement for any hardcoded url in wardrobe page
+    // Catch-all generic replacement for any hardcoded url in bedroom-wardrobes page
     [/image:\s*"https:\/\/www\.oppoliahome\.com[^"]+",/g, 'image: wardrobeImages.fallback,']
   ]
 );
@@ -58,7 +58,7 @@ updatePage('doors-windows/page.tsx',
 );
 
 // Whole House
-updatePage('whole-house-solution/page.tsx', 
+updatePage('home-solutions/page.tsx', 
   `import { SafeImage } from "@/components/ui/SafeImage";\nimport { wholeHouseImages } from "@/lib/data/image-maps/wholeHouseImages";`,
   [
     [/image:\s*"https:\/\/www\.oppoliahome\.com[^"]+",/g, 'image: wholeHouseImages.main,']

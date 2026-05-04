@@ -19,7 +19,7 @@ export const wpcDoorProducts: WPCDoorProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/brown-walnut-shaker-style-wpc-door-ydm003d/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/doors-windows/interior-doors/brown-YDM003D-1.webp",
     "description": "A durable WPC interior door with a clean modern finish, designed for stylish room separation and low-maintenance everyday use."
   },
   {
@@ -31,7 +31,7 @@ export const wpcDoorProducts: WPCDoorProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/french-plane-tree-wood-wpc-door-ydm003d/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/doors-windows/interior-doors/brown-YDM003D-1.webp",
     "description": "A durable WPC interior door with a clean modern finish, designed for stylish room separation and low-maintenance everyday use."
   },
   {
@@ -43,7 +43,7 @@ export const wpcDoorProducts: WPCDoorProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/gray-flat-wpc-interior-door-ydm001d/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/doors-windows/interior-doors/oak-YDM001D-2.webp",
     "description": "A durable WPC interior door with a clean modern finish, designed for stylish room separation and low-maintenance everyday use."
   },
   {
@@ -55,7 +55,7 @@ export const wpcDoorProducts: WPCDoorProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/gray-oak-wpc-interior-door-ydm002d/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/doors-windows/interior-doors/grey-YDM002D-2.webp",
     "description": "A durable WPC interior door with a clean modern finish, designed for stylish room separation and low-maintenance everyday use."
   },
   {
@@ -67,7 +67,7 @@ export const wpcDoorProducts: WPCDoorProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/modern-beige-wpc-interior-door-ydm002d/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/doors-windows/interior-doors/grey-YDM002D-2.webp",
     "description": "A durable WPC interior door with a clean modern finish, designed for stylish room separation and low-maintenance everyday use."
   },
   {
@@ -79,7 +79,7 @@ export const wpcDoorProducts: WPCDoorProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/white-oak-wpc-interior-door-ydm001d/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/doors-windows/interior-doors/oak-YDM001D-2.webp",
     "description": "A durable WPC interior door with a clean modern finish, designed for stylish room separation and low-maintenance everyday use."
   }
 ];

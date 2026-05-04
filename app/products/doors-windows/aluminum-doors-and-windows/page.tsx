@@ -31,7 +31,7 @@ export default function AluminumDoorWindowListingPage() {
             <ProductCard 
               key={product.id} 
               product={product} 
-              basePath="/products/doors-windows/aluminum-doors-and-windows" 
+              basePath="/products/doors-windows/aluminum-doors-windows" 
             />
           ))}
         </div>

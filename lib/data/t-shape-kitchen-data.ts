@@ -19,7 +19,7 @@ export const tShapeKitchenProducts: TShapeProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/thermofoil-cabinets-blcc23072/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/kitchen/modern-kitchen/thermofoil-cabinets-kitchen-in-t-shaped-layout-blcc23072-1-768x470.jpg",
     "description": "A T-shaped kitchen layout with thermofoil cabinet finishes, offering a practical modern setup with clean surfaces and strong durability."
   },
   {
@@ -31,7 +31,7 @@ export const tShapeKitchenProducts: TShapeProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/grey-kitchen-cabinets-blcc22309/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/kitchen/modern-kitchen/grey-kitchen-cabinets-with-white-countertops-blcc22309.jpg",
     "description": "A modern T-shape kitchen design featuring grey cabinetry and white countertops for a balanced, bright, and contemporary look."
   },
   {
@@ -43,7 +43,7 @@ export const tShapeKitchenProducts: TShapeProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/kitchen-design-blcc21217/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/kitchen/modern-kitchen/Gray-Blue-Simple-Kitchen-Design-OBK22-17-3.jpg",
     "description": "A simple gray-blue PVC kitchen design with a clean T-shaped layout, built for functionality, durability, and everyday use."
   }
 ];

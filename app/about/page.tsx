@@ -18,7 +18,7 @@ const images = {
 
 const timeline = [
   { period: "1990s", title: "The Early Days", description: "Established our roots in premium cabinetry manufacturing, focusing on quality materials and craftsmanship." },
-  { period: "2000s", title: "Rapid Development Period", description: "Expanded product lines to include wardrobes, doors, and full interior solutions. Introduced advanced European machinery." },
+  { period: "2000s", title: "Rapid Development Period", description: "Expanded product lines to include bedroom-wardrobes, doors, and full interior solutions. Introduced advanced European machinery." },
   { period: "2010s", title: "Go Global and Go Public", description: "Began international expansion, exporting to over 100 countries and partnering with global top-tier suppliers." },
   { period: "2020s", title: "Keep Growing", description: "Focusing on smart home integration, sustainable practices, and establishing localized presence in key markets like Kenya." }
 ];
@@ -59,7 +59,7 @@ export default function AboutPage() {
               Oppolia Woodworths is dedicated to providing Kenyan homeowners, developers, and designers with access to world-class fitted interiors.
             </p>
             <p className="text-neutral-600 font-light leading-relaxed text-lg">
-              We specialize in premium whole-house customization, offering high-end cabinetry, luxurious wardrobes, vanities, interior doors, and bespoke furniture solutions designed to transform any space into a masterpiece of modern living.
+              We specialize in premium whole-house customization, offering high-end cabinetry, luxurious bedroom-wardrobes, vanities, interior doors, and bespoke furniture solutions designed to transform any space into a masterpiece of modern living.
             </p>
           </div>
           <div className="relative aspect-[4/5] md:aspect-square">

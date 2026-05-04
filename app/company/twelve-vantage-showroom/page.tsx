@@ -32,7 +32,7 @@ export default function ShowroomPage() {
             <span className="text-[10px] uppercase tracking-[0.4em] text-oppolia-accent font-bold mb-6 block">Visit Us</span>
             <h2 className="text-3xl md:text-4xl font-serif text-oppolia-primary mb-8">Twelve Vantage Showroom</h2>
             <div className="space-y-6 text-neutral-600 font-light leading-relaxed mb-10">
-              <p>Located in the heart of Nairobi, our flagship showroom features full-scale kitchen installations, wardrobe systems, and interior door galleries.</p>
+              <p>Located in the heart of Nairobi, our flagship showroom features full-scale kitchen installations, bedroom-wardrobes systems, and interior door galleries.</p>
               <div className="space-y-2 pt-4">
                 <p className="text-[10px] uppercase tracking-widest text-neutral-400 font-semibold">Address</p>
                 <p className="text-lg text-oppolia-primary">Twelve Vantage, Nairobi, Kenya</p>

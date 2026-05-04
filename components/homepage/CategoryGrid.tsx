@@ -7,10 +7,10 @@ import { categoryImages } from "@/lib/data/image-maps/categoryImages";
 // Map to our new local category images based on the item title/href
 const getCategoryImage = (href: string, fallback: string) => {
   if (href.includes("kitchen")) return categoryImages.kitchen;
-  if (href.includes("wardrobe")) return categoryImages.wardrobe;
+  if (href.includes("bedroom-wardrobes")) return categoryImages.wardrobe;
   if (href.includes("bathroom")) return categoryImages.bathroom;
   if (href.includes("doors-windows")) return categoryImages.doorsWindows;
-  if (href.includes("whole-house")) return categoryImages.wholeHouse;
+  if (href.includes("home-solutions")) return categoryImages.wholeHouse;
   if (href.includes("furniture")) return categoryImages.furniture;
   return fallback;
 };
@@ -49,6 +49,7 @@ export function CategoryGrid() {
                 <SafeImage
                   src={getCategoryImage(item.href, item.image)}
                   alt={item.title}
+                  category={item.title}
                   className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
                 />
               </div>

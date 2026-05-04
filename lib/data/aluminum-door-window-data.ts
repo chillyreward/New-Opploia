@@ -19,7 +19,7 @@ export const aluminumDoorWindowProducts: AluminumDoorWindowProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/custom-casement-window-eow100b/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/doors-windows/aluminum-doors-windows/custom-grey-casement-window-eow100b-1.jpg",
     "description": "A durable aluminum window solution designed for ventilation, natural light, and modern architectural performance."
   },
   {
@@ -31,7 +31,7 @@ export const aluminumDoorWindowProducts: AluminumDoorWindowProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/sunroom-esr130n/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/doors-windows/aluminum-doors-windows/sunroom-for-all-seasons-esr130n.jpg",
     "description": "An aluminum sunroom system designed for natural light, weather resistance, and year-round living comfort."
   },
   {
@@ -43,7 +43,7 @@ export const aluminumDoorWindowProducts: AluminumDoorWindowProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/aluminium-sliding-doors-esd175m/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/doors-windows/aluminum-doors-windows/aluminium-double-glazed-sliding-doors-esd175m-1.jpg",
     "description": "A modern aluminum sliding system built for wide openings, smooth movement, and indoor-outdoor connection."
   },
   {
@@ -55,7 +55,7 @@ export const aluminumDoorWindowProducts: AluminumDoorWindowProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/aluminium-casement-window-cow88d/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/doors-windows/aluminum-doors-windows/aluminium-flush-casement-window-cow88d.jpg",
     "description": "A durable aluminum window solution designed for ventilation, natural light, and modern architectural performance."
   },
   {
@@ -67,7 +67,7 @@ export const aluminumDoorWindowProducts: AluminumDoorWindowProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/aluminium-joinery-cow75d/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/doors-windows/aluminum-doors-windows/aluminium-joinery-double-glazed-glass-window-cow75d-1.jpg",
     "description": "A durable aluminum window solution designed for ventilation, natural light, and modern architectural performance."
   },
   {
@@ -79,7 +79,7 @@ export const aluminumDoorWindowProducts: AluminumDoorWindowProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/aluminium-swing-door-eod128/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/doors-windows/aluminum-doors-windows/aluminium-swing-door-with-glass-and-fly-screen-eod128-1.jpg",
     "description": "A premium aluminum door or window product designed for strength, clean styling, and modern building use."
   },
   {
@@ -91,7 +91,7 @@ export const aluminumDoorWindowProducts: AluminumDoorWindowProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/casement-window-eow128c/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/doors-windows/aluminum-doors-windows/aluminum-casement-window-with-screen-eow128c.jpg",
     "description": "A durable aluminum window solution designed for ventilation, natural light, and modern architectural performance."
   },
   {
@@ -103,7 +103,7 @@ export const aluminumDoorWindowProducts: AluminumDoorWindowProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/balcony-glass-railing-egb70/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/doors-windows/aluminum-doors-windows/balcony-glass-railing-in-frameless-design-egb70-1.jpg",
     "description": "A premium aluminum door or window product designed for strength, clean styling, and modern building use."
   },
   {
@@ -115,7 +115,7 @@ export const aluminumDoorWindowProducts: AluminumDoorWindowProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/sliding-glass-door-esd185a/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/doors-windows/aluminum-doors-windows/exterior-sliding-glass-door-esd185a-1.jpg",
     "description": "A modern aluminum sliding system built for wide openings, smooth movement, and indoor-outdoor connection."
   },
   {
@@ -127,7 +127,7 @@ export const aluminumDoorWindowProducts: AluminumDoorWindowProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/internal-sliding-door-esd235j/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/doors-windows/aluminum-doors-windows/internal-sliding-door-with-frosted-glass-esd235j.jpg",
     "description": "A modern aluminum sliding system built for wide openings, smooth movement, and indoor-outdoor connection."
   },
   {
@@ -139,7 +139,7 @@ export const aluminumDoorWindowProducts: AluminumDoorWindowProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/modern-casement-window-eow100a/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/doors-windows/aluminum-doors-windows/modern-aluminium-casement-window-eow100a-1.jpg",
     "description": "A durable aluminum window solution designed for ventilation, natural light, and modern architectural performance."
   },
   {
@@ -151,7 +151,7 @@ export const aluminumDoorWindowProducts: AluminumDoorWindowProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/patio-doors-esd175l/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/doors-windows/aluminum-doors-windows/slim-patio-doors-with-screens-esd175l-1.jpg",
     "description": "A modern aluminum sliding system built for wide openings, smooth movement, and indoor-outdoor connection."
   },
   {
@@ -163,7 +163,7 @@ export const aluminumDoorWindowProducts: AluminumDoorWindowProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/aluminum-door-nc19050/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/doors-windows/aluminum-doors-windows/broken-bridge-sliding-window-nc19050-2-1-1.jpg",
     "description": "A modern aluminum sliding system built for wide openings, smooth movement, and indoor-outdoor connection."
   },
   {
@@ -175,7 +175,7 @@ export const aluminumDoorWindowProducts: AluminumDoorWindowProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/aluminium-door-na18005/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/doors-windows/aluminum-doors-windows/folding-window-na18005-2-1-1.jpg",
     "description": "A premium aluminum door or window product designed for strength, clean styling, and modern building use."
   },
   {
@@ -187,7 +187,7 @@ export const aluminumDoorWindowProducts: AluminumDoorWindowProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/aluminum-window-nc19048/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/doors-windows/aluminum-doors-windows/gauze-window-integrated-outward-opening-window-nc19048-3-1-1.jpg",
     "description": "A durable aluminum window solution designed for ventilation, natural light, and modern architectural performance."
   },
   {
@@ -199,7 +199,7 @@ export const aluminumDoorWindowProducts: AluminumDoorWindowProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/aluminum-window-na18006/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/doors-windows/aluminum-doors-windows/glass-gauze-window-na18006-2-1-1.jpg",
     "description": "A durable aluminum window solution designed for ventilation, natural light, and modern architectural performance."
   },
   {
@@ -211,7 +211,7 @@ export const aluminumDoorWindowProducts: AluminumDoorWindowProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/aluminum-door-na18001/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/doors-windows/aluminum-doors-windows/hinge-open-window-na18001-2-1-1.jpg",
     "description": "A premium aluminum door or window product designed for strength, clean styling, and modern building use."
   },
   {
@@ -223,7 +223,7 @@ export const aluminumDoorWindowProducts: AluminumDoorWindowProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/aluminium-door-na18014/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/doors-windows/aluminum-doors-windows/sliding-window-na18014-2-1-1.jpg",
     "description": "A modern aluminum sliding system built for wide openings, smooth movement, and indoor-outdoor connection."
   },
   {
@@ -235,7 +235,7 @@ export const aluminumDoorWindowProducts: AluminumDoorWindowProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/sun-room-ny18017/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/doors-windows/aluminum-doors-windows/sliding-window-ny18017-2-1-1.jpg",
     "description": "A premium aluminum door or window product designed for strength, clean styling, and modern building use."
   },
   {
@@ -247,7 +247,7 @@ export const aluminumDoorWindowProducts: AluminumDoorWindowProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/aluminium-window-na18020/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
+    "image": "/images/products/doors-windows/aluminum-doors-windows/two-track-sliding-window-na18020-2-1-2.jpg",
     "description": "A modern aluminum sliding system built for wide openings, smooth movement, and indoor-outdoor connection."
   }
 ];

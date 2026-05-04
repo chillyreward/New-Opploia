@@ -6,7 +6,7 @@ import { CategoryGrid } from "@/components/homepage/CategoryGrid";
 
 export const metadata = {
   title: "Premium Wardrobes Nairobi | Custom Walk-in Closets Kenya",
-  description: "Bespoke wardrobe systems in Nairobi, Kenya. Custom built-in closets, walk-in wardrobes, and sliding door solutions. Architectural luxury for your bedroom.",
+  description: "Bespoke bedroom-wardrobes systems in Nairobi, Kenya. Custom built-in closets, walk-in bedroom-wardrobes, and sliding door solutions. Architectural luxury for your bedroom.",
 };
 
 export default function WardrobeLandingPage() {
@@ -30,7 +30,7 @@ export default function WardrobeLandingPage() {
             <span className="italic">in Nairobi, Kenya</span>
           </h1>
           <p className="text-white/70 font-light text-lg max-w-2xl mx-auto mb-12">
-            Elevate your bedroom with architectural wardrobe systems. Precision engineering meets bespoke storage for the ultimate luxury closet experience.
+            Elevate your bedroom with architectural bedroom-wardrobes systems. Precision engineering meets bespoke storage for the ultimate luxury closet experience.
           </p>
         </div>
       </section>

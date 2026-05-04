@@ -21,7 +21,7 @@ const notoSerif = Noto_Serif({
 
 export const metadata: Metadata = {
   title: "OPPÔLIA WOODWORTHS KENYA | Luxury Custom Home Solutions",
-  description: "Experience luxury living with OPPÔLIA WOODWORTHS. We offer premium kitchen cabinets, wardrobes, bathroom vanities, and whole-home custom solutions.",
+  description: "Experience luxury living with OPPÔLIA WOODWORTHS. We offer premium kitchen cabinets, bedroom-wardrobes, bathroom vanities, and whole-home custom solutions.",
 };
 
 export default function RootLayout({
