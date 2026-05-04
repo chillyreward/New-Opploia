@@ -335,3 +335,5 @@ export const wholeHouseSolutionProducts: WholeHouseSolutionProduct[] = [
     "description": "A coordinated whole-house solution combining fitted furniture, cabinetry, and interior design across multiple rooms for a complete premium home."
   }
 ];
+
+export const homeSolutionsData = wholeHouseSolutionProducts;
