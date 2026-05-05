@@ -1,4 +1,4 @@
-import { slidingDoorWardrobeProducts } from "@/lib/data/sliding-door-wardrobes-data";
+import { slidingDoorWardrobeProducts } from "@/lib/data/sliding-door-bedroom-wardrobes-data";
 import Link from "next/link";
 import { SafeImage } from "@/components/ui/SafeImage";
 import { Button } from "@/components/ui/Button";

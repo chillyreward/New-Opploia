@@ -1,4 +1,4 @@
-import { customWardrobeProducts } from "@/lib/data/custom-wardrobes-data";
+import { customWardrobeProducts } from "@/lib/data/custom-bedroom-wardrobes-data";
 import Link from "next/link";
 import { SafeImage } from "@/components/ui/SafeImage";
 import { Button } from "@/components/ui/Button";

@@ -1,4 +1,4 @@
-import { hingedDoorWardrobeProducts } from "@/lib/data/hinged-door-wardrobes-data";
+import { hingedDoorWardrobeProducts } from "@/lib/data/hinged-door-bedroom-wardrobes-data";
 import Link from "next/link";
 import { SafeImage } from "@/components/ui/SafeImage";
 import { Button } from "@/components/ui/Button";

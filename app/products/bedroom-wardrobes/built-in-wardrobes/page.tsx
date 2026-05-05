@@ -1,5 +1,5 @@
 import React from "react";
-import { builtInWardrobeProducts } from "@/lib/data/built-in-wardrobes-data";
+import { builtInWardrobeProducts } from "@/lib/data/built-in-bedroom-wardrobes-data";
 import { ProductCard } from "@/components/products/ProductCard";
 
 export const metadata = {

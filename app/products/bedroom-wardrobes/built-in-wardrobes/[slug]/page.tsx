@@ -1,4 +1,4 @@
-import { builtInWardrobeProducts } from "@/lib/data/built-in-wardrobes-data";
+import { builtInWardrobeProducts } from "@/lib/data/built-in-bedroom-wardrobes-data";
 import Link from "next/link";
 import { SafeImage } from "@/components/ui/SafeImage";
 import { Button } from "@/components/ui/Button";
