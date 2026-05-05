@@ -13,21 +13,21 @@ const homeSolutionsSubcategories = [
     title: "Whole Home Solutions",
     description: "Cohesive, integrated design language across every room, blending custom joinery with premium fitted furniture.",
     href: "/products/home-solutions/whole-home-solutions",
-    image: "/images/products/home-solutions/modern-whole-house-custom-cabinetry-design-1.jpg",
+    image: "/images/products/home-solutions/1.webp",
   },
   {
     id: "living-room-solutions",
     title: "Living Room Solutions",
     description: "Architectural wall units, TV cabinets, and coordinated furniture systems designed for sophisticated living.",
     href: "/products/home-solutions/living-room-solutions",
-    image: "/images/products/home-solutions/living-coordinated-01.png",
+    image: "/images/products/home-solutions/1.webp",
   },
   {
     id: "full-interior-solutions",
     title: "Full Interior Solutions",
     description: "Comprehensive interior design and manufacturing services for a complete, turnkey luxury residence.",
     href: "/products/home-solutions/full-interior-solutions",
-    image: "/images/products/home-solutions/bedroom-integration-01.png",
+    image: "/images/products/home-solutions/1.webp",
   },
 ];
 

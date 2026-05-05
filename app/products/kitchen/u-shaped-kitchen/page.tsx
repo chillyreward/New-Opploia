@@ -31,7 +31,7 @@ export default function UShapeKitchenListingPage() {
             <ProductCard 
               key={product.id} 
               product={product} 
-              basePath="/products/kitchen/u-shape-kitchen" 
+              basePath="/products/kitchen/u-shaped-kitchen" 
             />
           ))}
         </div>

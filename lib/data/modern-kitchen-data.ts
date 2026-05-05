@@ -324,7 +324,7 @@ export const modernKitchenProducts: Product[] = [
     "productUrl": "https://www.oppoliahome.com/product/l-shaped-kitchen-blcc23074/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/products/kitchen/l-shaped-kitchen/l-shaped-kitchen-in-off-white-and-gold-blcc23074-1-768x470.jpg",
+    "image": "/images/products/kitchen/l-shape-kitchen/l-shaped-kitchen-in-off-white-and-gold-blcc23074-1-768x470.jpg",
     "slug": "l-shaped-kitchen-in-off-white-and-gold-blcc23074",
     "description": "A bright modern kitchen built around white cabinetry and clean finishes for an open, timeless look."
   },
@@ -396,7 +396,7 @@ export const modernKitchenProducts: Product[] = [
     "productUrl": "https://www.oppoliahome.com/product/beige-kitchen-blcc23075/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/products/kitchen/l-shaped-kitchen/beige-kitchen-in-l-shape-with-a-peninsula-blcc23075-768x470.jpg",
+    "image": "/images/products/kitchen/l-shape-kitchen/beige-kitchen-in-l-shape-with-a-peninsula-blcc23075-768x470.jpg",
     "slug": "beige-kitchen-in-l-shape-with-a-peninsula-blcc23075",
     "description": "A modern kitchen concept featuring beige kitchen in l shape with a peninsula, designed for a clean, functional, and premium residential interior."
   },
@@ -456,7 +456,7 @@ export const modernKitchenProducts: Product[] = [
     "productUrl": "https://www.oppoliahome.com/product/painted-green-kitchen-obk23-l01/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/products/kitchen/l-shaped-kitchen/painted-green-j-pull-wet-kitchen-obk23-l01-768x470.jpg",
+    "image": "/images/products/kitchen/l-shape-kitchen/painted-green-j-pull-wet-kitchen-obk23-l01-768x470.jpg",
     "slug": "painted-green-j-pull-wet-kitchen-obk23-l01",
     "description": "A modern kitchen with colored cabinetry accents, creating a stylish and distinctive contemporary look."
   },
@@ -756,7 +756,7 @@ export const modernKitchenProducts: Product[] = [
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-blcc21210/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/products/kitchen/l-shaped-kitchen/Textured-Melamine-Finish-Kitchen-Cabinets-OBK22-13-Kitchen-1-1.jpg",
+    "image": "/images/products/kitchen/l-shape-kitchen/Textured-Melamine-Finish-Kitchen-Cabinets-OBK22-13-Kitchen-1-1.jpg",
     "slug": "textured-melamine-finish-kitchen-cabinets-blcc21210",
     "description": "A modern kitchen concept featuring textured melamine finish kitchen cabinets, designed for a clean, functional, and premium residential interior."
   },

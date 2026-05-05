@@ -67,7 +67,7 @@ export const lShapeKitchenProducts: LShapeProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/l-shaped-kitchen-blcc23074/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/products/kitchen/l-shaped-kitchen/l-shaped-kitchen-in-off-white-and-gold-blcc23074-1-768x470.jpg",
+    "image": "/images/products/kitchen/l-shape-kitchen/l-shaped-kitchen-in-off-white-and-gold-blcc23074-1-768x470.jpg",
     "description": "A polished L-shaped kitchen using off-white cabinetry and gold accents to create a bright, elegant, high-end look."
   },
   {
@@ -79,7 +79,7 @@ export const lShapeKitchenProducts: LShapeProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/beige-kitchen-blcc23075/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/products/kitchen/l-shaped-kitchen/beige-kitchen-in-l-shape-with-a-peninsula-blcc23075-768x470.jpg",
+    "image": "/images/products/kitchen/l-shape-kitchen/beige-kitchen-in-l-shape-with-a-peninsula-blcc23075-768x470.jpg",
     "description": "A beige L-shape kitchen with a peninsula layout, adding workspace, storage, and casual seating potential."
   },
   {
@@ -91,7 +91,7 @@ export const lShapeKitchenProducts: LShapeProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/painted-green-kitchen-obk23-l01/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/products/kitchen/l-shaped-kitchen/painted-green-j-pull-wet-kitchen-obk23-l01-768x470.jpg",
+    "image": "/images/products/kitchen/l-shape-kitchen/painted-green-j-pull-wet-kitchen-obk23-l01-768x470.jpg",
     "description": "A painted green J-pull wet kitchen design with a clean modern finish and practical everyday functionality."
   },
   {
@@ -103,7 +103,7 @@ export const lShapeKitchenProducts: LShapeProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/navy-and-white-shaker-kitchen-cabinets-obk22-l10/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/products/kitchen/l-shaped-kitchen/navy-and-white-shaker-kitchen-cabinets-obk22-l10.jpg",
+    "image": "/images/products/kitchen/l-shape-kitchen/navy-and-white-shaker-kitchen-cabinets-obk22-l10.jpg",
     "description": "A navy and white shaker kitchen that blends classic cabinet detailing with a crisp modern L-shape layout."
   },
   {
@@ -115,7 +115,7 @@ export const lShapeKitchenProducts: LShapeProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/kitchen-cabinets-blcc21210/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/products/kitchen/l-shaped-kitchen/Textured-Melamine-Finish-Kitchen-Cabinets-OBK22-13-Kitchen-1-1.jpg",
+    "image": "/images/products/kitchen/l-shape-kitchen/Textured-Melamine-Finish-Kitchen-Cabinets-OBK22-13-Kitchen-1-1.jpg",
     "description": "A textured melamine kitchen cabinet design focused on durability, clean surfaces, and modern visual depth."
   },
   {

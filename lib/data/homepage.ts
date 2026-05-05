@@ -27,7 +27,7 @@ export const homepageData = {
       {
         title: "Kitchen",
         description: "Bespoke culinary spaces blending technology with craftsmanship.",
-        image: "/images/products/kitchen/modern-kitchen/modern-white-scandinavian-kitchen-design-obk22-l01-1.jpg",
+        image: "//images/products/kitchen/modern-kitchen/1-768x470.webp",
         href: "/products/kitchen",
         gridClass: "col-span-12 lg:col-span-8",
         aspectRatio: "aspect-[4/3]",
@@ -35,7 +35,7 @@ export const homepageData = {
       {
         title: "Bedroom & Wardrobes",
         description: "Intelligent storage solutions wrapped in uncompromising elegance.",
-        image: "/images/products/bedroom-wardrobes/walk-in-closets/Luxury-Italian-Style-Walk-in-Closet-with-Glass-Doors-obw22-l01-1.jpg",
+        image: "//images/products/bedroom-wardrobes/walk-in-closets/beige-walk-in-closet-in-textured-uv-lacquer-blyj23009-768x470.jpg",
         href: "/products/bedroom-wardrobes",
         gridClass: "col-span-12 md:col-span-6 lg:col-span-4",
         aspectRatio: "aspect-[3/4]",
@@ -44,7 +44,7 @@ export const homepageData = {
       {
         title: "Bathroom",
         description: "Sophisticated vanity systems for the modern sanctuary.",
-        image: "/images/products/bathroom/wall-mounted-vanities/luxury-bathroom-vanities-floating-design-obv22-my-1.jpg",
+        image: "//images/products/bathroom/wall-mounted-vanities/1-OBV21-001-1-1-1.jpg",
         href: "/products/bathroom",
         gridClass: "col-span-12 md:col-span-6 lg:col-span-5",
         aspectRatio: "aspect-square",
@@ -53,7 +53,7 @@ export const homepageData = {
       {
         title: "Doors & Windows",
         description: "Precision-engineered transitions for architectural excellence.",
-        image: "/images/products/doors-windows/aluminium-doors-windows/Slim-Frame-Aluminum-Sliding-Door-System-1.jpg",
+        image: "//images/products/doors-windows/aluminium-doors-windows/aluminium-double-glazed-sliding-doors-esd175m-1.jpg",
         href: "/products/doors-windows",
         gridClass: "col-span-12 md:col-span-6 lg:col-span-4",
         aspectRatio: "aspect-[4/5]",
@@ -62,7 +62,7 @@ export const homepageData = {
       {
         title: "Whole Home Solution",
         description: "Coordinated interior systems that unify your entire residence.",
-        image: "/images/products/home-solutions/modern-whole-house-custom-cabinetry-design-1.jpg",
+        image: "//images/products/home-solutions/1.webp",
         href: "/products/home-solutions",
         gridClass: "col-span-12 md:col-span-6 lg:col-span-4",
         aspectRatio: "aspect-[4/3]",
@@ -71,7 +71,7 @@ export const homepageData = {
       {
         title: "Furniture",
         description: "Curated signature pieces for refined luxury living.",
-        image: "/images/products/furniture/Modern-Minimalist-L-Shaped-Fabric-Sofa-Design-1.jpg",
+        image: "//images/products/furniture/cow-leather-sofa-os-0120019-3-1-1.jpg",
         href: "/products/furniture",
         gridClass: "col-span-12 lg:col-span-8",
         aspectRatio: "aspect-[21/9]",

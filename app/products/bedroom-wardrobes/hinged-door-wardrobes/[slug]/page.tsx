@@ -1,4 +1,4 @@
-import { hingedDoorWardrobeProducts } from "@/lib/data/hinged-door-bedroom-wardrobes-data";
+import { hingedDoorWardrobeProducts } from "@/lib/data/hinged-door-wardrobes-data";
 import Link from "next/link";
 import { SafeImage } from "@/components/ui/SafeImage";
 import { Button } from "@/components/ui/Button";
@@ -28,7 +28,7 @@ export default async function HingedDoorWardrobeProductPage({ params }: ProductP
             The hinged-door bedroom-wardrobes collection you are looking for may have been moved or is currently unavailable.
           </p>
           <Link 
-            href="/products/bedroom-wardrobes/hinged-door-bedroom-wardrobes"
+            href="/products/bedroom-wardrobes/hinged-door-wardrobes"
             className="inline-flex items-center justify-center px-10 py-4 border border-oppolia-primary text-oppolia-primary font-label-caps tracking-[0.2em] hover:bg-oppolia-primary hover:text-white transition-all duration-300 uppercase text-xs"
           >
             Back to Collection
@@ -47,7 +47,7 @@ export default async function HingedDoorWardrobeProductPage({ params }: ProductP
           <span className="mx-4">/</span>
           <Link href="/products/bedroom-wardrobes" className="hover:text-oppolia-accent transition-colors">Wardrobe</Link>
           <span className="mx-4">/</span>
-          <Link href="/products/bedroom-wardrobes/hinged-door-bedroom-wardrobes" className="hover:text-oppolia-accent transition-colors">Hinged Door Wardrobes</Link>
+          <Link href="/products/bedroom-wardrobes/hinged-door-wardrobes" className="hover:text-oppolia-accent transition-colors">Hinged Door Wardrobes</Link>
           <span className="mx-4">/</span>
           <span className="text-black/80">{product.code}</span>
         </nav>
@@ -110,7 +110,7 @@ export default async function HingedDoorWardrobeProductPage({ params }: ProductP
             Classic elegance, modernized.
           </h2>
           <Link 
-            href="/products/bedroom-wardrobes/hinged-door-bedroom-wardrobes"
+            href="/products/bedroom-wardrobes/hinged-door-wardrobes"
             className="inline-flex items-center space-x-4 group"
           >
             <span className="text-xs uppercase tracking-[0.2em] text-black/60 group-hover:text-black transition-colors font-medium">

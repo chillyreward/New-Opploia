@@ -31,7 +31,7 @@ export const walkInClosetProducts: WalkInClosetProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/minimalist-elegance-bedroom-with-walk-in-closet-obw25l02/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/products/bedroom-wardrobes/walk-in-closets/Luxury-Italian-Style-Walk-in-Closet-with-Glass-Doors-obw22-l01-1.jpg",
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A minimalist bedroom and walk-in closet concept with refined colors, clean cabinetry, and a calm premium atmosphere."
   },
   {
@@ -55,7 +55,7 @@ export const walkInClosetProducts: WalkInClosetProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/monet-series-modern-elegance-bedroom-with-walk-in-closet-obw25l03/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/products/bedroom-wardrobes/walk-in-closets/Luxury-Italian-Style-Walk-in-Closet-with-Glass-Doors-obw22-l01-1.jpg",
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern elegance bedroom with a walk-in closet, using a soft green palette and practical storage planning."
   },
   {
@@ -79,7 +79,7 @@ export const walkInClosetProducts: WalkInClosetProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/moqi-series-modern-elegant-bedroom-walk-in-closet-obw24l06/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/products/bedroom-wardrobes/walk-in-closets/Luxury-Italian-Style-Walk-in-Closet-with-Glass-Doors-obw22-l01-1.jpg",
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern elegant walk-in closet with refined cabinetry, organized storage zones, and a premium bedroom aesthetic."
   },
   {
@@ -175,7 +175,7 @@ export const walkInClosetProducts: WalkInClosetProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/closet-obw21-pvc01/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/products/bedroom-wardrobes/custom-wardrobes/white-and-pink-girl-bedroom-wardrobes-with-dressing-table-obw21-pvc01.jpg",
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A white and pink closet with dressing table, designed for a bright, feminine, and organized bedroom-wardrobes experience."
   }
 ];

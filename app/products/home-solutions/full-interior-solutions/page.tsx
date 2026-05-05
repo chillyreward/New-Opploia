@@ -1,7 +1,6 @@
-
 import React from "react";
-import Link from "next/link";
-import { SafeImage } from "@/components/ui/SafeImage";
+import { wholeHouseSolutionProducts } from "@/lib/data/home-solutions-data";
+import { ProductCard } from "@/components/products/ProductCard";
 
 export const metadata = {
   title: "Full Interior Solutions | Oppolia Woodworths Kenya",
@@ -9,6 +8,12 @@ export const metadata = {
 };
 
 export default function FullInteriorSolutionsPage() {
+  const products = wholeHouseSolutionProducts.filter(p => 
+    p.name.toLowerCase().includes('interior') || 
+    p.name.toLowerCase().includes('design') ||
+    p.name.toLowerCase().includes('villa')
+  );
+
   return (
     <main className="w-full bg-oppolia-background pt-32">
       <section className="py-24 container mx-auto px-6 md:px-12 text-center">
@@ -24,19 +29,15 @@ export default function FullInteriorSolutionsPage() {
         </p>
       </section>
 
-      <section className="pb-32 container mx-auto px-6 md:px-12 text-center">
-        <div className="py-20 border-y border-oppolia-primary/10">
-          <h2 className="font-serif text-3xl text-oppolia-primary mb-6 italic">Collection Coming Soon</h2>
-          <p className="font-sans text-black/60 mb-12 max-w-xl mx-auto">
-            We are currently updating our digital catalog with the latest full interior solutions collections. 
-            Visit our showroom or contact our designers for a private consultation.
-          </p>
-          <Link 
-            href="/contact"
-            className="inline-flex items-center justify-center px-12 py-4 bg-oppolia-primary text-white font-label-caps tracking-[0.2em] hover:bg-oppolia-accent transition-all duration-300 uppercase text-xs"
-          >
-            Request Catalog
-          </Link>
+      <section className="pb-32 container mx-auto px-6 md:px-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-16">
+          {products.map((product) => (
+            <ProductCard 
+              key={product.id} 
+              product={product} 
+              basePath="/products/home-solutions/full-interior-solutions" 
+            />
+          ))}
         </div>
       </section>
     </main>

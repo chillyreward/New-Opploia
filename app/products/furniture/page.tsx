@@ -13,28 +13,28 @@ const furnitureSubcategories = [
     title: "Living Room Furniture",
     description: "Premium sofas, armchairs, coffee tables, and TV units curated for modern luxury living.",
     href: "/products/furniture/living-room-furniture",
-    image: "/images/products/furniture/Modern-Style-Living-Room-3-1-2.jpg",
+    image: "/images/products/furniture/cow-leather-sofa-os-0120019-3-1-1.jpg",
   },
   {
     id: "bedroom-furniture",
     title: "Bedroom Furniture",
     description: "Elegant beds, nightstands, and dressers designed for ultimate comfort and architectural style.",
     href: "/products/furniture/bedroom-furniture",
-    image: "/images/products/furniture/Modern-Tatami-Bedroom-Design-1-1.jpg",
+    image: "/images/products/furniture/cow-leather-sofa-os-0120019-3-1-1.jpg",
   },
   {
     id: "dining-furniture",
     title: "Dining Furniture",
     description: "Signature dining tables and chairs that transform every meal into a sophisticated experience.",
     href: "/products/furniture/dining-furniture",
-    image: "/images/products/furniture/elegant-dinning-room-ot-0120032-3-1-1.jpg",
+    image: "/images/products/furniture/cow-leather-sofa-os-0120019-3-1-1.jpg",
   },
   {
     id: "custom-furniture",
     title: "Custom Furniture",
     description: "Bespoke furniture pieces designed and manufactured to your exact specifications and space requirements.",
     href: "/products/furniture/custom-furniture",
-    image: "/images/products/furniture/high-end-Side-Cabinet-with-UV-Lacquer-and-Glass-Materials-BLCG20016-033-3-1-1.jpg",
+    image: "/images/products/furniture/cow-leather-sofa-os-0120019-3-1-1.jpg",
   },
 ];
 

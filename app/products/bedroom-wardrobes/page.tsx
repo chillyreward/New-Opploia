@@ -14,7 +14,7 @@ const wardrobeSubcategories = [
     title: "Custom Wardrobes",
     description: "Fully bespoke bedroom-wardrobes solutions designed around your unique space, lifestyle, and aesthetic vision.",
     href: "/products/bedroom-wardrobes/custom-wardrobes",
-    image: wardrobeImages.builtIn,
+    image: wardrobeImages.custom,
   },
   {
     id: "built-in-wardrobes",
@@ -24,25 +24,25 @@ const wardrobeSubcategories = [
     image: wardrobeImages.builtIn,
   },
   {
-    id: "walk-in-closets",
+    id: "walk-in-closetss",
     title: "Walk-In Closet",
     description: "Luxury dressing rooms and walk-in closets that transform your bedroom-wardrobes into a curated personal sanctuary.",
-    href: "/products/bedroom-wardrobes/walk-in-closets",
-    image: wardrobeImages.builtIn,
+    href: "/products/bedroom-wardrobes/walk-in-closetss",
+    image: wardrobeImages.walkIn,
   },
   {
     id: "hinged-door-wardrobes",
     title: "Hinged Door Wardrobes",
     description: "Classic hinged-door bedroom-wardrobes collections with premium finishes and timeless architectural detailing.",
     href: "/products/bedroom-wardrobes/hinged-door-wardrobes",
-    image: wardrobeImages.fallback,
+    image: wardrobeImages.hingedDoor,
   },
   {
     id: "sliding-door-wardrobes",
     title: "Sliding Door Wardrobes",
     description: "Space-efficient sliding door bedroom-wardrobes combining mirror panels, clean lines, and practical everyday access.",
     href: "/products/bedroom-wardrobes/sliding-door-wardrobes",
-    image: wardrobeImages.fallback,
+    image: wardrobeImages.slidingDoor,
   },
 ];
 

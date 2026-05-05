@@ -21,14 +21,14 @@ const doorsSubcategories = [
     title: "WPC Doors",
     description: "High-performance Wood Plastic Composite doors — the beauty of natural wood with superior structural stability.",
     href: "/products/doors-windows/wpc-doors",
-    image: doorsWindowsImages.fallback,
+    image: doorsWindowsImages.wpc,
   },
   {
     id: "aluminium-doors-windows",
     title: "Aluminium Doors & Windows",
     description: "Precision-engineered aluminium sliding doors, casement windows, and folding systems for modern architecture.",
     href: "/products/doors-windows/aluminium-doors-windows",
-    image: doorsWindowsImages.fallback,
+    image: doorsWindowsImages.aluminum,
   },
 ];
 

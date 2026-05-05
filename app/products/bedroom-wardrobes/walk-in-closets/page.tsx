@@ -31,7 +31,7 @@ export default function WalkInClosetListingPage() {
             <ProductCard 
               key={product.id} 
               product={product} 
-              basePath="/products/bedroom-wardrobes/walk-in-closet" 
+              basePath="/products/bedroom-wardrobes/walk-in-closets" 
             />
           ))}
         </div>

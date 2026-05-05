@@ -1,14 +1,19 @@
-
 import React from "react";
-import Link from "next/link";
-import { SafeImage } from "@/components/ui/SafeImage";
+import { wholeHouseSolutionProducts } from "@/lib/data/home-solutions-data";
+import { ProductCard } from "@/components/products/ProductCard";
 
 export const metadata = {
   title: "Living Room Solutions | Oppolia Woodworths Kenya",
-  description: "Premium living room solutions in Nairobi, Kenya. Architectural excellence and bespoke luxury for your home.",
+  description: "Coordinated living room interior systems that unify cabinetry, furniture, and styling.",
 };
 
 export default function LivingRoomSolutionsPage() {
+  const products = wholeHouseSolutionProducts.filter(p => 
+    p.name.toLowerCase().includes('living') || 
+    p.name.toLowerCase().includes('apartment') ||
+    p.name.toLowerCase().includes('modern')
+  );
+
   return (
     <main className="w-full bg-oppolia-background pt-32">
       <section className="py-24 container mx-auto px-6 md:px-12 text-center">
@@ -19,24 +24,20 @@ export default function LivingRoomSolutionsPage() {
           Living Room Solutions
         </h1>
         <p className="font-sans text-lg md:text-xl text-black/60 max-w-3xl mx-auto font-light leading-relaxed">
-          Experience architectural excellence with our curated living room solutions collection. 
-          Bespoke designs tailored for the most discerning Kenyan homes.
+          Coordinated living room interior systems that unify cabinetry, furniture, and styling 
+          for a cohesive architectural experience.
         </p>
       </section>
 
-      <section className="pb-32 container mx-auto px-6 md:px-12 text-center">
-        <div className="py-20 border-y border-oppolia-primary/10">
-          <h2 className="font-serif text-3xl text-oppolia-primary mb-6 italic">Collection Coming Soon</h2>
-          <p className="font-sans text-black/60 mb-12 max-w-xl mx-auto">
-            We are currently updating our digital catalog with the latest living room solutions collections. 
-            Visit our showroom or contact our designers for a private consultation.
-          </p>
-          <Link 
-            href="/contact"
-            className="inline-flex items-center justify-center px-12 py-4 bg-oppolia-primary text-white font-label-caps tracking-[0.2em] hover:bg-oppolia-accent transition-all duration-300 uppercase text-xs"
-          >
-            Request Catalog
-          </Link>
+      <section className="pb-32 container mx-auto px-6 md:px-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-16">
+          {products.map((product) => (
+            <ProductCard 
+              key={product.id} 
+              product={product} 
+              basePath="/products/home-solutions/living-room-solutions" 
+            />
+          ))}
         </div>
       </section>
     </main>

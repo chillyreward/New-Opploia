@@ -31,7 +31,7 @@ export default function LShapeKitchenListingPage() {
             <ProductCard 
               key={product.id} 
               product={product} 
-              basePath="/products/kitchen/l-shape-kitchen" 
+              basePath="/products/kitchen/l-shaped-kitchen" 
             />
           ))}
         </div>

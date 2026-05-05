@@ -43,7 +43,7 @@ export const customWardrobeProducts: CustomWardrobeProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/moqi-series-modern-elegant-bedroom-walk-in-closet-obw24l06/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/products/bedroom-wardrobes/walk-in-closets/Luxury-Italian-Style-Walk-in-Closet-with-Glass-Doors-obw22-l01-1.jpg",
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A modern elegant walk-in closet with clean cabinetry, refined storage zones, and a calm premium bedroom aesthetic."
   },
   {
@@ -139,7 +139,7 @@ export const customWardrobeProducts: CustomWardrobeProduct[] = [
     "productUrl": "https://www.oppoliahome.com/product/closet-obw21-pvc01/",
     // paste your local image path here: "/images/products/..."
     // paste your local image path here: "/images/products/..."
-    "image": "/images/products/bedroom-wardrobes/custom-wardrobes/white-and-pink-girl-bedroom-wardrobes-with-dressing-table-obw21-pvc01.jpg",
+    "image": "/images/fallback/opolia-placeholder.webp",
     "description": "A white and pink custom closet with dressing table, designed for a bright, feminine, and organized bedroom-wardrobes experience."
   }
 ];

@@ -1,5 +1,5 @@
 import React from "react";
-import { customWardrobeProducts } from "@/lib/data/custom-bedroom-wardrobes-data";
+import { customWardrobeProducts } from "@/lib/data/custom-wardrobes-data";
 import { ProductCard } from "@/components/products/ProductCard";
 
 export const metadata = {
@@ -31,7 +31,7 @@ export default function CustomWardrobeListingPage() {
             <ProductCard 
               key={product.id} 
               product={product} 
-              basePath="/products/bedroom-wardrobes/custom-bedroom-wardrobes" 
+              basePath="/products/bedroom-wardrobes/custom-wardrobes" 
             />
           ))}
         </div>

@@ -31,7 +31,7 @@ export default function TShapeKitchenListingPage() {
             <ProductCard 
               key={product.id} 
               product={product} 
-              basePath="/products/kitchen/t-shape-kitchen" 
+              basePath="/products/kitchen/t-shaped-kitchen" 
             />
           ))}
         </div>
