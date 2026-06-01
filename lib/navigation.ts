@@ -79,6 +79,21 @@ export const mainNavigation: NavItem[] = [
     ],
   },
   {
+    title: "WTI Academy",
+    href: "/academy",
+    children: [
+      { title: "Academy Overview", href: "/academy" },
+      { title: "Foundation Installer", href: "/academy/foundation" },
+      { title: "Professional Installer", href: "/academy/professional" },
+      { title: "Master Installer & Trainer", href: "/academy/master" },
+      { title: "Course Modules", href: "/academy/modules" },
+      { title: "Certification Pathway", href: "/academy/certification" },
+      { title: "Admissions", href: "/academy/admissions" },
+      { title: "Industry Partners", href: "/academy/partners" },
+      { title: "Contact & Applications", href: "/academy/contact" },
+    ],
+  },
+  {
     title: "Contact",
     href: "/contact",
     children: [

@@ -32,7 +32,7 @@ export function Testimonials() {
             Client Experiences
           </span>
           <h2 className="font-serif text-4xl md:text-5xl text-oppolia-primary">
-            Trusted by Kenya's <br/>
+            Trusted by Kenya&apos;s <br/>
             Most Discerning Homeowners
           </h2>
         </div>
@@ -46,7 +46,7 @@ export function Testimonials() {
                 </svg>
               </div>
               <p className="text-black/60 font-light italic leading-relaxed mb-10 flex-grow">
-                "{t.quote}"
+                &quot;{t.quote}&quot;
               </p>
               <div className="pt-6 border-t border-neutral-100">
                 <p className="font-serif text-lg text-oppolia-primary">{t.author}</p>

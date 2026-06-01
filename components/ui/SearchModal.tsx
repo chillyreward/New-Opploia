@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
-import { productFamilies } from "@/lib/data/product";
+import { productFamilies, ProductFamily } from "@/lib/data/product";
 import { allProducts, SearchProduct } from "@/lib/data/all-products";
 
 interface SearchModalProps {
@@ -36,7 +36,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
 
   // Search results
   let matchingProducts: SearchProduct[] = [];
-  let suggestedCategories: any[] = [];
+  let suggestedCategories: ProductFamily[] = [];
 
   if (searchQuery) {
     // 1. Find matching products
@@ -131,10 +131,10 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
             <div className="space-y-10 animate-in fade-in slide-in-from-bottom-4 duration-500">
               <div className="bg-neutral-50 p-8 border border-neutral-100 text-center">
                 <p className="text-xl text-oppolia-primary font-serif mb-2">
-                  No exact match found for "{query}"
+                  No exact match found for &quot;{query}&quot;
                 </p>
                 <p className="text-neutral-500 font-light max-w-md mx-auto">
-                  We couldn't find exactly what you were looking for, but you might find it in these collections.
+                  We couldn&apos;t find exactly what you were looking for, but you might find it in these collections.
                 </p>
               </div>
 

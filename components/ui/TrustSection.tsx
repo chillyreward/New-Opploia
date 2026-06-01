@@ -53,7 +53,7 @@ export function TrustSection() {
               Clients Choose Us
             </h2>
             <p className="text-black/60 font-light leading-relaxed max-w-md mb-12">
-              Oppolia Woodworths Kenya isn't just about furniture; it's about architectural integration and lifestyle elevation.
+              Oppolia Woodworths Kenya isn&apos;t just about furniture; it&apos;s about architectural integration and lifestyle elevation.
             </p>
             
             <div className="grid grid-cols-2 gap-8 pt-8 border-t border-neutral-100">
