@@ -68,34 +68,41 @@ export default function CommercialProjectsPage() {
           ))}
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
-          {projects.map((project) => (
-            <div key={project.id} className="group flex flex-col">
-              <div className="relative aspect-[4/5] overflow-hidden mb-6 bg-neutral-100">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-24 mt-12">
+          {projects.map((project, idx) => (
+            <div 
+              key={project.id} 
+              className={`group flex flex-col ${
+                idx % 2 !== 0 ? "md:mt-16" : ""
+              } ${
+                idx % 3 === 2 ? "lg:-mt-8" : ""
+              }`}
+            >
+              <div className="relative aspect-[4/5] overflow-hidden mb-8 bg-neutral-100 shadow-sm transition-shadow duration-500 group-hover:shadow-xl">
                 <Image
                   src={project.image}
                   alt={project.title}
                   fill
-                  className="object-cover transition-transform duration-1000 group-hover:scale-110"
+                  className="object-cover transition-transform duration-1000 ease-out group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-500" />
+                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-500" />
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500">
                   <Link href={project.link}>
-                    <Button variant="outline" className="bg-white/90 border-none text-black hover:bg-white px-8">
+                    <Button variant="outline" className="bg-white/90 border-none text-black hover:bg-white px-8 uppercase tracking-widest text-xs">
                       View Details
                     </Button>
                   </Link>
                 </div>
               </div>
-              <div className="flex flex-col flex-grow">
-                <h3 className="text-xl font-serif text-neutral-900 mb-3 leading-snug">
+              <div className="flex flex-col flex-grow relative">
+                <h3 className="text-2xl font-serif text-neutral-900 mb-4 leading-snug group-hover:text-oppolia-accent transition-colors duration-300">
                   {project.title}
                 </h3>
                 <p className="text-neutral-500 text-sm font-light leading-relaxed mb-6 flex-grow">
                   {project.description}
                 </p>
-                <div className="flex items-center text-xs tracking-widest uppercase text-oppolia-accent">
-                  <span className="w-8 h-[1px] bg-oppolia-accent mr-3" />
+                <div className="flex items-center text-[10px] tracking-widest uppercase text-oppolia-accent mt-auto group-hover:text-oppolia-primary transition-colors">
+                  <span className="w-8 h-[1px] bg-oppolia-accent mr-3 group-hover:w-12 group-hover:bg-oppolia-primary transition-all duration-300" />
                   Explore Project
                 </div>
               </div>

@@ -84,27 +84,34 @@ export default function HomeCasesPage() {
           ))}
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
-          {projects.map((project) => (
-            <div key={project.id} className="group cursor-pointer flex flex-col h-full">
-              <div className="relative aspect-[4/3] overflow-hidden bg-neutral-100 w-full mb-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-24">
+          {projects.map((project, idx) => (
+            <div 
+              key={project.id} 
+              className={`group cursor-pointer flex flex-col h-full ${
+                idx % 2 !== 0 ? "md:mt-16" : ""
+              } ${
+                idx % 3 === 2 ? "lg:-mt-8" : ""
+              }`}
+            >
+              <div className="relative aspect-[4/3] overflow-hidden bg-neutral-100 w-full mb-8 shadow-sm transition-shadow duration-500 group-hover:shadow-2xl">
                 <Image
                   src={project.image}
                   alt={project.title}
                   fill
-                  className="object-cover transition-transform duration-700 group-hover:scale-105"
+                  className="object-cover transition-transform duration-1000 group-hover:scale-105"
                 />
               </div>
-              <div className="flex flex-col flex-grow">
-                <h3 className="text-xl font-serif text-neutral-900 mb-3 group-hover:text-oppolia-accent transition-colors duration-300">
+              <div className="flex flex-col flex-grow relative">
+                <h3 className="text-2xl font-serif text-neutral-900 mb-4 group-hover:text-oppolia-accent transition-colors duration-300 leading-snug">
                   {project.title}
                 </h3>
-                <p className="text-neutral-500 text-sm font-light leading-relaxed mb-6 flex-grow">
+                <p className="text-neutral-500 text-sm font-light leading-relaxed mb-8 flex-grow">
                   {project.description}
                 </p>
                 <Link href={project.link} className="inline-block mt-auto">
-                  <Button variant="outline" className="w-full tracking-widest uppercase text-xs">
-                    View Case
+                  <Button variant="outline" className="w-full tracking-widest uppercase text-xs hover:bg-oppolia-accent hover:text-white transition-all duration-300 border-black/20">
+                    View Case Study
                   </Button>
                 </Link>
               </div>

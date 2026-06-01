@@ -22,18 +22,7 @@ export const walkInClosetProducts: WalkInClosetProduct[] = [
     "image": "/images/products/bedroom-wardrobes/custom-wardrobes/dark-grey-custom-built-in-closet-with-island-obw23-m04-768x470.webp",
     "description": "A dark grey walk-in closet with a central island, designed for premium storage, display, and a luxury dressing-room feel."
   },
-  {
-    "id": "walk-in-closet-02",
-    "name": "Minimalist Elegance Bedroom with Walk-in Closet",
-    "code": "OBW25L02",
-    "category": "Walk-In Closet",
-    "slug": "minimalist-elegance-bedroom-with-walk-in-closet",
-    "productUrl": "https://www.oppoliahome.com/product/minimalist-elegance-bedroom-with-walk-in-closet-obw25l02/",
-    // paste your local image path here: "/images/products/..."
-    // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
-    "description": "A minimalist bedroom and walk-in closet concept with refined colors, clean cabinetry, and a calm premium atmosphere."
-  },
+  
   {
     "id": "walk-in-closet-03",
     "name": "Modern Luxury Closet in Dark Grey and Dark Wood",
@@ -46,18 +35,7 @@ export const walkInClosetProducts: WalkInClosetProduct[] = [
     "image": "/images/products/bedroom-wardrobes/custom-wardrobes/modern-luxury-closet-in-dark-grey-and-dark-wood-obw23-l07-1-768x470.webp",
     "description": "A luxury walk-in closet combining dark grey cabinetry and dark wood finishes for a bold, high-end bedroom storage design."
   },
-  {
-    "id": "walk-in-closet-04",
-    "name": "Monet Series Modern Elegance Bedroom with Walk-In Closet",
-    "code": "OBW25L03",
-    "category": "Walk-In Closet",
-    "slug": "monet-series-modern-elegance-bedroom-with-walk-in-closet",
-    "productUrl": "https://www.oppoliahome.com/product/monet-series-modern-elegance-bedroom-with-walk-in-closet-obw25l03/",
-    // paste your local image path here: "/images/products/..."
-    // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
-    "description": "A modern elegance bedroom with a walk-in closet, using a soft green palette and practical storage planning."
-  },
+  
   {
     "id": "walk-in-closet-05",
     "name": "Monika Series Scandinavian Modern Green Bedroom with Closet",
@@ -70,18 +48,7 @@ export const walkInClosetProducts: WalkInClosetProduct[] = [
     "image": "/images/products/home-solutions/1.webp",
     "description": "A Scandinavian modern bedroom closet design with green tones, clean lines, and a warm contemporary feel."
   },
-  {
-    "id": "walk-in-closet-06",
-    "name": "Moqi Series Modern Elegant Bedroom Walk in Closet",
-    "code": "OBW24L06",
-    "category": "Walk-In Closet",
-    "slug": "moqi-series-modern-elegant-bedroom-walk-in-closet",
-    "productUrl": "https://www.oppoliahome.com/product/moqi-series-modern-elegant-bedroom-walk-in-closet-obw24l06/",
-    // paste your local image path here: "/images/products/..."
-    // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
-    "description": "A modern elegant walk-in closet with refined cabinetry, organized storage zones, and a premium bedroom aesthetic."
-  },
+  
   {
     "id": "walk-in-closet-07",
     "name": "Welsh Series Italian Style White Walk-In Closet",
@@ -166,16 +133,4 @@ export const walkInClosetProducts: WalkInClosetProduct[] = [
     "image": "/images/products/bedroom-wardrobes/custom-wardrobes/light-grey-and-purple-pvc-bedroom-cupboards-obw22-rosy-1-1.jpg",
     "description": "A light grey and purple PVC bedroom cupboard design with a soft contemporary look and functional storage planning."
   },
-  {
-    "id": "walk-in-closet-14",
-    "name": "White and Pink Women Closet with Dressing Table",
-    "code": "OBW21-PVC01",
-    "category": "Walk-In Closet",
-    "slug": "white-and-pink-women-closet-with-dressing-table",
-    "productUrl": "https://www.oppoliahome.com/product/closet-obw21-pvc01/",
-    // paste your local image path here: "/images/products/..."
-    // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
-    "description": "A white and pink closet with dressing table, designed for a bright, feminine, and organized bedroom-wardrobes experience."
-  }
-];
+  ];

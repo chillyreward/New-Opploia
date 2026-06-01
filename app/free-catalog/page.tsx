@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 
 const CATALOGUE_CATEGORIES = [
   { title: "Kitchen Collections", description: "Bespoke cabinetry, islands, and full kitchen systems crafted for modern Kenyan homes.", image: "/images/catalogue/kitchen.png", pages: "48 Pages", tag: "Most Requested" },
@@ -47,7 +48,7 @@ export default function FreeCataloguePage() {
       {/* HERO */}
       <section className="relative w-full h-[90vh] min-h-[640px] flex items-end overflow-hidden">
         <div className="absolute inset-0">
-          <img src="/images/catalogue/hero.png" alt="Oppolia Woodworths Luxury Catalogue" className="w-full h-full object-cover object-center" />
+          <Image src="/images/catalogue/hero.png" alt="Oppolia Woodworths Luxury Catalogue" fill className="object-cover object-center" />
           <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-transparent" />
         </div>
         <div className="relative z-10 w-full max-w-[1440px] mx-auto px-8 md:px-16 pb-24 pt-40">
@@ -90,7 +91,7 @@ export default function FreeCataloguePage() {
           {CATALOGUE_CATEGORIES.map((cat) => (
             <div key={cat.title} className="group flex flex-col bg-white border border-black/5 overflow-hidden hover:shadow-2xl transition-all duration-500">
               <div className="relative aspect-[3/4] overflow-hidden">
-                <img src={cat.image} alt={cat.title} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                <Image src={cat.image} alt={cat.title} fill className="object-cover transition-transform duration-700 group-hover:scale-105" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
                 {cat.tag && <span className="absolute top-4 left-4 bg-[#C8A96A] text-black text-[9px] font-sans uppercase tracking-[0.2em] font-bold px-3 py-1">{cat.tag}</span>}
                 <span className="absolute bottom-4 right-4 font-sans text-white/70 text-[10px] uppercase tracking-widest">{cat.pages}</span>

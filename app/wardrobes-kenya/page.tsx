@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import { LeadForm } from "@/components/ui/LeadForm";
 import { TrustSection } from "@/components/ui/TrustSection";
 import { RevealSection } from "@/components/ui/RevealSection";
@@ -15,10 +16,11 @@ export default function WardrobeLandingPage() {
       {/* Hero Section */}
       <section className="relative py-32 bg-oppolia-primary overflow-hidden">
         <div className="absolute inset-0 opacity-20">
-          <img 
+          <Image 
             src="https://www.oppoliahome.com/wp-content/uploads/2025/06/puffy-warm-color-bedroom-with-built-in-closet-1.webp" 
-            className="w-full h-full object-cover"
+            className="object-cover"
             alt="Luxury Wardrobe Kenya"
+            fill
           />
         </div>
         <div className="container mx-auto px-6 md:px-12 relative z-10 text-center">
@@ -50,11 +52,14 @@ export default function WardrobeLandingPage() {
                 <p className="text-sm text-black/60 leading-relaxed font-light">Seamless architectural integration that maximizes space without compromising on style.</p>
               </div>
             </div>
-            <img 
-              src="https://www.oppoliahome.com/wp-content/uploads/2025/06/modern-minimalist-master-bedroom-with-white-walk-in-closet-1.webp" 
-              className="w-full aspect-video object-cover shadow-2xl mb-12"
-              alt="Wardrobe Design"
-            />
+            <div className="relative w-full aspect-video shadow-2xl mb-12">
+              <Image 
+                src="https://www.oppoliahome.com/wp-content/uploads/2025/06/modern-minimalist-master-bedroom-with-white-walk-in-closet-1.webp" 
+                className="object-cover"
+                alt="Wardrobe Design"
+                fill
+              />
+            </div>
           </div>
 
           <div className="lg:col-span-5 sticky top-32">

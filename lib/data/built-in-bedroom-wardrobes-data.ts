@@ -10,18 +10,7 @@ export interface BuiltInWardrobeProduct {
 }
 
 export const builtInWardrobeProducts: BuiltInWardrobeProduct[] = [
-  {
-    "id": "built-in-bedroom-wardrobes-01",
-    "name": "Puffy Series Serenity Warm Color Bedroom with Closet",
-    "code": "OBW25L04",
-    "category": "Built-In Wardrobes",
-    "slug": "puffy-series-serenity-warm-color-bedroom-with-closet",
-    "productUrl": "https://www.oppoliahome.com/product/puffy-series-serenity-warm-color-bedroom-with-closet-obw25l04/",
-    // paste your local image path here: "/images/products/..."
-    // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
-    "description": "A warm built-in bedroom closet design with soft neutral tones, integrated storage, and a calm premium bedroom atmosphere."
-  },
+  
   {
     "id": "built-in-bedroom-wardrobes-02",
     "name": "Luxury Walk in Closet with Beige and Light Wood Cabinets",

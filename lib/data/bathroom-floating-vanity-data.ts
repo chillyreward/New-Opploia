@@ -10,42 +10,9 @@ export interface FloatingVanityProduct {
 }
 
 export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
-  {
-    "id": "wall-mounted-floating-bathroom-vanity-01",
-    "name": "Cloud Series Modern Luxury Bathroom Cabinet Floating Vanity",
-    "code": "OBV24L02",
-    "category": "Wall Mounted & Floating Bathroom Vanities",
-    "slug": "cloud-series-modern-luxury-bathroom-cabinet-floating-vanity",
-    "productUrl": "https://www.oppoliahome.com/product/modern-luxury-bathroom-cabinet-floating-vanity-obv24l02/",
-    // paste your local image path here: "/images/products/..."
-    // paste your local image path here: "/images/products/..."
-    "image": "/images/products/bathroom/luxury-vanity-fallback.png",
-    "description": "A floating bathroom vanity design that keeps the floor visually open while offering modern storage and a polished contemporary look."
-  },
-  {
-    "id": "wall-mounted-floating-bathroom-vanity-02",
-    "name": "Contemporary Floating Bathroom Vanity with LED Mirror Cabinet",
-    "code": "OBV24L05",
-    "category": "Wall Mounted & Floating Bathroom Vanities",
-    "slug": "contemporary-floating-bathroom-vanity-with-led-mirror-cabinet",
-    "productUrl": "https://www.oppoliahome.com/product/contemporary-floating-bathroom-vanity-with-led-mirror-cabinet-obv24l05/",
-    // paste your local image path here: "/images/products/..."
-    // paste your local image path here: "/images/products/..."
-    "image": "/images/products/bathroom/luxury-vanity-fallback.png",
-    "description": "A modern wall-mounted bathroom vanity with LED mirror integration, designed for a clean, bright, and premium bathroom experience."
-  },
-  {
-    "id": "wall-mounted-floating-bathroom-vanity-03",
-    "name": "Modern Floating Bathroom Vanity with LED Mirror",
-    "code": "OBV24L04",
-    "category": "Wall Mounted & Floating Bathroom Vanities",
-    "slug": "modern-floating-bathroom-vanity-with-led-mirror",
-    "productUrl": "https://www.oppoliahome.com/product/modern-floating-bathroom-vanity-with-led-mirror/",
-    // paste your local image path here: "/images/products/..."
-    // paste your local image path here: "/images/products/..."
-    "image": "/images/products/bathroom/luxury-vanity-fallback.png",
-    "description": "A modern wall-mounted bathroom vanity with LED mirror integration, designed for a clean, bright, and premium bathroom experience."
-  },
+  
+  
+  
   {
     "id": "wall-mounted-floating-bathroom-vanity-04",
     "name": "Modern Floating Vanity in Textured Melamine Finish",
@@ -58,18 +25,7 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "image": "/images/products/bathroom/wall-mounted-vanities/modern-floating-vanity-in-textured-melamine-finish-obv23-m01-1-768x470.webp",
     "description": "A floating bathroom vanity design that keeps the floor visually open while offering modern storage and a polished contemporary look."
   },
-  {
-    "id": "wall-mounted-floating-bathroom-vanity-05",
-    "name": "Modern Gray Wall-Mounted Bathroom Vanity with Mirror Cabinet",
-    "code": "OBV24L03",
-    "category": "Wall Mounted & Floating Bathroom Vanities",
-    "slug": "modern-gray-wall-mounted-bathroom-vanity-with-mirror-cabinet",
-    "productUrl": "https://www.oppoliahome.com/product/modern-gray-wall-mounted-bathroom-vanity-with-mirror-cabinet-obv24l03/",
-    // paste your local image path here: "/images/products/..."
-    // paste your local image path here: "/images/products/..."
-    "image": "/images/products/bathroom/luxury-vanity-fallback.png",
-    "description": "A wall-mounted bathroom vanity built for space-saving storage, clean lines, and a modern elevated bathroom aesthetic."
-  },
+  
   {
     "id": "wall-mounted-floating-bathroom-vanity-06",
     "name": "Modern Minimalist Gray Wall-Mounted Bathroom Vanity with Storage",
@@ -94,18 +50,7 @@ export const bathroomFloatingVanityProducts: FloatingVanityProduct[] = [
     "image": "/images/products/bathroom/wall-mounted-vanities/bathroom-vanity-su-fei-blwy24002-01.webp",
     "description": "A wall-mounted bathroom vanity built for space-saving storage, clean lines, and a modern elevated bathroom aesthetic."
   },
-  {
-    "id": "wall-mounted-floating-bathroom-vanity-08",
-    "name": "Modern Terracotta Floating Bathroom Vanity with LED Backlit Mirror",
-    "code": "OBV24L06",
-    "category": "Wall Mounted & Floating Bathroom Vanities",
-    "slug": "modern-terracotta-floating-bathroom-vanity-with-led-backlit-mirror",
-    "productUrl": "https://www.oppoliahome.com/product/modern-terracotta-floating-bathroom-vanity-with-led-backlit-mirror-obv24l06/",
-    // paste your local image path here: "/images/products/..."
-    // paste your local image path here: "/images/products/..."
-    "image": "/images/products/bathroom/luxury-vanity-fallback.png",
-    "description": "A modern wall-mounted bathroom vanity with LED mirror integration, designed for a clean, bright, and premium bathroom experience."
-  },
+  
   {
     "id": "wall-mounted-floating-bathroom-vanity-09",
     "name": "Wall Hung Vanity in Teal Blue Modern Style",

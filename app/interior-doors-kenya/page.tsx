@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import { LeadForm } from "@/components/ui/LeadForm";
 import { TrustSection } from "@/components/ui/TrustSection";
 import { RevealSection } from "@/components/ui/RevealSection";
@@ -15,10 +16,11 @@ export default function DoorsLandingPage() {
       {/* Hero Section */}
       <section className="relative py-32 bg-oppolia-primary overflow-hidden">
         <div className="absolute inset-0 opacity-20">
-          <img 
+          <Image 
             src="https://www.oppoliahome.com/wp-content/uploads/2024/03/White-interior-door-with-red-stripes1-768x470.webp" 
-            className="w-full h-full object-cover"
+            className="object-cover"
             alt="Luxury Doors Kenya"
+            fill
           />
         </div>
         <div className="container mx-auto px-6 md:px-12 relative z-10 text-center">
@@ -50,11 +52,14 @@ export default function DoorsLandingPage() {
                 <p className="text-sm text-black/60 leading-relaxed font-light">Precision hardware and soft-closing mechanisms for a superior tactile experience.</p>
               </div>
             </div>
-            <img 
-              src="https://www.oppoliahome.com/wp-content/uploads/2021/03/1-OBD21-016-1-1-1.jpg" 
-              className="w-full aspect-video object-cover shadow-2xl mb-12"
-              alt="Door Design"
-            />
+            <div className="relative w-full aspect-video shadow-2xl mb-12">
+              <Image 
+                src="https://www.oppoliahome.com/wp-content/uploads/2021/03/1-OBD21-016-1-1-1.jpg" 
+                className="object-cover"
+                alt="Door Design"
+                fill
+              />
+            </div>
           </div>
 
           <div className="lg:col-span-5 sticky top-32">

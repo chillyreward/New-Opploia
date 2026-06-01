@@ -62,6 +62,10 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+::selection {
+  background-color: var(--color-oppolia-primary);
+  color: var(--color-oppolia-background);
+}
 
 html {
   scroll-behavior: smooth;

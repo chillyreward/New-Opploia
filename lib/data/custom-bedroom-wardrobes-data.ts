@@ -34,18 +34,7 @@ export const customWardrobeProducts: CustomWardrobeProduct[] = [
     "image": "/images/products/bedroom-wardrobes/custom-wardrobes/modern-luxury-closet-in-dark-grey-and-dark-wood-obw23-l07-1-768x470.webp",
     "description": "A modern luxury closet combining dark grey cabinetry with dark wood finishes for a rich, masculine, high-end bedroom storage design."
   },
-  {
-    "id": "custom-bedroom-wardrobes-03",
-    "name": "Moqi Series Modern Elegant Bedroom Walk in Closet",
-    "code": "OBW24L06",
-    "category": "Custom Wardrobes",
-    "slug": "moqi-series-modern-elegant-bedroom-walk-in-closet",
-    "productUrl": "https://www.oppoliahome.com/product/moqi-series-modern-elegant-bedroom-walk-in-closet-obw24l06/",
-    // paste your local image path here: "/images/products/..."
-    // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
-    "description": "A modern elegant walk-in closet with clean cabinetry, refined storage zones, and a calm premium bedroom aesthetic."
-  },
+  
   {
     "id": "custom-bedroom-wardrobes-04",
     "name": "Welsh Series Italian Style White Walk-In Closet",
@@ -130,16 +119,4 @@ export const customWardrobeProducts: CustomWardrobeProduct[] = [
     "image": "/images/products/bedroom-wardrobes/custom-wardrobes/light-grey-and-purple-pvc-bedroom-cupboards-obw22-rosy-1-1.jpg",
     "description": "A light grey and purple PVC bedroom cupboard design with a soft contemporary look and functional storage planning."
   },
-  {
-    "id": "custom-bedroom-wardrobes-11",
-    "name": "White and Pink Women Closet with Dressing Table",
-    "code": "OBW21-PVC01",
-    "category": "Custom Wardrobes",
-    "slug": "white-and-pink-women-closet-with-dressing-table",
-    "productUrl": "https://www.oppoliahome.com/product/closet-obw21-pvc01/",
-    // paste your local image path here: "/images/products/..."
-    // paste your local image path here: "/images/products/..."
-    "image": "/images/fallback/opolia-placeholder.webp",
-    "description": "A white and pink custom closet with dressing table, designed for a bright, feminine, and organized bedroom-wardrobes experience."
-  }
-];
+  ];

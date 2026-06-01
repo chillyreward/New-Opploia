@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { productFamilies, ProductFamily } from "@/lib/data/product";
 import { allProducts, SearchProduct } from "@/lib/data/all-products";
 
@@ -109,11 +110,12 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
                       onClick={onClose}
                       className="flex items-center gap-4 p-3 border border-neutral-100 hover:border-oppolia-accent hover:shadow-sm transition-all group"
                     >
-                      <div className="w-20 h-20 bg-neutral-50 overflow-hidden shrink-0">
-                        <img 
+                      <div className="relative w-20 h-20 bg-neutral-50 overflow-hidden shrink-0">
+                        <Image 
                           src={product.image} 
                           alt={product.name}
-                          className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                          className="object-cover group-hover:scale-110 transition-transform duration-500"
+                          fill
                         />
                       </div>
                       <div className="min-w-0">
@@ -148,10 +150,11 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
                       onClick={onClose}
                       className="relative h-40 overflow-hidden group"
                     >
-                      <img 
+                      <Image 
                         src={family.image} 
                         alt={family.title}
-                        className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
+                        className="object-cover transition-transform duration-1000 group-hover:scale-110"
+                        fill
                       />
                       <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors" />
                       <div className="absolute inset-0 flex items-center justify-center">

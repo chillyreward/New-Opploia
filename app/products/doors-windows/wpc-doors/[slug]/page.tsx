@@ -54,10 +54,10 @@ export default async function WPCDoorProductPage({ params }: ProductPageProps) {
       </div>
 
       {/* Product Content */}
-      <div className="container mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-16 pb-32">
+      <div className="container mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-16 pb-32 animate-in fade-in slide-in-from-bottom-8 duration-1000 ease-out">
         {/* Large Hero Image */}
         <div className="lg:col-span-8">
-          <div className="relative aspect-[16/10] overflow-hidden bg-gray-100 shadow-2xl group">
+          <div className="relative aspect-[16/10] overflow-hidden bg-gray-100 shadow-[0_20px_50px_rgba(0,0,0,0.1)] group">
             <SafeImage
               src={product?.image}
               alt={product.name}
@@ -77,7 +77,7 @@ export default async function WPCDoorProductPage({ params }: ProductPageProps) {
             </span>
           </div>
           
-          <h1 className="font-serif text-4xl md:text-5xl text-oppolia-primary mb-10 leading-tight">
+          <h1 className="font-serif text-5xl md:text-6xl text-oppolia-primary mb-10 leading-tight tracking-tight">
             {product.name}
           </h1>
           
@@ -88,7 +88,7 @@ export default async function WPCDoorProductPage({ params }: ProductPageProps) {
           </p>
           
           <div className="flex flex-col space-y-4">
-            <Button className="w-full py-8 text-xs tracking-[0.3em] uppercase bg-oppolia-primary text-white hover:bg-oppolia-accent transition-all duration-500 shadow-lg hover:shadow-oppolia-accent/20">
+            <Button className="w-full py-6 text-[11px] font-semibold tracking-[0.3em] uppercase bg-oppolia-primary text-white hover:bg-oppolia-accent hover:-translate-y-1 transition-all duration-500 shadow-lg hover:shadow-oppolia-accent/30">
               Request Quote
             </Button>
             <a 

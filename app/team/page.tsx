@@ -17,10 +17,10 @@ const teamMembers = [
     description: "Oppolia collaborates with Italian designers to enhance global competitiveness and bring European flair to African homes."
   },
   {
-    name: "Bwire",
-    role: "Ambassador, Oppolia Woodworths",
+    name: "Cyrus Bwire",
+    role: "Partnership Lead (Nairobi)",
     image: images[0],
-    description: "Leading our multiple sales teams serving retail, commercial, and franchise clients across East Africa."
+    description: "Leading our strategic partnerships and sales teams serving retail, commercial, and franchise clients across East Africa from our Karen, Nairobi office."
   },
   {
     name: "Headquarters Support",

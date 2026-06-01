@@ -53,7 +53,7 @@ export default function WardrobeCategoryPage() {
         <span className="block text-[10px] uppercase tracking-[0.4em] text-oppolia-accent mb-8 font-bold">
           The Wardrobe Collection
         </span>
-        <h1 className="font-serif text-5xl md:text-7xl text-oppolia-primary mb-12 tracking-tight">
+        <h1 className="font-serif text-5xl md:text-7xl text-oppolia-primary mb-12 tracking-tighter">
           Bedroom & Wardrobes
         </h1>
         <p className="font-sans text-lg md:text-xl text-black/60 max-w-3xl mx-auto font-light leading-relaxed">
@@ -62,7 +62,7 @@ export default function WardrobeCategoryPage() {
       </section>
 
       <section className="pb-32 container mx-auto px-6 md:px-12">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-16">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-24">
           {wardrobeSubcategories.map((category) => (
             <Link key={category.id} href={category.href} className="group flex flex-col">
               <div className="relative w-full aspect-[4/3] overflow-hidden bg-gray-100 mb-6 shadow-md">

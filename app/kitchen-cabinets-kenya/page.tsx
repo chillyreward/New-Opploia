@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import { LeadForm } from "@/components/ui/LeadForm";
 import { TrustSection } from "@/components/ui/TrustSection";
 import { CategoryGrid } from "@/components/homepage/CategoryGrid";
@@ -15,10 +16,11 @@ export default function KitchenLandingPage() {
       {/* Hero Section */}
       <section className="relative py-32 bg-oppolia-primary overflow-hidden">
         <div className="absolute inset-0 opacity-20">
-          <img 
+          <Image 
             src="https://www.oppoliahome.com/wp-content/uploads/2023/10/Modern-Minimalist-L-shaped-Grey-Lacquer-Kitchen-Cabinet-Plum-1.jpg" 
-            className="w-full h-full object-cover"
+            className="object-cover"
             alt="Luxury Kitchen Kenya"
+            fill
           />
         </div>
         <div className="container mx-auto px-6 md:px-12 relative z-10 text-center">
@@ -50,11 +52,14 @@ export default function KitchenLandingPage() {
                 <p className="text-sm text-black/60 leading-relaxed font-light">Precision measurement and custom manufacturing to fit your specific kitchen layout perfectly.</p>
               </div>
             </div>
-            <img 
-              src="https://www.oppoliahome.com/wp-content/uploads/2023/10/U-shaped-Light-Luxury-Green-and-Wood-Kitchen-Cabinet-Cilan-1.jpg" 
-              className="w-full aspect-video object-cover shadow-2xl mb-12"
-              alt="Kitchen Design"
-            />
+            <div className="relative w-full aspect-video shadow-2xl mb-12">
+              <Image 
+                src="https://www.oppoliahome.com/wp-content/uploads/2023/10/U-shaped-Light-Luxury-Green-and-Wood-Kitchen-Cabinet-Cilan-1.jpg" 
+                className="object-cover"
+                alt="Kitchen Design"
+                fill
+              />
+            </div>
           </div>
 
           <div className="lg:col-span-5 sticky top-32">

@@ -15,7 +15,7 @@ export default function IslandKitchenListingPage() {
         <span className="block text-[10px] uppercase tracking-[0.4em] text-oppolia-accent mb-8 font-bold">
           The Kitchen Collection
         </span>
-        <h1 className="font-serif text-5xl md:text-7xl text-oppolia-primary mb-12 tracking-tight">
+        <h1 className="font-serif text-5xl md:text-7xl text-oppolia-primary mb-12 tracking-tighter">
           Island Kitchens
         </h1>
         <p className="font-sans text-lg md:text-xl text-black/60 max-w-3xl mx-auto font-light leading-relaxed">
@@ -26,7 +26,7 @@ export default function IslandKitchenListingPage() {
 
       {/* Product Grid */}
       <section className="pb-32 container mx-auto px-6 md:px-12">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-16">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-24">
           {islandKitchenProducts.map((product) => (
             <ProductCard 
               key={product.id} 

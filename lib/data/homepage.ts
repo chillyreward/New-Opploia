@@ -1,13 +1,13 @@
 export const homepageData = {
   hero: {
-    title: "Design Your Dream Home",
-    subtitle: "Architectural excellence meets meticulous craftsmanship. Discover bespoke solutions tailored for the most discerning palates.",
+    title: "Masterpieces for Modern Living",
+    subtitle: "Architectural precision meets meticulous Italian-inspired craftsmanship. Discover bespoke fitted cabinetry and interior solutions tailored for East Africa's most prestigious residences.",
     primaryCta: {
-      text: "EXPLORE COLLECTIONS",
+      text: "DISCOVER THE COLLECTION",
       href: "/products",
     },
     secondaryCta: {
-      text: "VIEW PROJECTS",
+      text: "VIEW PORTFOLIO",
       href: "/showcase",
     },
     image: "/images/homepage/hero.png",
@@ -27,7 +27,7 @@ export const homepageData = {
       {
         title: "Kitchen",
         description: "Bespoke culinary spaces blending technology with craftsmanship.",
-        image: "//images/products/kitchen/modern-kitchen/1-768x470.webp",
+        image: "/images/products/kitchen/modern-kitchen/1-768x470.webp",
         href: "/products/kitchen",
         gridClass: "col-span-12 lg:col-span-8",
         aspectRatio: "aspect-[4/3]",
@@ -35,7 +35,7 @@ export const homepageData = {
       {
         title: "Bedroom & Wardrobes",
         description: "Intelligent storage solutions wrapped in uncompromising elegance.",
-        image: "//images/products/bedroom-wardrobes/walk-in-closets/beige-walk-in-closet-in-textured-uv-lacquer-blyj23009-768x470.jpg",
+        image: "/images/products/bedroom-wardrobes/walk-in-closets/beige-walk-in-closet-in-textured-uv-lacquer-blyj23009-768x470.jpg",
         href: "/products/bedroom-wardrobes",
         gridClass: "col-span-12 md:col-span-6 lg:col-span-4",
         aspectRatio: "aspect-[3/4]",
@@ -44,7 +44,7 @@ export const homepageData = {
       {
         title: "Bathroom",
         description: "Sophisticated vanity systems for the modern sanctuary.",
-        image: "//images/products/bathroom/wall-mounted-vanities/1-OBV21-001-1-1-1.jpg",
+        image: "/images/products/bathroom/wall-mounted-vanities/1-OBV21-001-1-1-1.jpg",
         href: "/products/bathroom",
         gridClass: "col-span-12 md:col-span-6 lg:col-span-5",
         aspectRatio: "aspect-square",
@@ -53,7 +53,7 @@ export const homepageData = {
       {
         title: "Doors & Windows",
         description: "Precision-engineered transitions for architectural excellence.",
-        image: "//images/products/doors-windows/aluminium-doors-windows/aluminium-double-glazed-sliding-doors-esd175m-1.jpg",
+        image: "/images/products/doors-windows/aluminium-doors-windows/aluminium-double-glazed-sliding-doors-esd175m-1.jpg",
         href: "/products/doors-windows",
         gridClass: "col-span-12 md:col-span-6 lg:col-span-4",
         aspectRatio: "aspect-[4/5]",
@@ -62,7 +62,7 @@ export const homepageData = {
       {
         title: "Whole Home Solution",
         description: "Coordinated interior systems that unify your entire residence.",
-        image: "//images/products/home-solutions/1.webp",
+        image: "/images/products/home-solutions/1.webp",
         href: "/products/home-solutions",
         gridClass: "col-span-12 md:col-span-6 lg:col-span-4",
         aspectRatio: "aspect-[4/3]",
@@ -71,7 +71,7 @@ export const homepageData = {
       {
         title: "Furniture",
         description: "Curated signature pieces for refined luxury living.",
-        image: "//images/products/furniture/cow-leather-sofa-os-0120019-3-1-1.jpg",
+        image: "/images/products/furniture/cow-leather-sofa-os-0120019-3-1-1.jpg",
         href: "/products/furniture",
         gridClass: "col-span-12 lg:col-span-8",
         aspectRatio: "aspect-[21/9]",
@@ -82,8 +82,8 @@ export const homepageData = {
   about: {
     heading: "A Legacy of Architectural Excellence",
     paragraphs: [
-      "At Oppolia Woodworths, we believe that the spaces we inhabit shape our daily experiences. Our commitment is to design and craft environments that reflect uncompromising quality and timeless elegance.",
-      "By marrying cutting-edge manufacturing technology with artisanal attention to detail, we deliver bespoke solutions that seamlessly integrate into the most sophisticated architectural frameworks.",
+      "At Oppolia Woodworths, we believe that the spaces we inhabit shape our daily experiences. Operating from Nairobi, our commitment is to design and craft environments that reflect uncompromising quality and timeless elegance.",
+      "By marrying cutting-edge global manufacturing technology with meticulous local execution, we deliver bespoke interior solutions that seamlessly integrate into the most sophisticated architectural frameworks.",
     ],
     cta: {
       text: "DISCOVER OUR STORY",

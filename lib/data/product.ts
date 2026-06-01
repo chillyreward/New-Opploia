@@ -18,9 +18,7 @@ export const productFamilies: ProductFamily[] = [
         title: "Kitchen",
         description: "The culinary centerpiece. Bespoke designs blending cutting-edge technology with artisanal craftsmanship.",
         href: "/products/kitchen",
-        // paste your local image path here: "/images/products/..."
-    // paste your local image path here: "/images/products/..."
-    image: "/images/fallback/opolia-placeholder.webp",
+        image: "/images/products/kitchen/island-kitchen/modern-white-scandinavian-kitchen-design-obk22-l01-1.jpg",
         subcategories: [
             { title: "Modern Kitchen", href: "/products/kitchen/modern-kitchen" },
             { title: "Island Kitchen", href: "/products/kitchen/island-kitchen" },
@@ -35,9 +33,7 @@ export const productFamilies: ProductFamily[] = [
         title: "Wardrobe",
         description: "Your personal sanctuary. Intelligent storage solutions wrapped in uncompromising elegance.",
         href: "/products/bedroom-wardrobes",
-        // paste your local image path here: "/images/products/..."
-    // paste your local image path here: "/images/products/..."
-    image: "/images/fallback/opolia-placeholder.webp",
+        image: "/images/products/bedroom-wardrobes/custom-wardrobes/dark-grey-custom-built-in-closet-with-island-obw23-m04-768x470.webp",
         subcategories: [
             { title: "Custom Wardrobes", href: "/products/bedroom-wardrobes/custom-bedroom-wardrobes" },
             { title: "Built-In Wardrobes", href: "/products/bedroom-wardrobes/built-in-bedroom-wardrobes" },
@@ -51,9 +47,7 @@ export const productFamilies: ProductFamily[] = [
         title: "Bathroom",
         description: "Refined tranquility. Floating and freestanding vanities crafted for the modern spa experience.",
         href: "/products/bathroom",
-        // paste your local image path here: "/images/products/..."
-    // paste your local image path here: "/images/products/..."
-    image: "/images/fallback/opolia-placeholder.webp",
+        image: "/images/products/bathroom/floating-vanities/luxury-bathroom-vanities-floating-design-obv22-my-1.jpg",
         subcategories: [
             { title: "Wall-Mounted", href: "/products/bathroom/wall-mounted" },
             { title: "Floating", href: "/products/bathroom/floating" },
@@ -65,9 +59,7 @@ export const productFamilies: ProductFamily[] = [
         title: "Doors & Windows",
         description: "The architectural threshold. Precision-engineered interior and exterior transitions.",
         href: "/products/doors-windows",
-        // paste your local image path here: "/images/products/..."
-    // paste your local image path here: "/images/products/..."
-    image: "/images/fallback/opolia-placeholder.webp",
+        image: "/images/products/doors-windows/interior-doors/luxury-wooden-door-yde055d-3-1-1.jpg",
         subcategories: [
             { title: "Interior Doors", href: "/products/doors-windows/interior-doors" },
             { title: "WPC Doors", href: "/products/doors-windows/wpc-doors" },
@@ -79,9 +71,7 @@ export const productFamilies: ProductFamily[] = [
         title: "Whole Home Solutions",
         description: "Cohesive, integrated design language applied seamlessly across every room of your residence.",
         href: "/products/home-solutions",
-        // paste your local image path here: "/images/products/..."
-    // paste your local image path here: "/images/products/..."
-    image: "/images/fallback/opolia-placeholder.webp",
+        image: "/images/products/home-solutions/living-coordinated-01.png",
         subcategories: [],
     },
     {
@@ -89,9 +79,7 @@ export const productFamilies: ProductFamily[] = [
         title: "Furniture",
         description: "Curated freestanding pieces to complement our bespoke architectural joinery.",
         href: "/products/furniture",
-        // paste your local image path here: "/images/products/..."
-    // paste your local image path here: "/images/products/..."
-    image: "/images/fallback/opolia-placeholder.webp",
+        image: "/images/products/furniture/modern-living-room-with-leather-sofa.webp",
         subcategories: [],
     },
 ];
