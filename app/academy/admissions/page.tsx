@@ -11,7 +11,7 @@ const faqs = [
   },
   {
     question: "Where are the training workshops located?",
-    answer: "Our primary training facility is located at the Woodworths Kenya Headquarters in Nairobi, with practical modules also taking place at the Tangaza University College TVET campus."
+    answer: "Our primary training facility is located at the Woodworths Kenya Headquarters in Nairobi, where all practical and theoretical modules take place."
   },
   {
     question: "Are there any age restrictions?",
@@ -19,7 +19,7 @@ const faqs = [
   },
   {
     question: "Do you offer job placement after graduation?",
-    answer: "While we do not guarantee employment, our graduates are highly preferred for hiring within Oppolia Home projects, and we actively connect top performers with our network of industry partners."
+    answer: "While we do not guarantee employment, our graduates are highly preferred for hiring within Oppolia Home projects, and we actively connect top performers with our network of industry employers."
   },
   {
     question: "What language is the training conducted in?",

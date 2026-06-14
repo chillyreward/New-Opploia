@@ -110,7 +110,7 @@ export default function FoundationInstallerPage() {
               <span className="material-symbols-outlined text-4xl text-oppolia-accent mb-4 block">workspace_premium</span>
               <h3 className="text-lg font-serif mb-2">Certification</h3>
               <p className="text-neutral-600 font-light text-sm">
-                Upon successful completion, students receive the Tier 1 Foundation Installer Certificate, recognized by Woodworths Kenya and Tangaza University College.
+                Upon successful completion, students receive the Tier 1 Foundation Installer Certificate, recognized by Woodworths Training Institute.
               </p>
             </div>
           </div>

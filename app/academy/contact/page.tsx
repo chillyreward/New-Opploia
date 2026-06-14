@@ -4,7 +4,7 @@ import { ContactCard } from "@/components/academy/ContactCard";
 
 export const metadata: Metadata = {
   title: "Contact & Applications | WTI Academy",
-  description: "Get in touch with the WTI Academy admissions and partnership teams.",
+  description: "Get in touch with the WTI Academy admissions team.",
 };
 
 export default function AcademyContactPage() {
@@ -19,7 +19,7 @@ export default function AcademyContactPage() {
           </h1>
           <div className="w-16 h-[1px] bg-neutral-200 mx-auto mb-8" />
           <p className="text-xl font-light text-neutral-600 max-w-2xl mx-auto leading-relaxed">
-            Whether you are a prospective student or an industry partner, our team is ready to assist you.
+            Whether you are a prospective student or seeking enrollment support, our team is ready to assist you.
           </p>
         </div>
       </section>
@@ -42,9 +42,9 @@ export default function AcademyContactPage() {
               </div>
 
               <div>
-                <h3 className="text-sm uppercase tracking-widest text-oppolia-accent font-medium mb-4">Partnerships & Placements</h3>
+                <h3 className="text-sm uppercase tracking-widest text-oppolia-accent font-medium mb-4">Student Support & Placements</h3>
                 <div className="space-y-3 text-neutral-600 font-light">
-                  <p className="flex items-center"><span className="material-symbols-outlined mr-3 text-neutral-400">mail</span> partners@woodworths.co.ke</p>
+                  <p className="flex items-center"><span className="material-symbols-outlined mr-3 text-neutral-400">mail</span> placements@woodworths.co.ke</p>
                   <p className="flex items-center"><span className="material-symbols-outlined mr-3 text-neutral-400">call</span> +254 700 000 222</p>
                 </div>
               </div>
@@ -53,7 +53,7 @@ export default function AcademyContactPage() {
             <h2 className="text-3xl font-serif text-neutral-900 mb-8">Key Personnel</h2>
             <ContactCard 
               name="Cyrus Bwire"
-              role="Partnership Lead"
+              role="Admissions Lead"
               phone="+254 724 523 064"
               email="bwire@oppoliakenya.co.ke"
             />

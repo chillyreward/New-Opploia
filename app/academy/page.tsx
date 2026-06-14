@@ -7,7 +7,7 @@ import { RevealSection } from "@/components/ui/RevealSection";
 
 export const metadata: Metadata = {
   title: "WTI Academy | Woodworths Training Institute | Oppolia Kenya",
-  description: "Internationally benchmarked cabinetry training. Join the Certified Cabinetry Installer Programme (CCIP) in partnership with Tangaza University College.",
+  description: "Internationally benchmarked cabinetry training. Join the Certified Cabinetry Installer Programme (CCIP).",
 };
 
 const images = {
@@ -36,7 +36,7 @@ export default function AcademyOverviewPage() {
           </h1>
           <div className="w-24 h-[1px] bg-oppolia-accent mx-auto mb-8" />
           <p className="text-xl font-light opacity-90 leading-relaxed mb-10 max-w-3xl mx-auto">
-            Internationally benchmarked training. Practical workshop-based learning. In proud partnership with Tangaza University College TVET Section.
+            Internationally benchmarked training. Practical workshop-based learning. Elevate your cabinetry career.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
             <Link href="/academy/admissions" passHref legacyBehavior>
@@ -142,26 +142,49 @@ export default function AcademyOverviewPage() {
         </section>
       </RevealSection>
 
-      {/* Partnership Section */}
+      {/* Application Process Section */}
       <RevealSection delay={200}>
         <section className="py-24 px-6 md:px-12 container mx-auto mb-16">
-          <div className="bg-neutral-900 text-white flex flex-col md:flex-row overflow-hidden shadow-2xl">
-            <div className="md:w-1/2 p-12 md:p-20 flex flex-col justify-center relative">
-              <div className="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full blur-3xl -mr-32 -mt-32"></div>
-              <span className="text-xs tracking-widest uppercase text-oppolia-accent font-medium mb-4 block">Strategic Partnership</span>
-              <h2 className="text-4xl md:text-5xl font-serif mb-6 leading-tight">Tangaza University College TVET</h2>
-              <div className="w-16 h-[1px] bg-oppolia-accent mb-8" />
-              <p className="text-neutral-300 font-light leading-relaxed mb-10 text-lg">
-                Our CCIP certification is proudly offered in partnership with Tangaza University College TVET Section, ensuring academic rigor meets practical industry excellence.
+          <div className="bg-neutral-900 text-white p-12 md:p-20 shadow-2xl relative overflow-hidden">
+            <div className="absolute top-0 right-0 w-96 h-96 bg-white/5 rounded-full blur-3xl -mr-32 -mt-32"></div>
+            
+            <div className="text-center max-w-3xl mx-auto mb-16 relative z-10">
+              <span className="text-xs tracking-widest uppercase text-oppolia-accent font-medium mb-4 block">Centralized Enrollment</span>
+              <h2 className="text-4xl md:text-5xl font-serif mb-6 leading-tight">Application Process</h2>
+              <div className="w-16 h-[1px] bg-oppolia-accent mx-auto mb-8" />
+              <p className="text-neutral-300 font-light leading-relaxed text-lg">
+                Join WTI Academy through our simple, centralized enrollment system. We manage your admission from application to onboarding entirely through our platform.
               </p>
-              <Link href="/academy/partners" passHref legacyBehavior>
-                <Button className="bg-white text-neutral-900 hover:bg-oppolia-accent hover:text-white px-8 self-start h-14 uppercase tracking-widest text-[11px] font-bold transition-all duration-300">
-                  Learn About Our Partners
+            </div>
+
+            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 relative z-10">
+              {[
+                { step: "01", title: "Select a Course", desc: "Choose the certification tier that matches your experience and career goals.", icon: "school" },
+                { step: "02", title: "Submit Application", desc: "Complete the online application form and upload any required background documents.", icon: "description" },
+                { step: "03", title: "Admissions Review", desc: "Our admissions team reviews your eligibility and contacts you regarding next steps.", icon: "assignment_turned_in" },
+                { step: "04", title: "Enroll & Onboard", desc: "Successful applicants receive admission details and digital onboarding instructions.", icon: "how_to_reg" }
+              ].map((item, idx) => (
+                <div key={idx} className="bg-white/5 p-8 border border-white/10 hover:border-oppolia-accent/50 transition-colors relative group">
+                  <div className="text-oppolia-accent/20 text-6xl font-serif absolute top-4 right-4 group-hover:text-oppolia-accent/40 transition-colors">
+                    {item.step}
+                  </div>
+                  <span className="material-symbols-outlined text-4xl text-white mb-6 block relative z-10">
+                    {item.icon}
+                  </span>
+                  <h3 className="text-xl font-serif mb-3 text-white relative z-10">{item.title}</h3>
+                  <p className="text-neutral-400 font-light text-sm leading-relaxed relative z-10">
+                    {item.desc}
+                  </p>
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-16 text-center relative z-10">
+              <Link href="/academy/admissions" passHref legacyBehavior>
+                <Button className="bg-oppolia-accent text-white hover:bg-white hover:text-neutral-900 px-10 h-14 uppercase tracking-widest text-[11px] font-bold transition-all duration-300 border-none">
+                  Start Your Application
                 </Button>
               </Link>
-            </div>
-            <div className="md:w-1/2 relative min-h-[400px]">
-              <Image src={images.certification} alt="Tangaza University Partnership" fill className="object-cover" />
             </div>
           </div>
         </section>

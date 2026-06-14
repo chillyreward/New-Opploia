@@ -89,7 +89,6 @@ export const mainNavigation: NavItem[] = [
       { title: "Course Modules", href: "/academy/modules" },
       { title: "Certification Pathway", href: "/academy/certification" },
       { title: "Admissions", href: "/academy/admissions" },
-      { title: "Industry Partners", href: "/academy/partners" },
       { title: "Contact & Applications", href: "/academy/contact" },
     ],
   },
