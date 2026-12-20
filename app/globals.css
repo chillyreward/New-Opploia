@@ -9,7 +9,7 @@
   --color-oppolia-neutral: #E5E5E5; /* Light Gray */
 
   /* Spacing */
-  --spacing-section-gap: 166px;
+  --spacing-section-gap: clamp(72px, 9vw, 120px);
   --spacing-stack-sm: 8px;
   --spacing-stack-md: 16px;
   --spacing-stack-lg: 24px;
