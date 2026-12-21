@@ -79,7 +79,7 @@ export const productFamilies: ProductFamily[] = [
         title: "Furniture",
         description: "Curated freestanding pieces to complement our bespoke architectural joinery.",
         href: "/products/furniture",
-        image: "/images/products/furniture/modern-living-room-with-leather-sofa.webp",
+        image: "/images/products/furniture/cow-leather-sofa-os-0120019-3-1-1.jpg",
         subcategories: [],
     },
 ];

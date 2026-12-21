@@ -2,73 +2,67 @@ import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/Button";
 
-const images = [
-  "https://www.oppoliahome.com/wp-content/uploads/2025/02/team-2.webp",
-  "https://www.oppoliahome.com/wp-content/uploads/2025/02/Marco-Bortolin.webp",
-  "https://www.oppoliahome.com/wp-content/uploads/2025/02/Headquarter-design-team.webp",
-  "https://www.oppoliahome.com/wp-content/uploads/2022/05/team-Professional-design-tool.webp"
-];
+// TODO(Lenny): replace monograms with real portraits of the Nairobi team and add the photo path in `photo`.
+const toolsImage = "https://www.oppoliahome.com/wp-content/uploads/2022/05/team-Professional-design-tool.webp";
 
 const teamMembers = [
   {
+    name: "Cyrus Bwire",
+    role: "Partnership Lead, Nairobi",
+    description: "Leads partnerships and sales for retail, commercial and franchise clients across East Africa from the Karen, Nairobi office.",
+    photo: null as string | null,
+  },
+  {
     name: "Marco Bortolin",
     role: "Chief Design Consultant",
-    image: images[1],
-    description: "Oppolia collaborates with Italian designers to enhance global competitiveness and bring European flair to African homes."
+    description: "Works with Italian designers to bring European detailing to African homes.",
+    photo: null as string | null,
   },
   {
-    name: "Cyrus Bwire",
-    role: "Partnership Lead (Nairobi)",
-    image: images[0],
-    description: "Leading our strategic partnerships and sales teams serving retail, commercial, and franchise clients across East Africa from our Karen, Nairobi office."
+    name: "Headquarters Design & Engineering",
+    role: "Global team",
+    description: "The engineering team behind structural drawings and precise manufacturing.",
+    photo: null as string | null,
   },
-  {
-    name: "Headquarters Support",
-    role: "Global Design & Engineering",
-    image: images[2],
-    description: "Our dedicated backend engineering team ensuring structural integrity and precise manufacturing."
-  }
 ];
+
+function initials(name: string) {
+  return name.split(" ").filter((w) => /^[A-Za-z]/.test(w) && w !== "&").slice(0, 2).map((w) => w[0]).join("").toUpperCase();
+}
 
 export default function TeamPage() {
   return (
     <div className="min-h-screen bg-white pt-[104px]">
-      {/* Hero Section */}
-      <section className="py-24 bg-neutral-50 border-b border-neutral-100">
-        <div className="container mx-auto px-6 text-center max-w-4xl">
-          <h1 className="text-4xl md:text-6xl font-serif font-light mb-6 tracking-wide text-neutral-900">
-            Meet the Oppolia Woodworths Team
-          </h1>
-          <div className="w-24 h-[1px] bg-oppolia-accent mx-auto mb-6" />
+      <section className="py-20 md:py-24 bg-neutral-50 border-b border-neutral-100">
+        <div className="container mx-auto px-6 text-center max-w-3xl">
+          <h1 className="text-4xl md:text-6xl font-serif font-light mb-6 text-neutral-900">The people behind your project</h1>
+          <div className="w-20 h-px bg-oppolia-accent mx-auto mb-6" />
           <p className="text-lg text-neutral-600 font-light leading-relaxed">
-            A dedicated team of designers, engineers, and project managers committed to transforming your spaces with precision and luxury.
+            Designers, engineers and project managers who take a kitchen or wardrobe from first sketch to final fitting.
           </p>
         </div>
       </section>
 
-      {/* Team Grid */}
-      <section className="py-24 container mx-auto px-6 md:px-12">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
-          {teamMembers.map((member, idx) => (
-            <div key={idx} className="group flex flex-col items-center text-center">
-              <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden mb-8 border-4 border-neutral-50 shadow-sm">
-                <Image
-                  src={member.image}
-                  alt={member.name}
-                  fill
-                  className="object-cover object-top transition-transform duration-700 group-hover:scale-105"
-                />
-              </div>
-              <h3 className="text-2xl font-serif text-neutral-900 mb-2">{member.name}</h3>
-              <p className="text-xs uppercase tracking-widest text-oppolia-accent font-medium mb-4">
-                {member.role}
-              </p>
-              <p className="text-neutral-500 font-light text-sm max-w-xs leading-relaxed">
-                {member.description}
-              </p>
-            </div>
+      <section className="py-20 container mx-auto px-6 md:px-12">
+        <ul className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+          {teamMembers.map((m) => (
+            <li key={m.name} className="flex flex-col rounded-2xl border border-neutral-200 bg-white p-8">
+              {m.photo ? (
+                <Image src={m.photo} alt={m.name} width={96} height={96} className="h-24 w-24 rounded-full object-cover mb-6" />
+              ) : (
+                <div
+                  aria-hidden="true"
+                  className="mb-6 flex h-24 w-24 items-center justify-center rounded-full bg-oppolia-primary text-oppolia-accent font-serif text-3xl tracking-wide ring-1 ring-oppolia-accent/40"
+                >
+                  {initials(m.name)}
+                </div>
+              )}
+              <h2 className="text-xl font-serif text-neutral-900">{m.name}</h2>
+              <p className="mt-1 text-sm font-medium text-oppolia-primary/80">{m.role}</p>
+              <p className="mt-4 text-sm leading-relaxed text-neutral-600">{m.description}</p>
+            </li>
           ))}
-        </div>
+        </ul>
       </section>
 
       {/* Tools & Technology Section */}
@@ -76,7 +70,7 @@ export default function TeamPage() {
         <div className="container mx-auto px-6 md:px-12 grid md:grid-cols-2 gap-16 items-center">
           <div className="relative aspect-video rounded-sm overflow-hidden shadow-2xl">
             <Image
-              src={images[3]}
+              src={toolsImage}
               alt="Professional Design Tools"
               fill
               className="object-cover"

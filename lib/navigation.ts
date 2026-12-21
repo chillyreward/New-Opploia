@@ -21,13 +21,13 @@ export const mainNavigation: NavItem[] = [
       { 
         title: "Doors & Windows", 
         href: "/products/doors-windows",
-        image: "/images/products/doors-windows/aluminium-doors-windows/Slim-Frame-Aluminum-Sliding-Door-System-1.jpg",
+        image: "/images/products/doors-windows/aluminium-doors-windows/aluminium-double-glazed-sliding-doors-esd175m-1.jpg",
         description: "Precision-engineered interior and exterior transitions."
       },
       { 
         title: "Bedroom & Wardrobes", 
         href: "/products/bedroom-wardrobes",
-        image: "/images/products/bedroom-wardrobes/walk-in-closets/Luxury-Italian-Style-Walk-in-Closet-with-Glass-Doors-obw22-l01-1.jpg",
+        image: "/images/products/bedroom-wardrobes/walk-in-closets/Luxury-Modern-Bedroom-Wardrobe-With-Island1-768x470.webp",
         description: "Intelligent storage solutions wrapped in uncompromising elegance."
       },
       { 
@@ -39,7 +39,7 @@ export const mainNavigation: NavItem[] = [
       { 
         title: "Whole House Solution", 
         href: "/products/home-solutions",
-        image: "/images/products/home-solutions/modern-whole-house-custom-cabinetry-design-1.jpg",
+        image: "/images/products/home-solutions/1.webp",
         description: "Cohesive, integrated design language across every room."
       },
       { 

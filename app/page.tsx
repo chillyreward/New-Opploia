@@ -5,7 +5,7 @@ import { AboutSection } from "@/components/homepage/AboutSection";
 import { SignatureStrip } from "@/components/homepage/SignatureStrip";
 import { RevealSection } from "@/components/ui/RevealSection";
 import { TrustSection } from "@/components/ui/TrustSection";
-import { Testimonials } from "@/components/ui/Testimonials";
+import { ProjectProcess } from "@/components/ui/ProjectProcess";
 
 export default function Home() {
   return (
@@ -21,7 +21,7 @@ export default function Home() {
       </RevealSection>
 
       <RevealSection>
-        <Testimonials />
+        <ProjectProcess />
       </RevealSection>
       
       <RevealSection>

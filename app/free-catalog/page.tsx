@@ -6,7 +6,7 @@ import Image from "next/image";
 
 const CATALOGUE_CATEGORIES = [
   { title: "Kitchen Collections", description: "Bespoke cabinetry, islands, and full kitchen systems crafted for modern Kenyan homes.", image: "/images/catalogue/kitchen.png", pages: "48 Pages", tag: "Most Requested" },
-  { title: "Wardrobe & Bedroom", description: "Floor-to-ceiling storage systems, walk-in bedroom-wardrobes, and custom bedroom furniture.", image: "/images/catalogue/bedroom-wardrobes.png", pages: "36 Pages", tag: "New Edition" },
+  { title: "Wardrobe & Bedroom", description: "Floor-to-ceiling storage systems, walk-in bedroom-wardrobes, and custom bedroom furniture.", image: "/images/catalogue/wardrobe.png", pages: "36 Pages", tag: "New Edition" },
   { title: "Bathroom Vanities", description: "Spa-inspired vanities, floating cabinets, and complete bathroom furniture solutions.", image: "/images/catalogue/bathroom.png", pages: "28 Pages", tag: null },
   { title: "Doors & Windows", description: "Solid wood doors, pivot entries, and custom frames with premium hardware finishes.", image: "/images/catalogue/doors.png", pages: "24 Pages", tag: null },
 ];

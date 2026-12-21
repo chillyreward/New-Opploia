@@ -19,14 +19,14 @@ export const kitchenSubcategories = [
         title: "U-Shape Kitchen",
         description: "Maximum efficiency and storage with three connected walls of premium cabinetry.",
         href: "/products/kitchen/u-shape-kitchen",
-        image: "/images/products/kitchen/u-shaped-kitchen/modern-u-shaped-kitchen-layout-1.jpg",
+        image: "/images/products/kitchen/u-shape-kitchen/grey-and-red-kitchen-design-with-partition-cabinets-obk23-l08-1-768x470.webp",
     },
     {
         id: "l-shape",
         title: "L-Shape Kitchen",
         description: "An open, adaptable layout perfect for integrating dining spaces and modern living.",
         href: "/products/kitchen/l-shape-kitchen",
-        image: "/images/products/kitchen/l-shaped-kitchen/modern-l-shaped-kitchen-design-1.jpg",
+        image: "/images/products/kitchen/l-shape-kitchen/Two-Tone-Luxury-Style-Kitchen-Cabinets1-768x470.webp",
     },
     {
         id: "straight",
@@ -40,7 +40,7 @@ export const kitchenSubcategories = [
         title: "T-Shape Kitchen",
         description: "A bold architectural statement combining a main wall with a striking perpendicular peninsula.",
         href: "/products/kitchen/t-shape-kitchen",
-        image: "/images/products/kitchen/t-shaped-kitchen/modern-t-shaped-kitchen-layout-1.jpg",
+        image: "/images/products/kitchen/t-shape-kitchen/Gray-Blue-Simple-Kitchen-Design-OBK22-17-3.jpg",
     },
 ];
 
