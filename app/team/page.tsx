@@ -1,9 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/Button";
+import { BlueprintArt } from "@/components/ui/BlueprintArt";
 
 // TODO(Lenny): replace monograms with real portraits of the Nairobi team and add the photo path in `photo`.
-const toolsImage = "https://www.oppoliahome.com/wp-content/uploads/2022/05/team-Professional-design-tool.webp";
 
 const teamMembers = [
   {
@@ -11,18 +11,21 @@ const teamMembers = [
     role: "Partnership Lead, Nairobi",
     description: "Leads partnerships and sales for retail, commercial and franchise clients across East Africa from the Karen, Nairobi office.",
     photo: null as string | null,
+    art: "elevation" as const,
   },
   {
     name: "Marco Bortolin",
     role: "Chief Design Consultant",
     description: "Works with Italian designers to bring European detailing to African homes.",
     photo: null as string | null,
+    art: "wardrobe" as const,
   },
   {
     name: "Headquarters Design & Engineering",
     role: "Global team",
     description: "The engineering team behind structural drawings and precise manufacturing.",
     photo: null as string | null,
+    art: "plan" as const,
   },
 ];
 
@@ -46,20 +49,25 @@ export default function TeamPage() {
       <section className="py-20 container mx-auto px-6 md:px-12">
         <ul className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
           {teamMembers.map((m) => (
-            <li key={m.name} className="flex flex-col rounded-2xl border border-neutral-200 bg-white p-8">
-              {m.photo ? (
-                <Image src={m.photo} alt={m.name} width={96} height={96} className="h-24 w-24 rounded-full object-cover mb-6" />
-              ) : (
-                <div
-                  aria-hidden="true"
-                  className="mb-6 flex h-24 w-24 items-center justify-center rounded-full bg-oppolia-primary text-oppolia-accent font-serif text-3xl tracking-wide ring-1 ring-oppolia-accent/40"
-                >
-                  {initials(m.name)}
-                </div>
-              )}
-              <h2 className="text-xl font-serif text-neutral-900">{m.name}</h2>
-              <p className="mt-1 text-sm font-medium text-oppolia-primary/80">{m.role}</p>
-              <p className="mt-4 text-sm leading-relaxed text-neutral-600">{m.description}</p>
+            <li key={m.name} className="flex flex-col overflow-hidden rounded-lg border border-neutral-200 bg-white">
+              <div className="relative h-36 w-full">
+                <BlueprintArt variant={m.art} className="absolute inset-0 h-full w-full" />
+              </div>
+              <div className="relative px-8 pb-8">
+                {m.photo ? (
+                  <Image src={m.photo} alt={m.name} width={80} height={80} className="-mt-10 mb-5 h-20 w-20 rounded-full border-4 border-white object-cover" />
+                ) : (
+                  <div
+                    aria-hidden="true"
+                    className="-mt-10 mb-5 flex h-20 w-20 items-center justify-center rounded-full border-4 border-white bg-oppolia-primary text-oppolia-accent font-serif text-2xl ring-1 ring-oppolia-accent/40"
+                  >
+                    {initials(m.name)}
+                  </div>
+                )}
+                <h2 className="text-xl font-serif text-neutral-900">{m.name}</h2>
+                <p className="mt-1 text-sm font-medium text-oppolia-primary/80">{m.role}</p>
+                <p className="mt-4 text-sm leading-relaxed text-neutral-600">{m.description}</p>
+              </div>
             </li>
           ))}
         </ul>
@@ -69,12 +77,7 @@ export default function TeamPage() {
       <section className="py-24 bg-neutral-900 text-white">
         <div className="container mx-auto px-6 md:px-12 grid md:grid-cols-2 gap-16 items-center">
           <div className="relative aspect-video rounded-sm overflow-hidden shadow-2xl">
-            <Image
-              src={toolsImage}
-              alt="Professional Design Tools"
-              fill
-              className="object-cover"
-            />
+            <BlueprintArt variant="plan" className="absolute inset-0 h-full w-full" />
           </div>
           <div>
             <h2 className="text-3xl md:text-4xl font-serif font-light mb-6">Powered by Professional Tools</h2>
